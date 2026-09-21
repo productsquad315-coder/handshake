@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-app text-content font-sans antialiased;
+    /* Prevent horizontal overflow */
+    overflow-x: hidden;
+  }
+}
+
+/* Base heading styles (just in case they are used without utility classes) */
+h1 {
+  @apply text-display;
+}
+h2 {
+  @apply text-page-title;
+}
+h3 {
+  @apply text-section;
+}
+p {
+  @apply text-body;
+}
+
+/* Custom scrollbar to keep it looking premium */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d1d1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
