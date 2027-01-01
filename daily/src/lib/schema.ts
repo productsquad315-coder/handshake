@@ -8,6 +8,7 @@ export const SECTION_TYPES = [
   "story", // 1. True story, told in full
   "idea", // 2. The idea and why it works
   "technique", // 3. The technique, with exact scripts
+  "practice", // Core warm-up practice (sort and rewrite)
   "drills", // 4. Five drills
   "case", // 5. Second case, different industry
   "failure", // 6. When it fails or backfires
@@ -100,7 +101,26 @@ export const Screen = z.discriminatedUnion("kind", [
     prompts: z.array(text).min(1),
   }),
   z.object({ kind: z.literal("source"), body: text }),
-]);
+  z.object({
+    kind: z.literal("sort"),
+    practice: z.literal(true),
+    statement: text,
+    categories: z.array(text).min(2),
+    answer: z.number().int().min(0),
+    why: text,
+  }),
+  z.object({
+    kind: z.literal("rewrite"),
+    practice: z.literal(true),
+    bad: text,
+    model: text,
+    note: text.optional(),
+  }),
+]).superRefine((s, ctx) => {
+  if (s.kind === "sort" && s.answer >= s.categories.length) {
+    ctx.addIssue({ code: "custom", path: ["answer"], message: "answer must index a category" });
+  }
+});
 
 export const Section = z.object({
   type: z.enum(SECTION_TYPES),

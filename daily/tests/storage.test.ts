@@ -63,3 +63,14 @@ describe("fast close", () => {
     expect((await allDayStates()).find((d) => d.dayId === "w1-d2")!.saved).toEqual([4]);
   });
 });
+
+describe("write-ahead log", () => {
+  it("replays a logged write that never reached IndexedDB", async () => {
+    const { NOTES, getAll, _resetDbForTests } = await import("@/lib/storage");
+    const value = { id: "note-lost", idea: "saved just before closing" };
+    globalThis.localStorage.setItem("daily:wal", JSON.stringify([{ t: Date.now(), store: NOTES, op: "put", value }]));
+    _resetDbForTests(); // a fresh start of the app
+    const notes = await getAll<{ id: string }>(NOTES);
+    expect(notes.map((n) => n.id)).toContain("note-lost");
+  });
+});

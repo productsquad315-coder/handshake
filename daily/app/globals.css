@@ -709,3 +709,383 @@ a {
     transition: none;
   }
 }
+
+.sort-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.sort-option {
+  text-align: center;
+  font-weight: 600;
+}
+
+.sort-option.correct {
+  border-color: var(--good);
+  background: var(--good-bg);
+}
+
+.sort-option.wrong {
+  border-style: dashed;
+  color: var(--muted);
+}
+
+.statement {
+  font-weight: 600;
+}
+
+/* ---------- Phase 4: follow-up, review, progress, notes ---------- */
+
+.wide {
+  width: 100%;
+}
+
+.sub {
+  margin-top: 1.8rem;
+}
+
+.count {
+  display: inline-block;
+  min-width: 1.8em;
+  padding: 0 0.4em;
+  border-radius: 999px;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 0.9rem;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.followup h2 {
+  font-size: 1.7rem;
+}
+
+.fu-actions {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1rem 0;
+}
+
+.chips {
+  border: 0;
+  padding: 0;
+  margin: 0 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chips legend {
+  font-weight: 650;
+  margin-bottom: 0.5rem;
+  width: 100%;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 1rem;
+  border-radius: 999px;
+  border: 2px solid var(--line);
+  cursor: pointer;
+}
+
+.chip input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chip.on {
+  border-color: var(--fg);
+  font-weight: 700;
+}
+
+.chip:focus-within {
+  outline: 3px solid var(--focus);
+}
+
+.review-nudge {
+  display: block;
+  margin-top: 1.2rem;
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  border: 2px solid var(--line);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.review-card {
+  border-radius: 18px;
+  padding: 1.2rem;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-top: 6px solid var(--track, var(--line));
+}
+
+.review-front {
+  font-weight: 600;
+}
+
+.review-back {
+  font-size: 1.15rem;
+  line-height: 1.45;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line);
+}
+
+.grades {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.grade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-height: 60px;
+  border-radius: 12px;
+  border: 2px solid var(--line);
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.grade small {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.saved-list,
+.used-list,
+.track-cards {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.saved-list li,
+.used-list li {
+  border-left: 5px solid var(--track, var(--line));
+  padding: 0.3rem 0 0.3rem 0.9rem;
+  margin: 0 0 1rem;
+}
+
+.saved-list p,
+.used-list p {
+  margin: 0.2rem 0;
+  line-height: 1.45;
+}
+
+.saved-meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.saved-actions {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.saved-actions a {
+  color: var(--track);
+  padding: 0.6rem 0;
+}
+
+.skills {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.skills th,
+.skills td {
+  padding: 0.55rem 0.3rem;
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+}
+
+.skills th[scope="row"] {
+  text-align: left;
+  font-weight: 600;
+  border-left: 4px solid var(--track);
+  padding-left: 0.5rem;
+}
+
+.skills td span[aria-label="yes"] {
+  color: var(--track);
+  font-weight: 800;
+}
+
+.track-block a.track-link {
+  display: flex;
+  flex-direction: column;
+  padding: 0.4rem 0;
+  text-decoration: none;
+}
+
+.track-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--track);
+}
+
+.note-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 0.3rem 0;
+  font: inherit;
+  color: var(--fg);
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+select {
+  font: inherit;
+  font-size: 1rem;
+  padding: 0.6rem;
+  border-radius: 10px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  color: var(--fg);
+  min-height: 48px;
+}
+
+/* ---------- Track feed ---------- */
+
+.feed {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.feed-top {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: calc(0.4rem + env(safe-area-inset-top)) 1rem 0.4rem;
+  border-bottom: 3px solid var(--track);
+}
+
+.feed-top h1 {
+  font-size: 1.3rem;
+  margin: 0;
+  color: var(--track);
+}
+
+.feed-scroll {
+  flex: 1;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  overscroll-behavior: contain;
+}
+
+.post {
+  position: relative;
+  min-height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.2rem 1.4rem 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.post-meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 0 0 1rem;
+}
+
+.post-body .screen {
+  /* In the feed the browser scrolls natively; undo the lesson's gesture lock. */
+  touch-action: auto;
+  padding: 0;
+  margin: 0;
+  max-height: none;
+  overflow: visible;
+}
+
+.feed-hook {
+  font-weight: 700;
+}
+
+.post-actions {
+  display: flex;
+  gap: 0.7rem;
+  margin-top: 1.4rem;
+}
+
+.post-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 1rem;
+  border-radius: 999px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  color: var(--fg);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.post-btn.on {
+  border-color: var(--track);
+  color: var(--track);
+}
+
+.post.mine {
+  background: var(--card);
+}
+
+.post.end {
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.heart {
+  position: absolute;
+  left: 50%;
+  top: 45%;
+  transform: translate(-50%, -50%);
+  font-size: 6rem;
+  color: var(--track);
+  pointer-events: none;
+  animation: pop 700ms ease-out forwards;
+}
+
+@keyframes pop {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.5); }
+  30% { opacity: 1; transform: translate(-50%, -50%) scale(1.1); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heart {
+    animation: none;
+    opacity: 0.8;
+  }
+  .feed-scroll {
+    scroll-behavior: auto;
+  }
+}

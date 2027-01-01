@@ -2,7 +2,10 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { allDayStates, type DayState } from "@/lib/storage";
+import { allDayStates, CARDS, getAll, type DayState } from "@/lib/storage";
+import { followUpDue } from "@/lib/habit";
+import { isDue, type ReviewRecord } from "@/lib/reviews";
+import FollowUp from "./FollowUp";
 import type { DaySummary } from "@/lib/summary";
 import { TRACK_INFO } from "@/lib/tracks";
 
@@ -14,9 +17,14 @@ export function pickToday(days: DaySummary[], states: DayState[]): DaySummary | 
 
 export default function Today({ days }: { days: DaySummary[] }) {
   const [states, setStates] = useState<DayState[] | null>(null);
+  const [due, setDue] = useState(0);
+  const [tick, setTick] = useState(0);
   useEffect(() => {
     allDayStates().then(setStates).catch(() => setStates([]));
-  }, []);
+    getAll<ReviewRecord>(CARDS)
+      .then((cs) => setDue(cs.filter((c) => isDue(c, new Date())).length))
+      .catch(() => {});
+  }, [tick]);
 
   if (days.length === 0) {
     return (
@@ -27,6 +35,17 @@ export default function Today({ days }: { days: DaySummary[] }) {
     );
   }
   if (!states) return <main className="today" aria-busy="true" />;
+
+  // The follow-up comes first: the day after "Use it", before anything new.
+  const now = new Date();
+  const pending = states.find((s) => followUpDue(s, now) && days.some((d) => d.id === s.dayId));
+  if (pending) {
+    return (
+      <main className="today">
+        <FollowUp day={days.find((d) => d.id === pending.dayId)!} onDone={() => setTick((t) => t + 1)} />
+      </main>
+    );
+  }
 
   const day = pickToday(days, states)!;
   const st = states.find((s) => s.dayId === day.id);
@@ -61,6 +80,11 @@ export default function Today({ days }: { days: DaySummary[] }) {
         </div>
       </dl>
       {coreDone && <p className="note">Core done. Today counts.</p>}
+      {due > 0 && (
+        <Link className="review-nudge" href="/review/">
+          {due} review {due === 1 ? "card" : "cards"} due · about {Math.max(1, Math.round(due * 0.3))} min
+        </Link>
+      )}
     </main>
   );
 }

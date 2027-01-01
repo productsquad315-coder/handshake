@@ -102,8 +102,8 @@ test("closing mid-lesson loses nothing", async ({ page }) => {
 test("a drill shows the reaction and why, and remembers the choice", async ({ page }) => {
   await openLesson(page);
   // Jump to the first drill with the keyboard.
-  for (let i = 0; i < 40; i++) {
-    if (await page.getByTestId("current-slide").getByText("Practice · invented people").isVisible()) break;
+  for (let i = 0; i < 120; i++) {
+    if (await page.getByTestId("current-slide").getByText("Priya runs a dental clinic").isVisible()) break;
     await page.keyboard.press("ArrowDown");
   }
   const slide = page.getByTestId("current-slide");
@@ -118,7 +118,7 @@ test("a drill shows the reaction and why, and remembers the choice", async ({ pa
 
 test("Core ends with a clear stop", async ({ page }) => {
   await openLesson(page);
-  for (let i = 0; i < 60; i++) {
+  for (let i = 0; i < 120; i++) {
     if (await page.getByTestId("current-slide").getByText("That's a full day.").isVisible()) break;
     await page.keyboard.press("ArrowDown");
   }
@@ -148,7 +148,7 @@ test.describe("small phone", () => {
   test.use({ viewport: { width: 360, height: 640 } });
   test("a long screen scrolls before the swipe moves on", async ({ page }) => {
     await openLesson(page);
-    for (let i = 0; i < 80; i++) {
+    for (let i = 0; i < 150; i++) {
       if (await page.getByTestId("current-slide").getByText("Build a fact-or-opinion checker").isVisible()) break;
       await page.keyboard.press("ArrowDown");
     }

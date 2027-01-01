@@ -28,6 +28,10 @@ export function screenText(s: Screen): string {
       return [s.heading, s.body, ...(s.steps ?? [])].join(" ");
     case "reflect":
       return [s.heading, ...s.prompts].join(" ");
+    case "sort":
+      return [s.statement, ...s.categories].join(" ");
+    case "rewrite":
+      return s.bad;
   }
 }
 
@@ -42,7 +46,7 @@ export function readingMinutes(section: Section): number {
 }
 
 /** Interactive and outside-the-app sections use their planned minutes; reading sections use 200 wpm. */
-const PLANNED_TYPES = new Set(["drills", "branch", "record", "book", "build", "use", "reflect"]);
+const PLANNED_TYPES = new Set(["practice", "drills", "branch", "record", "book", "build", "use", "reflect"]);
 
 export function sectionMinutes(section: Section): number {
   if (PLANNED_TYPES.has(section.type)) return section.minutes;

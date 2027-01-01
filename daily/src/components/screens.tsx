@@ -344,3 +344,64 @@ export function ReflectScreen({
     </div>
   );
 }
+
+export function SortScreen({ s, choice, onChoose }: { s: Of<"sort">; choice: number | undefined; onChoose: (i: number) => void }) {
+  const answered = choice !== undefined;
+  const right = choice === s.answer;
+  return (
+    <div className="screen screen-drill">
+      <PracticeTag />
+      <p className="eyebrow">What is this?</p>
+      <p className="big-ish statement">{s.statement}</p>
+      <div className="sort-grid" role="group" aria-label="Choose a category">
+        {s.categories.map((c, i) => (
+          <button
+            key={c}
+            className={`option sort-option${answered && i === s.answer ? " correct" : ""}${answered && i === choice && !right ? " wrong" : ""}`}
+            onClick={() => onChoose(i)}
+            aria-pressed={choice === i}
+          >
+            {c}
+          </button>
+        ))}
+      </div>
+      {answered && (
+        <p className={right ? "reaction good" : "reaction"} aria-live="polite">
+          <strong>{right ? "Right. " : `It's ${s.categories[s.answer].toLowerCase()}. `}</strong>
+          {s.why}
+        </p>
+      )}
+    </div>
+  );
+}
+
+export function RewriteScreen({ s, revealed, onReveal }: { s: Of<"rewrite">; revealed: boolean; onReveal: () => void }) {
+  return (
+    <div className="screen">
+      <PracticeTag />
+      <div className="swap">
+        <p className="swap-bad">
+          <span className="swap-label">Weak question</span>
+          {s.bad}
+        </p>
+      </div>
+      {!revealed ? (
+        <>
+          <p className="big-ish">Say a better one out loud.</p>
+          <button className="primary" onClick={onReveal}>
+            Compare
+          </button>
+        </>
+      ) : (
+        <div className="swap" aria-live="polite">
+          <p className="swap-good">
+            <span className="swap-label">One good version</span>
+            {s.model}
+          </p>
+          {s.note && <p className="note">{s.note}</p>}
+          <p className="note">Yours counts if it asks about a real, recent event.</p>
+        </div>
+      )}
+    </div>
+  );
+}

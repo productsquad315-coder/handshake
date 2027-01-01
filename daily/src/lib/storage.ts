@@ -17,7 +17,12 @@ export type DayState = {
   reflections: Record<number, string[]>;
   tasksDone: Record<number, boolean>;
   coreDoneAt?: string;
+  /** First time the user reached Master (i.e. finished Deep). */
+  deepDoneAt?: string;
   dayDoneAt?: string;
+  /** When "Use it" was last switched on. The follow-up appears on a later calendar day. */
+  useItAt?: string;
+  followUp?: { status: "tried" | "dropped" | "snoozed"; at: string; snoozeUntil?: string };
   updatedAt: string;
 };
 
@@ -37,12 +42,22 @@ export function emptyDayState(dayId: string): DayState {
 }
 
 const DB_NAME = "daily-founder-skills";
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 const DAYS = "days";
 const RECORDINGS = "recordings";
 const META = "meta";
+export const CARDS = "cards";
+export const USES = "uses";
+export const NOTES = "notes";
+export const ALL_STORES = [DAYS, RECORDINGS, META, CARDS, USES, NOTES] as const;
 
 let dbPromise: Promise<IDBDatabase> | null = null;
+
+/**
+ * "strict": the write is on disk before the transaction reports complete.
+ * Chrome's default ("relaxed") can lose a just-saved note if the app closes at once.
+ */
+const STRICT: IDBTransactionOptions = { durability: "strict" };
 
 function openDb(): Promise<IDBDatabase> {
   if (dbPromise) return dbPromise;
@@ -53,8 +68,15 @@ function openDb(): Promise<IDBDatabase> {
       if (!db.objectStoreNames.contains(DAYS)) db.createObjectStore(DAYS, { keyPath: "dayId" });
       if (!db.objectStoreNames.contains(RECORDINGS)) db.createObjectStore(RECORDINGS);
       if (!db.objectStoreNames.contains(META)) db.createObjectStore(META);
+      // Version 2 (Phase 4): reviews, real-life uses, notes.
+      if (!db.objectStoreNames.contains(CARDS)) db.createObjectStore(CARDS, { keyPath: "id" });
+      if (!db.objectStoreNames.contains(USES)) db.createObjectStore(USES, { keyPath: "id" });
+      if (!db.objectStoreNames.contains(NOTES)) db.createObjectStore(NOTES, { keyPath: "id" });
     };
-    req.onsuccess = () => resolve(req.result);
+    req.onsuccess = () => {
+      const db = req.result;
+      replayWal(db).then(() => resolve(db), () => resolve(db));
+    };
     req.onerror = () => {
       dbPromise = null;
       reject(req.error);
@@ -72,7 +94,7 @@ function run<T>(store: string, mode: IDBTransactionMode, fn: (s: IDBObjectStore)
   return openDb().then(
     (db) =>
       new Promise<T>((resolve, reject) => {
-        const tx = db.transaction(store, mode);
+        const tx = db.transaction(store, mode, mode === "readwrite" ? STRICT : undefined);
         const req = fn(tx.objectStore(store));
         tx.oncomplete = () => resolve(req.result);
         tx.onerror = () => reject(tx.error);
@@ -105,10 +127,11 @@ function writeMirror(state: DayState) {
   }
 }
 
-function newer(a?: DayState, b?: DayState): DayState | undefined {
-  if (!a) return b;
-  if (!b) return a;
-  return a.updatedAt >= b.updatedAt ? a : b;
+/** `stored` is from IndexedDB, `mirror` from localStorage. The mirror is written last, so it wins ties. */
+function newer(stored?: DayState, mirror?: DayState): DayState | undefined {
+  if (!stored) return mirror;
+  if (!mirror) return stored;
+  return stored.updatedAt > mirror.updatedAt ? stored : mirror;
 }
 
 export async function getDayState(dayId: string): Promise<DayState> {
@@ -153,6 +176,7 @@ export async function getMeta<T>(key: string): Promise<T | undefined> {
 }
 
 export async function setMeta<T>(key: string, value: T): Promise<void> {
+  walAppend({ store: META, op: "put", key, value });
   await run(META, "readwrite", (s) => s.put(value, key));
 }
 
@@ -171,5 +195,128 @@ export async function requestPersistence(): Promise<boolean> {
     return (await navigator.storage?.persist?.()) ?? false;
   } catch {
     return false;
+  }
+}
+
+/* ---------- Write-ahead log ----------
+ * IndexedDB can lose a write that is cut off by the app closing, even after
+ * reporting success. Small writes (notes, uses, cards, meta) are also appended,
+ * synchronously, to a log in localStorage. The log is replayed into IndexedDB
+ * on every start, and entries expire after ten minutes. Replays are safe:
+ * every entry is a keyed put or delete, applied in order.
+ */
+const WAL = "daily:wal";
+const WAL_TTL_MS = 10 * 60 * 1000;
+type WalEntry = { t: number; store: string; op: "put" | "del"; key?: IDBValidKey; value?: unknown };
+
+function readWal(): WalEntry[] {
+  try {
+    return JSON.parse(globalThis.localStorage?.getItem(WAL) ?? "[]") as WalEntry[];
+  } catch {
+    return [];
+  }
+}
+
+function writeWal(entries: WalEntry[]) {
+  try {
+    globalThis.localStorage?.setItem(WAL, JSON.stringify(entries));
+  } catch {
+    // Full or unavailable: IndexedDB remains the main copy.
+  }
+}
+
+function walAppend(e: Omit<WalEntry, "t">) {
+  const now = Date.now();
+  writeWal([...readWal().filter((x) => now - x.t < WAL_TTL_MS), { ...e, t: now }]);
+}
+
+async function replayWal(db: IDBDatabase): Promise<void> {
+  const entries = readWal();
+  if (!entries.length) return;
+  const stores = [...new Set(entries.map((e) => e.store))].filter((st) => db.objectStoreNames.contains(st));
+  if (stores.length) {
+    await new Promise<void>((resolve, reject) => {
+      const tx = db.transaction(stores, "readwrite", STRICT);
+      for (const e of entries) {
+        if (!stores.includes(e.store)) continue;
+        const os = tx.objectStore(e.store);
+        const inline = os.keyPath !== null;
+        if (e.op === "del") os.delete(e.key!);
+        else if (inline) os.put(e.value);
+        else os.put(e.value, e.key);
+      }
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => reject(tx.error);
+    });
+  }
+  const now = Date.now();
+  writeWal(readWal().filter((x) => now - x.t < WAL_TTL_MS));
+}
+
+/* ---------- Generic record stores (cards, uses, notes) ---------- */
+
+export function getAll<T>(store: string): Promise<T[]> {
+  return run<T[]>(store, "readonly", (s) => s.getAll());
+}
+
+export async function putRecord<T>(store: string, value: T): Promise<void> {
+  walAppend({ store, op: "put", value });
+  await run(store, "readwrite", (s) => s.put(value));
+}
+
+export async function putRecords<T>(store: string, values: T[]): Promise<void> {
+  if (!values.length) return;
+  // Big batches (restores) aren't logged; they're re-runnable from the backup file.
+  if (values.length <= 20) for (const value of values) walAppend({ store, op: "put", value });
+  const db = await openDb();
+  await new Promise<void>((resolve, reject) => {
+    const tx = db.transaction(store, "readwrite", STRICT);
+    const os = tx.objectStore(store);
+    for (const v of values) os.put(v);
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+  });
+}
+
+export async function deleteRecord(store: string, key: IDBValidKey): Promise<void> {
+  walAppend({ store, op: "del", key });
+  await run(store, "readwrite", (s) => s.delete(key));
+}
+
+export async function allRecordings(): Promise<{ key: string; blob: Blob }[]> {
+  const db = await openDb();
+  return new Promise((resolve, reject) => {
+    const out: { key: string; blob: Blob }[] = [];
+    const req = db.transaction(RECORDINGS, "readonly").objectStore(RECORDINGS).openCursor();
+    req.onsuccess = () => {
+      const c = req.result;
+      if (!c) return resolve(out);
+      out.push({ key: String(c.key), blob: c.value as Blob });
+      c.continue();
+    };
+    req.onerror = () => reject(req.error);
+  });
+}
+
+/** Wipes everything on this device. Used only by backup import (replace). */
+export async function clearEverything(): Promise<void> {
+  writeWal([]);
+  const db = await openDb();
+  await new Promise<void>((resolve, reject) => {
+    const tx = db.transaction([...ALL_STORES], "readwrite", STRICT);
+    for (const st of ALL_STORES) tx.objectStore(st).clear();
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+  });
+  try {
+    const ls = globalThis.localStorage;
+    const keys: string[] = [];
+    for (let i = 0; ls && i < ls.length; i++) {
+      const k = ls.key(i);
+      if (k?.startsWith(MIRROR)) keys.push(k);
+    }
+    keys.forEach((k) => ls.removeItem(k));
+  } catch {
+    // ignore
   }
 }

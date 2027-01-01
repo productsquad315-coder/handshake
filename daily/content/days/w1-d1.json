@@ -6,7 +6,7 @@
   "skill": "Ask about the past, not the future",
   "hook": "A fast-food chain asked milkshake buyers how to make a better milkshake. They answered honestly. The chain made the changes. Sales didn't move. Today: why honest answers about the future mislead you, and what to ask instead.",
   "useIt": "In your next customer conversation, ask \"When did this last happen?\" before you pitch anything.",
-  "status": "draft",
+  "status": "approved",
   "sections": [
     {
       "type": "story",
@@ -14,20 +14,62 @@
       "title": "The milkshake",
       "minutes": 3,
       "screens": [
-        { "kind": "hook", "body": "A fast-food chain asked milkshake buyers how to make a better milkshake. They answered honestly. The chain made the changes. Sales didn't move. Today: why honest answers about the future mislead you, and what to ask instead." },
-        { "kind": "text", "body": "This story comes from Clayton Christensen, a Harvard Business School professor, who told it in his MBA course. Harvard's Working Knowledge wrote it up in February 2011. The chain is not named." },
-        { "kind": "text", "body": "The chain wanted to sell more milkshakes. It did what most companies do. It built a profile of the typical milkshake buyer: their age, their income, their habits." },
-        { "kind": "text", "body": "Then it found people who fit that profile and asked them to describe the ideal milkshake. Thicker or thinner? Chunkier or smoother? More fruit? More chocolate?" },
-        { "kind": "text", "body": "People answered as honestly as they could. The chain changed the milkshake to match. Sales did not improve." },
-        { "kind": "text", "body": "Nobody lied. They were asked to imagine a better milkshake, so they imagined one. But the answers described a milkshake. They did not explain why anyone buys one." },
-        { "kind": "text", "body": "So the chain brought in one of Christensen's fellow researchers. He didn't start with questions. He spent a full day in one restaurant, writing down who bought milkshakes, when, and whether they drank them there." },
-        { "kind": "text", "body": "The pattern was a surprise. According to the article, 40 percent of the milkshakes were bought first thing in the morning, by commuters who took them to go." },
-        { "kind": "text", "body": "The next morning he came back. He stopped people leaving with a milkshake and asked what job they had bought it to do. Not what they wanted. What had just happened." },
-        { "kind": "text", "body": "Most gave a similar answer. A long, boring drive to work. One free hand. Not hungry yet, but they would be by 10 a.m. Work clothes on. In a hurry." },
-        { "kind": "text", "body": "A thick shake through a thin straw lasted the whole drive. It was tidier than a bagel or a doughnut. It kept them going until lunch." },
-        { "kind": "text", "body": "So the competition wasn't other milkshakes. It was bagels, doughnuts and a dull commute. No question about the ideal milkshake could have shown that." },
-        { "kind": "text", "body": "Christensen said the chain could now design a thicker morning shake, and a thinner one for parents with young children. The article does not say whether it did, or what happened to sales." },
-        { "kind": "source", "body": "Source: \"Clay Christensen's Milkshake Marketing\", Carmen Nobel, Harvard Business School Working Knowledge, 14 February 2011. The story is disputed. You'll see how in Deep." }
+        {
+          "kind": "hook",
+          "body": "A fast-food chain asked milkshake buyers how to make a better milkshake. They answered honestly. The chain made the changes. Sales didn't move. Today: why honest answers about the future mislead you, and what to ask instead."
+        },
+        {
+          "kind": "text",
+          "body": "This story comes from Clayton Christensen, a Harvard Business School professor, who told it in his MBA course. Harvard's Working Knowledge wrote it up in February 2011. The chain is not named."
+        },
+        {
+          "kind": "text",
+          "body": "The chain wanted to sell more milkshakes. It did what most companies do. It built a profile of the typical milkshake buyer: their age, their income, their habits."
+        },
+        {
+          "kind": "text",
+          "body": "Then it found people who fit that profile and asked them to describe the ideal milkshake. Thicker or thinner? Chunkier or smoother? More fruit? More chocolate?"
+        },
+        {
+          "kind": "text",
+          "body": "People answered as honestly as they could. The chain changed the milkshake to match. Sales did not improve."
+        },
+        {
+          "kind": "text",
+          "body": "Nobody lied. They were asked to imagine a better milkshake, so they imagined one. But the answers described a milkshake. They did not explain why anyone buys one."
+        },
+        {
+          "kind": "text",
+          "body": "So the chain brought in one of Christensen's fellow researchers. He didn't start with questions. He spent a full day in one restaurant, writing down who bought milkshakes, when, and whether they drank them there."
+        },
+        {
+          "kind": "text",
+          "body": "The pattern was a surprise. According to the article, 40 percent of the milkshakes were bought first thing in the morning, by commuters who took them to go."
+        },
+        {
+          "kind": "text",
+          "body": "The next morning he came back. He stopped people leaving with a milkshake and asked what job they had bought it to do. Not what they wanted. What had just happened."
+        },
+        {
+          "kind": "text",
+          "body": "Most gave a similar answer. A long, boring drive to work. One free hand. Not hungry yet, but they would be by 10 a.m. Work clothes on. In a hurry."
+        },
+        {
+          "kind": "text",
+          "body": "A thick shake through a thin straw lasted the whole drive. It was tidier than a bagel or a doughnut. It kept them going until lunch."
+        },
+        {
+          "kind": "text",
+          "body": "So the competition wasn't other milkshakes. It was bagels, doughnuts and a dull commute. No question about the ideal milkshake could have shown that."
+        },
+        {
+          "kind": "text",
+          "body": "Christensen said the chain could now design a thicker morning shake, and a thinner one for parents with young children. The article does not say whether it did, or what happened to sales."
+        },
+        {
+          "kind": "source",
+          "body": "Source: \"Clay Christensen's Milkshake Marketing\", Carmen Nobel, Harvard Business School Working Knowledge, 14 February 2011. The story is disputed. You'll see how in Deep."
+        }
       ]
     },
     {
@@ -36,15 +78,48 @@
       "title": "Why past beats future",
       "minutes": 4,
       "screens": [
-        { "kind": "text", "heading": "The idea", "body": "Ask about what people did, not what they would do. What they did is evidence. What they think they'd do is a guess, even when it's honest." },
-        { "kind": "text", "heading": "Why future questions fail", "body": "\"Would you use this?\" costs nothing to answer with yes. Saying no feels rude, especially to a founder who is clearly excited. So you collect kind answers, not true ones." },
-        { "kind": "text", "body": "People also predict themselves badly. They picture a week with spare time and good habits. Their real week is full, and your product has to fight everything already in it." },
-        { "kind": "text", "heading": "Why past questions work", "body": "\"Tell me about the last time\" asks for a memory, not an opinion. Memories come with details: a day, a tool, a cost, a person. Details are hard to invent just to be polite." },
-        { "kind": "text", "body": "The past also shows what people already spend on the problem: money, time, a workaround, an extra hire. If they've done nothing about it, it may not hurt enough to buy a fix." },
-        { "kind": "text", "heading": "Three things to distrust", "body": "Compliments (\"Love it!\"). Vague claims (\"We always…\", \"I'd definitely…\"). Future promises (\"We'd pay for that\"). None of them cost the speaker anything." },
-        { "kind": "text", "heading": "Three things to trust", "body": "A specific recent event. Money or time already spent. Something they tried and dropped, and why. Each one cost them something real." },
-        { "kind": "text", "heading": "How strong is the evidence?", "body": "This is practitioner advice, backed by cases like today's. I didn't find a controlled study that tests it in sales conversations. Treat it as strong craft, not settled science." },
-        { "kind": "text", "body": "Rob Fitzpatrick's book The Mom Test is built around this idea. You'll read part of it in Master." }
+        {
+          "kind": "text",
+          "heading": "The idea",
+          "body": "Ask about what people did, not what they would do. What they did is evidence. What they think they'd do is a guess, even when it's honest."
+        },
+        {
+          "kind": "text",
+          "heading": "Why future questions fail",
+          "body": "\"Would you use this?\" costs nothing to answer with yes. Saying no feels rude, especially to a founder who is clearly excited. So you collect kind answers, not true ones."
+        },
+        {
+          "kind": "text",
+          "body": "People also predict themselves badly. They picture a week with spare time and good habits. Their real week is full, and your product has to fight everything already in it."
+        },
+        {
+          "kind": "text",
+          "heading": "Why past questions work",
+          "body": "\"Tell me about the last time\" asks for a memory, not an opinion. Memories come with details: a day, a tool, a cost, a person. Details are hard to invent just to be polite."
+        },
+        {
+          "kind": "text",
+          "body": "The past also shows what people already spend on the problem: money, time, a workaround, an extra hire. If they've done nothing about it, it may not hurt enough to buy a fix."
+        },
+        {
+          "kind": "text",
+          "heading": "Three things to distrust",
+          "body": "Compliments (\"Love it!\"). Vague claims (\"We always…\", \"I'd definitely…\"). Future promises (\"We'd pay for that\"). None of them cost the speaker anything."
+        },
+        {
+          "kind": "text",
+          "heading": "Three things to trust",
+          "body": "A specific recent event. Money or time already spent. Something they tried and dropped, and why. Each one cost them something real."
+        },
+        {
+          "kind": "text",
+          "heading": "How strong is the evidence?",
+          "body": "This is practitioner advice, backed by cases like today's. I didn't find a controlled study that tests it in sales conversations. Treat it as strong craft, not settled science."
+        },
+        {
+          "kind": "text",
+          "body": "Rob Fitzpatrick's book The Mom Test is built around this idea. You'll read part of it in Master."
+        }
       ]
     },
     {
@@ -53,16 +128,235 @@
       "title": "The technique",
       "minutes": 4,
       "screens": [
-        { "kind": "text", "heading": "Three moves", "body": "1. Anchor on one real, recent event. 2. Dig into what happened. 3. Ask what they've already tried and paid. Only then talk about your idea, if at all." },
-        { "kind": "script", "heading": "1. Anchor", "lines": ["\"When did this last happen?\"", "\"Walk me through that day.\"", "\"What happened just before?\""] },
-        { "kind": "script", "heading": "2. Dig", "lines": ["\"What did you do next?\"", "\"Who else got involved?\"", "\"How long did that take?\"", "\"What did it cost you?\""] },
-        { "kind": "script", "heading": "3. What they've tried", "lines": ["\"What have you tried so far?\"", "\"What are you using now?\"", "\"What do you pay for it?\"", "\"Why did you stop using the last one?\""] },
-        { "kind": "swap", "heading": "Rewrite the question", "bad": "\"Would you use an AI receptionist?\"", "good": "\"How were calls handled last Monday morning?\"" },
-        { "kind": "swap", "bad": "\"How much would you pay for this?\"", "good": "\"What do you spend on this now, in money or staff time?\"" },
-        { "kind": "swap", "bad": "\"Do you think patients would like online booking?\"", "good": "\"How did your last ten new patients book?\"" },
-        { "kind": "script", "heading": "When they drift back to opinions", "lines": ["\"Can you tell me about the last time, specifically?\"", "\"When you say usually, what happened most recently?\""], "note": "Say it warmly. You're asking for their story, not correcting them." },
-        { "kind": "text", "heading": "Hold the pitch", "body": "Don't pitch until you've heard at least one specific story. Once you pitch, every answer is about your idea, not their life." },
-        { "kind": "text", "heading": "Use it honestly", "body": "This is for learning, not for trapping people. If their story shows they don't need you, believe it and say so. It saves you both months." }
+        {
+          "kind": "text",
+          "heading": "Three moves",
+          "body": "1. Anchor on one real, recent event. 2. Dig into what happened. 3. Ask what they've already tried and paid. Only then talk about your idea, if at all."
+        },
+        {
+          "kind": "script",
+          "heading": "1. Anchor",
+          "lines": [
+            "\"When did this last happen?\"",
+            "\"Walk me through that day.\"",
+            "\"What happened just before?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Dig",
+          "lines": [
+            "\"What did you do next?\"",
+            "\"Who else got involved?\"",
+            "\"How long did that take?\"",
+            "\"What did it cost you?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. What they've tried",
+          "lines": [
+            "\"What have you tried so far?\"",
+            "\"What are you using now?\"",
+            "\"What do you pay for it?\"",
+            "\"Why did you stop using the last one?\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "heading": "Rewrite the question",
+          "bad": "\"Would you use an AI receptionist?\"",
+          "good": "\"How were calls handled last Monday morning?\""
+        },
+        {
+          "kind": "swap",
+          "bad": "\"How much would you pay for this?\"",
+          "good": "\"What do you spend on this now, in money or staff time?\""
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Do you think patients would like online booking?\"",
+          "good": "\"How did your last ten new patients book?\""
+        },
+        {
+          "kind": "script",
+          "heading": "When they drift back to opinions",
+          "lines": [
+            "\"Can you tell me about the last time, specifically?\"",
+            "\"When you say usually, what happened most recently?\""
+          ],
+          "note": "Say it warmly. You're asking for their story, not correcting them."
+        },
+        {
+          "kind": "text",
+          "heading": "Hold the pitch",
+          "body": "Don't pitch until you've heard at least one specific story. Once you pitch, every answer is about your idea, not their life."
+        },
+        {
+          "kind": "text",
+          "heading": "Use it honestly",
+          "body": "This is for learning, not for trapping people. If their story shows they don't need you, believe it and say so. It saves you both months."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: spot the signal",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "heading": "Warm-up 1",
+          "body": "Eight things a customer might say. Sort each one: a fact about the past, an opinion, a promise about the future, or a compliment. Only one kind is real evidence."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"We'd definitely pay for something like that.\"",
+          "categories": [
+            "Past fact",
+            "Opinion",
+            "Future promise",
+            "Compliment"
+          ],
+          "answer": 2,
+          "why": "It costs nothing to say today. Nobody will hold them to it."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Last month we refunded three patients for double bookings.\"",
+          "categories": [
+            "Past fact",
+            "Opinion",
+            "Future promise",
+            "Compliment"
+          ],
+          "answer": 0,
+          "why": "A specific event with a real cost. This is what you're listening for."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Honestly, this is a brilliant idea.\"",
+          "categories": [
+            "Past fact",
+            "Opinion",
+            "Future promise",
+            "Compliment"
+          ],
+          "answer": 3,
+          "why": "It feels good and tells you nothing about their problem."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Most clinics would want this.\"",
+          "categories": [
+            "Past fact",
+            "Opinion",
+            "Future promise",
+            "Compliment"
+          ],
+          "answer": 1,
+          "why": "A guess about other people. Ask about their own last week."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I spent Sunday evening fixing the staff rota in Excel.\"",
+          "categories": [
+            "Past fact",
+            "Opinion",
+            "Future promise",
+            "Compliment"
+          ],
+          "answer": 0,
+          "why": "A real event, with time already spent. Ask how often it happens."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I'd probably switch if the price was right.\"",
+          "categories": [
+            "Past fact",
+            "Opinion",
+            "Future promise",
+            "Compliment"
+          ],
+          "answer": 2,
+          "why": "A hedged promise. Ask what made them switch the last time they changed tools."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"We pay a part-timer £600 a month just to answer the phone.\"",
+          "categories": [
+            "Past fact",
+            "Opinion",
+            "Future promise",
+            "Compliment"
+          ],
+          "answer": 0,
+          "why": "Money already spent on the problem. The strongest signal of all."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Missed calls are a huge problem in our industry.\"",
+          "categories": [
+            "Past fact",
+            "Opinion",
+            "Future promise",
+            "Compliment"
+          ],
+          "answer": 1,
+          "why": "It's about an industry, not their week. Ask: \"When did you last miss one?\""
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "heading": "Warm-up 2",
+          "body": "Five weak questions. Say a better one out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Would you use an app that reminds patients about appointments?\"",
+          "model": "\"How did you remind patients about appointments last week?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Are missed calls a problem for you?\"",
+          "model": "\"When did you last miss a call you wish you'd taken? What happened next?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"If we built this, would you switch?\"",
+          "model": "\"The last time you changed software, what made you switch?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Do you think your team would use a new tool?\"",
+          "model": "\"What was the last tool your team started using? How did that go?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"What features would you want?\"",
+          "model": "\"Walk me through the last time you did this task, step by step.\""
+        }
       ]
     },
     {
@@ -76,9 +370,24 @@
           "practice": true,
           "situation": "Priya runs a dental clinic in Chennai. You sell AI call handling. You've just said hello. What's your first question?",
           "options": [
-            { "text": "\"Would an AI receptionist help your clinic?\"", "reaction": "Priya: \"Yes, maybe. Sounds useful.\" She's polite. You've learned nothing.", "why": "A yes costs her nothing. You asked her to imagine, so she imagined.", "best": false },
-            { "text": "\"Tell me about the last day the phones got out of hand.\"", "reaction": "Priya: \"Last Monday. Two staff were off. We missed a lot of calls before eleven and lost two new patients.\"", "why": "A real day gives you facts: when, how bad, and what it cost.", "best": true },
-            { "text": "\"Our AI answers calls 24/7 in Tamil and English.\"", "reaction": "Priya: \"Okay. How much is it?\" Now she's judging your pitch, not telling you about her clinic.", "why": "Pitching first turns discovery into a price check.", "best": false }
+            {
+              "text": "\"Would an AI receptionist help your clinic?\"",
+              "reaction": "Priya: \"Yes, maybe. Sounds useful.\" She's polite. You've learned nothing.",
+              "why": "A yes costs her nothing. You asked her to imagine, so she imagined.",
+              "best": false
+            },
+            {
+              "text": "\"Tell me about the last day the phones got out of hand.\"",
+              "reaction": "Priya: \"Last Monday. Two staff were off. We missed a lot of calls before eleven and lost two new patients.\"",
+              "why": "A real day gives you facts: when, how bad, and what it cost.",
+              "best": true
+            },
+            {
+              "text": "\"Our AI answers calls 24/7 in Tamil and English.\"",
+              "reaction": "Priya: \"Okay. How much is it?\" Now she's judging your pitch, not telling you about her clinic.",
+              "why": "Pitching first turns discovery into a price check.",
+              "best": false
+            }
           ]
         },
         {
@@ -86,9 +395,24 @@
           "practice": true,
           "situation": "Tom manages the office at a UK accountancy firm. He says: \"We'd definitely use automated document chasing.\" What do you say next?",
           "options": [
-            { "text": "\"Great! Shall I send a proposal?\"", "reaction": "Tom: \"Sure, send it over.\" Then three weeks of silence.", "why": "\"Definitely\" about the future is a compliment, not a commitment.", "best": false },
-            { "text": "\"When did you last chase a client for documents? How did it go?\"", "reaction": "Tom: \"This morning. I sent twelve reminder emails. January is the worst month.\"", "why": "Now you know it's daily and seasonal, and roughly what it costs him.", "best": true },
-            { "text": "\"How much would you pay for that?\"", "reaction": "Tom: \"No idea… a hundred pounds a month?\" A number he'll never be held to.", "why": "A price for something imaginary is a guess.", "best": false }
+            {
+              "text": "\"Great! Shall I send a proposal?\"",
+              "reaction": "Tom: \"Sure, send it over.\" Then three weeks of silence.",
+              "why": "\"Definitely\" about the future is a compliment, not a commitment.",
+              "best": false
+            },
+            {
+              "text": "\"When did you last chase a client for documents? How did it go?\"",
+              "reaction": "Tom: \"This morning. I sent twelve reminder emails. January is the worst month.\"",
+              "why": "Now you know it's daily and seasonal, and roughly what it costs him.",
+              "best": true
+            },
+            {
+              "text": "\"How much would you pay for that?\"",
+              "reaction": "Tom: \"No idea… a hundred pounds a month?\" A number he'll never be held to.",
+              "why": "A price for something imaginary is a guess.",
+              "best": false
+            }
           ]
         },
         {
@@ -96,9 +420,24 @@
           "practice": true,
           "situation": "Maria owns a heating and cooling company in Texas. She says: \"We usually lose some leads after hours.\" What next?",
           "options": [
-            { "text": "\"How many leads do you lose a month?\"", "reaction": "Maria: \"Maybe ten? Could be more.\" A guess, said confidently.", "why": "Better than a pitch, but you asked for an average, not an event.", "best": false },
-            { "text": "\"Think of the last after-hours call you missed. What happened?\"", "reaction": "Maria: \"Last Thursday, 8 p.m. A woman with no AC. We called back at eight the next morning. She'd already booked someone else.\"", "why": "One real, lost job tells you more than an estimate.", "best": true },
-            { "text": "\"That's exactly what we solve.\"", "reaction": "Maria: \"Everyone says that.\" She's now guarded.", "why": "You claimed the fix before you understood the problem.", "best": false }
+            {
+              "text": "\"How many leads do you lose a month?\"",
+              "reaction": "Maria: \"Maybe ten? Could be more.\" A guess, said confidently.",
+              "why": "Better than a pitch, but you asked for an average, not an event.",
+              "best": false
+            },
+            {
+              "text": "\"Think of the last after-hours call you missed. What happened?\"",
+              "reaction": "Maria: \"Last Thursday, 8 p.m. A woman with no AC. We called back at eight the next morning. She'd already booked someone else.\"",
+              "why": "One real, lost job tells you more than an estimate.",
+              "best": true
+            },
+            {
+              "text": "\"That's exactly what we solve.\"",
+              "reaction": "Maria: \"Everyone says that.\" She's now guarded.",
+              "why": "You claimed the fix before you understood the problem.",
+              "best": false
+            }
           ]
         },
         {
@@ -106,9 +445,24 @@
           "practice": true,
           "situation": "Raj owns a restaurant in Bengaluru. You ask what he's tried for online reviews. He says: \"Nothing, really.\" What does that tell you?",
           "options": [
-            { "text": "\"Nobody's solved it for him. He needs us.\"", "reaction": "You book a demo. Raj doesn't turn up.", "why": "Doing nothing is often a sign the problem is small.", "best": false },
-            { "text": "Ask: \"What's stopped it being a priority?\"", "reaction": "Raj: \"Honestly, footfall's fine. Reviews don't keep me up at night.\"", "why": "You learned it isn't a burning problem, and saved yourself three calls.", "best": true },
-            { "text": "Offer a free trial so he tries something.", "reaction": "Raj agrees, then never logs in.", "why": "Free doesn't create a need. It only hides that there isn't one.", "best": false }
+            {
+              "text": "\"Nobody's solved it for him. He needs us.\"",
+              "reaction": "You book a demo. Raj doesn't turn up.",
+              "why": "Doing nothing is often a sign the problem is small.",
+              "best": false
+            },
+            {
+              "text": "Ask: \"What's stopped it being a priority?\"",
+              "reaction": "Raj: \"Honestly, footfall's fine. Reviews don't keep me up at night.\"",
+              "why": "You learned it isn't a burning problem, and saved yourself three calls.",
+              "best": true
+            },
+            {
+              "text": "Offer a free trial so he tries something.",
+              "reaction": "Raj agrees, then never logs in.",
+              "why": "Free doesn't create a need. It only hides that there isn't one.",
+              "best": false
+            }
           ]
         },
         {
@@ -116,9 +470,24 @@
           "practice": true,
           "situation": "Fatima runs a physiotherapy practice in Birmingham. Her booking system works. She can't think of a recent problem. What do you do?",
           "options": [
-            { "text": "Keep probing until you find a pain you can make bigger.", "reaction": "Fatima gets defensive: \"Honestly, it's fine.\" The call ends cold.", "why": "Inflating someone's pain to sell is manipulation, and people feel it.", "best": false },
-            { "text": "\"Sounds like it works. If you could change one thing, what would it be?\" Then accept the answer.", "reaction": "Fatima: \"Maybe reminders in Urdu. Not urgent.\" You note it and thank her.", "why": "You learn honestly, leave a good impression, and don't waste a pitch.", "best": true },
-            { "text": "Pitch anyway. You might get lucky.", "reaction": "Fatima listens politely and says she'll think about it.", "why": "\"I'll think about it\" after no pain usually means no.", "best": false }
+            {
+              "text": "Keep probing until you find a pain you can make bigger.",
+              "reaction": "Fatima gets defensive: \"Honestly, it's fine.\" The call ends cold.",
+              "why": "Inflating someone's pain to sell is manipulation, and people feel it.",
+              "best": false
+            },
+            {
+              "text": "\"Sounds like it works. If you could change one thing, what would it be?\" Then accept the answer.",
+              "reaction": "Fatima: \"Maybe reminders in Urdu. Not urgent.\" You note it and thank her.",
+              "why": "You learn honestly, leave a good impression, and don't waste a pitch.",
+              "best": true
+            },
+            {
+              "text": "Pitch anyway. You might get lucky.",
+              "reaction": "Fatima listens politely and says she'll think about it.",
+              "why": "\"I'll think about it\" after no pain usually means no.",
+              "best": false
+            }
           ]
         }
       ]
@@ -129,20 +498,65 @@
       "title": "Second case: QuickBooks",
       "minutes": 8,
       "screens": [
-        { "kind": "text", "body": "Second case: software, not food. Intuit made Quicken, a program for managing household money. Scott Cook, a co-founder, has told this story in interviews in 2004 and 2014." },
-        { "kind": "text", "body": "Intuit surveyed Quicken users to understand them. One answer made no sense. About half of them said they were businesses." },
-        { "kind": "text", "body": "Cook thought it must be a mistake. Maybe those people just had their only computer at the office. In the 2014 interview, CEO Brad Smith said Cook told the market researchers to ignore the data." },
-        { "kind": "text", "body": "Cook said it bugged him for years. Why did so many people keep giving the \"wrong\" answer?" },
-        { "kind": "text", "body": "So Intuit did the simple thing. It called some of those users and asked what they were actually doing with Quicken, and why." },
-        { "kind": "text", "body": "They really were businesses, running their business accounts on a home product." },
-        { "kind": "text", "body": "That broke an accepted rule. Business accounting meant debits, credits, journals and ledgers. Accountants said so, and rival products were built that way." },
-        { "kind": "text", "body": "But these owners didn't think in debits and credits. They thought in checks written and invoices sent. Cook said in 2004 that most small businesses couldn't use debit and credit accounting." },
-        { "kind": "text", "body": "Intuit built QuickBooks around what these owners already did: business accounting that worked like a checkbook. Brad Smith called it accounting software without the accounting in it." },
-        { "kind": "text", "body": "Cook's 2004 interview adds a second surprise. Mid-sized firms made up about 5% of QuickBooks customers, which looked minor. Then Intuit compared that with rivals built for mid-sized firms, and found it had more customers than they did." },
-        { "kind": "text", "heading": "What to notice", "body": "Intuit didn't trust opinions about a future product. It trusted a record of what people had already done, then phoned them and asked about it." },
-        { "kind": "text", "heading": "And the delay", "body": "The evidence sat in Intuit's own survey for years because it didn't fit what the founders believed. Past behaviour only helps if you let it surprise you." },
-        { "kind": "text", "heading": "Your version", "body": "Your clients leave traces too: a spreadsheet, a WhatsApp group, sticky notes, a part-time person. When you see a workaround, ask: \"When did you start doing it this way? Why?\"" },
-        { "kind": "source", "body": "Sources: Cook and Smith interviewed by Gail Perry, CPA Practice Advisor, 7 June 2014. Cook interviewed by Tony Kontzer, InformationWeek, 16 November 2004. Launch dates differ between secondary sources, so they're left out." }
+        {
+          "kind": "text",
+          "body": "Second case: software, not food. Intuit made Quicken, a program for managing household money. Scott Cook, a co-founder, has told this story in interviews in 2004 and 2014."
+        },
+        {
+          "kind": "text",
+          "body": "Intuit surveyed Quicken users to understand them. One answer made no sense. About half of them said they were businesses."
+        },
+        {
+          "kind": "text",
+          "body": "Cook thought it must be a mistake. Maybe those people just had their only computer at the office. In the 2014 interview, CEO Brad Smith said Cook told the market researchers to ignore the data."
+        },
+        {
+          "kind": "text",
+          "body": "Cook said it bugged him for years. Why did so many people keep giving the \"wrong\" answer?"
+        },
+        {
+          "kind": "text",
+          "body": "So Intuit did the simple thing. It called some of those users and asked what they were actually doing with Quicken, and why."
+        },
+        {
+          "kind": "text",
+          "body": "They really were businesses, running their business accounts on a home product."
+        },
+        {
+          "kind": "text",
+          "body": "That broke an accepted rule. Business accounting meant debits, credits, journals and ledgers. Accountants said so, and rival products were built that way."
+        },
+        {
+          "kind": "text",
+          "body": "But these owners didn't think in debits and credits. They thought in checks written and invoices sent. Cook said in 2004 that most small businesses couldn't use debit and credit accounting."
+        },
+        {
+          "kind": "text",
+          "body": "Intuit built QuickBooks around what these owners already did: business accounting that worked like a checkbook. Brad Smith called it accounting software without the accounting in it."
+        },
+        {
+          "kind": "text",
+          "body": "Cook's 2004 interview adds a second surprise. Mid-sized firms made up about 5% of QuickBooks customers, which looked minor. Then Intuit compared that with rivals built for mid-sized firms, and found it had more customers than they did."
+        },
+        {
+          "kind": "text",
+          "heading": "What to notice",
+          "body": "Intuit didn't trust opinions about a future product. It trusted a record of what people had already done, then phoned them and asked about it."
+        },
+        {
+          "kind": "text",
+          "heading": "And the delay",
+          "body": "The evidence sat in Intuit's own survey for years because it didn't fit what the founders believed. Past behaviour only helps if you let it surprise you."
+        },
+        {
+          "kind": "text",
+          "heading": "Your version",
+          "body": "Your clients leave traces too: a spreadsheet, a WhatsApp group, sticky notes, a part-time person. When you see a workaround, ask: \"When did you start doing it this way? Why?\""
+        },
+        {
+          "kind": "source",
+          "body": "Sources: Cook and Smith interviewed by Gail Perry, CPA Practice Advisor, 7 June 2014. Cook interviewed by Tony Kontzer, InformationWeek, 16 November 2004. Launch dates differ between secondary sources, so they're left out."
+        }
       ]
     },
     {
@@ -151,17 +565,58 @@
       "title": "When it fails or backfires",
       "minutes": 7,
       "screens": [
-        { "kind": "text", "body": "Past questions aren't magic. Here is where they break, and how to notice." },
-        { "kind": "text", "heading": "1. Memory isn't a recording", "body": "People forget, round numbers off, and tell a tidier story than what happened. Ask about the last time, not \"usually\". Where you can, look at records: emails, invoices, call logs." },
-        { "kind": "text", "heading": "2. Nothing to look back on", "body": "If nobody has done the thing before, there's no past to ask about. Ask about the nearest thing instead: what they do today to get the same result." },
-        { "kind": "text", "heading": "3. Leading the witness", "body": "\"Last time the phones were chaos, that was stressful, wasn't it?\" is a question about the past with the answer built in. Ask open questions, then stay quiet." },
-        { "kind": "text", "heading": "4. It feels like an audit", "body": "Rapid-fire \"when, who, how much\" feels like an interrogation. Say why you're asking, share a little about yourself, and follow their story, not your list." },
-        { "kind": "text", "heading": "5. One story isn't a market", "body": "One painful Monday doesn't mean every clinic will pay. Look for the same story from several people, and for money they already spend." },
-        { "kind": "text", "heading": "6. Today's story is disputed", "body": "Tony Ulwick, who developed a rival jobs-to-be-done method, wrote in 2013 that the milkshake example is flawed. He argues the real job was \"get breakfast on the go\", not \"make the commute interesting\"." },
-        { "kind": "text", "body": "Ulwick also wrote that, as far as he knew, no restaurant had launched a breakthrough breakfast milkshake. The article names no chain and reports no sales result. Treat the story as an illustration of a method, not proof that it works." },
-        { "kind": "text", "heading": "7. Using it to manipulate", "body": "Digging into someone's past pain to make it feel bigger, then selling to the fear, is manipulation. If the pain is small, let them keep their money." },
-        { "kind": "text", "heading": "Spot it when it's done to you", "body": "A seller who asks about your problems but never says when you might not need them is steering, not learning. Ask them: \"Who is this not a good fit for?\"" },
-        { "kind": "source", "body": "Source: \"Customer Segmentation Is Soured by Milkshake Marketing\", Tony Ulwick, Strategyn, 16 January 2013. Ulwick sells a competing method, so weigh his view with that in mind." }
+        {
+          "kind": "text",
+          "body": "Past questions aren't magic. Here is where they break, and how to notice."
+        },
+        {
+          "kind": "text",
+          "heading": "1. Memory isn't a recording",
+          "body": "People forget, round numbers off, and tell a tidier story than what happened. Ask about the last time, not \"usually\". Where you can, look at records: emails, invoices, call logs."
+        },
+        {
+          "kind": "text",
+          "heading": "2. Nothing to look back on",
+          "body": "If nobody has done the thing before, there's no past to ask about. Ask about the nearest thing instead: what they do today to get the same result."
+        },
+        {
+          "kind": "text",
+          "heading": "3. Leading the witness",
+          "body": "\"Last time the phones were chaos, that was stressful, wasn't it?\" is a question about the past with the answer built in. Ask open questions, then stay quiet."
+        },
+        {
+          "kind": "text",
+          "heading": "4. It feels like an audit",
+          "body": "Rapid-fire \"when, who, how much\" feels like an interrogation. Say why you're asking, share a little about yourself, and follow their story, not your list."
+        },
+        {
+          "kind": "text",
+          "heading": "5. One story isn't a market",
+          "body": "One painful Monday doesn't mean every clinic will pay. Look for the same story from several people, and for money they already spend."
+        },
+        {
+          "kind": "text",
+          "heading": "6. Today's story is disputed",
+          "body": "Tony Ulwick, who developed a rival jobs-to-be-done method, wrote in 2013 that the milkshake example is flawed. He argues the real job was \"get breakfast on the go\", not \"make the commute interesting\"."
+        },
+        {
+          "kind": "text",
+          "body": "Ulwick also wrote that, as far as he knew, no restaurant had launched a breakthrough breakfast milkshake. The article names no chain and reports no sales result. Treat the story as an illustration of a method, not proof that it works."
+        },
+        {
+          "kind": "text",
+          "heading": "7. Using it to manipulate",
+          "body": "Digging into someone's past pain to make it feel bigger, then selling to the fear, is manipulation. If the pain is small, let them keep their money."
+        },
+        {
+          "kind": "text",
+          "heading": "Spot it when it's done to you",
+          "body": "A seller who asks about your problems but never says when you might not need them is steering, not learning. Ask them: \"Who is this not a good fit for?\""
+        },
+        {
+          "kind": "source",
+          "body": "Source: \"Customer Segmentation Is Soured by Milkshake Marketing\", Tony Ulwick, Strategyn, 16 January 2013. Ulwick sells a competing method, so weigh his view with that in mind."
+        }
       ]
     },
     {
@@ -176,39 +631,138 @@
           "setup": "Sarah runs operations for a physiotherapy clinic with three sites in Manchester. She agreed to a 20-minute call. You offer AI for patient intake. Your choices change how it ends.",
           "start": "n1",
           "nodes": [
-            { "id": "n1", "line": "Sarah: \"Thanks for making time. So, what is it you do?\"", "choices": [
-              { "text": "\"We build AI agents that automate patient intake. Can I show you a quick demo?\"", "next": "n2a", "why": "You pitched before learning anything about her clinic." },
-              { "text": "\"Short version: we automate admin for clinics. Before I say more, how does intake work for you now?\"", "next": "n2b", "why": "You answered her question briefly, then moved to her world." }
-            ]},
-            { "id": "n2a", "line": "Sarah watches the demo. \"Looks slick. We'd probably use something like that eventually.\"", "choices": [
-              { "text": "\"Great. Shall I send pricing?\"", "next": "end_polite", "why": "\"Probably, eventually\" is a compliment, not a commitment." },
-              { "text": "\"Thanks. Can I step back? When did intake last go wrong for you?\"", "next": "n3", "why": "A good recovery. You've gone back to a real event." }
-            ]},
-            { "id": "n2b", "line": "Sarah: \"Patients fill in a paper form. Then reception types it into our system.\"", "choices": [
-              { "text": "\"Tell me about the last time that caused a problem.\"", "next": "n3", "why": "An anchor on a real event." },
-              { "text": "\"Would it help if patients filled it in online?\"", "next": "n2c", "why": "That asks her to imagine a future." }
-            ]},
-            { "id": "n2c", "line": "Sarah: \"Probably, yes. Most people like doing things online.\"", "choices": [
-              { "text": "\"Great. So online intake is a priority for you?\"", "next": "end_polite", "why": "You turned a polite guess into a \"priority\"." },
-              { "text": "\"Fair. When did the paper process last cost you something?\"", "next": "n3", "why": "A good recovery, back to the past." }
-            ]},
-            { "id": "n3", "line": "Sarah: \"Last Tuesday, actually. A new patient's allergy note was typed in wrong. The physio caught it, but the patient complained.\"", "choices": [
-              { "text": "\"That's serious. Our system removes typing errors completely.\"", "next": "end_polite", "why": "You pitched at the first sign of pain, and overclaimed." },
-              { "text": "\"What happened after the complaint?\"", "next": "n4", "why": "You kept digging into the event." }
-            ]},
-            { "id": "n4", "line": "Sarah: \"We spent most of a day on it. Now reception double-checks every form. That's roughly an extra hour a day, across three sites.\"", "choices": [
-              { "text": "\"Have you tried anything to fix it?\"", "next": "n5", "why": "You asked what she has already tried and paid for." },
-              { "text": "\"An extra hour a day? That's a huge cost. You must need this urgently.\"", "next": "end_pushy", "why": "You inflated her pain and told her how to feel." }
-            ]},
-            { "id": "n5", "line": "Sarah: \"We trialled an online form tool last year. Staff stopped using it after two months. It didn't connect to our booking system.\"", "choices": [
-              { "text": "\"Why did it fail, exactly? And who chose it?\"", "next": "end_good", "why": "You learned what failed before, and who decides." },
-              { "text": "\"Ours connects to everything, don't worry.\"", "next": "end_polite", "why": "A promise, with no idea which booking system she uses." }
-            ]}
+            {
+              "id": "n1",
+              "line": "Sarah: \"Thanks for making time. So, what is it you do?\"",
+              "choices": [
+                {
+                  "text": "\"We build AI agents that automate patient intake. Can I show you a quick demo?\"",
+                  "next": "n2a",
+                  "why": "You pitched before learning anything about her clinic."
+                },
+                {
+                  "text": "\"Short version: we automate admin for clinics. Before I say more, how does intake work for you now?\"",
+                  "next": "n2b",
+                  "why": "You answered her question briefly, then moved to her world."
+                }
+              ]
+            },
+            {
+              "id": "n2a",
+              "line": "Sarah watches the demo. \"Looks slick. We'd probably use something like that eventually.\"",
+              "choices": [
+                {
+                  "text": "\"Great. Shall I send pricing?\"",
+                  "next": "end_polite",
+                  "why": "\"Probably, eventually\" is a compliment, not a commitment."
+                },
+                {
+                  "text": "\"Thanks. Can I step back? When did intake last go wrong for you?\"",
+                  "next": "n3",
+                  "why": "A good recovery. You've gone back to a real event."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Sarah: \"Patients fill in a paper form. Then reception types it into our system.\"",
+              "choices": [
+                {
+                  "text": "\"Tell me about the last time that caused a problem.\"",
+                  "next": "n3",
+                  "why": "An anchor on a real event."
+                },
+                {
+                  "text": "\"Would it help if patients filled it in online?\"",
+                  "next": "n2c",
+                  "why": "That asks her to imagine a future."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Sarah: \"Probably, yes. Most people like doing things online.\"",
+              "choices": [
+                {
+                  "text": "\"Great. So online intake is a priority for you?\"",
+                  "next": "end_polite",
+                  "why": "You turned a polite guess into a \"priority\"."
+                },
+                {
+                  "text": "\"Fair. When did the paper process last cost you something?\"",
+                  "next": "n3",
+                  "why": "A good recovery, back to the past."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Sarah: \"Last Tuesday, actually. A new patient's allergy note was typed in wrong. The physio caught it, but the patient complained.\"",
+              "choices": [
+                {
+                  "text": "\"That's serious. Our system removes typing errors completely.\"",
+                  "next": "end_polite",
+                  "why": "You pitched at the first sign of pain, and overclaimed."
+                },
+                {
+                  "text": "\"What happened after the complaint?\"",
+                  "next": "n4",
+                  "why": "You kept digging into the event."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Sarah: \"We spent most of a day on it. Now reception double-checks every form. That's roughly an extra hour a day, across three sites.\"",
+              "choices": [
+                {
+                  "text": "\"Have you tried anything to fix it?\"",
+                  "next": "n5",
+                  "why": "You asked what she has already tried and paid for."
+                },
+                {
+                  "text": "\"An extra hour a day? That's a huge cost. You must need this urgently.\"",
+                  "next": "end_pushy",
+                  "why": "You inflated her pain and told her how to feel."
+                }
+              ]
+            },
+            {
+              "id": "n5",
+              "line": "Sarah: \"We trialled an online form tool last year. Staff stopped using it after two months. It didn't connect to our booking system.\"",
+              "choices": [
+                {
+                  "text": "\"Why did it fail, exactly? And who chose it?\"",
+                  "next": "end_good",
+                  "why": "You learned what failed before, and who decides."
+                },
+                {
+                  "text": "\"Ours connects to everything, don't worry.\"",
+                  "next": "end_polite",
+                  "why": "A promise, with no idea which booking system she uses."
+                }
+              ]
+            }
           ],
           "endings": [
-            { "id": "end_good", "title": "You learned what you needed", "body": "You have a real incident, its cost (about an hour a day), a failed past purchase, why it failed, and who decides. Your next call now has a reason to exist.", "good": true },
-            { "id": "end_polite", "title": "Polite, but empty", "body": "Sarah was kind, and you have no facts. You'll probably hear \"sounds interesting\", then nothing.", "good": false },
-            { "id": "end_pushy", "title": "She pulled back", "body": "Sarah goes cooler: \"It's manageable.\" Telling people their problem is worse than they think makes them defend how they work now.", "good": false }
+            {
+              "id": "end_good",
+              "title": "You learned what you needed",
+              "body": "You have a real incident, its cost (about an hour a day), a failed past purchase, why it failed, and who decides. Your next call now has a reason to exist.",
+              "good": true
+            },
+            {
+              "id": "end_polite",
+              "title": "Polite, but empty",
+              "body": "Sarah was kind, and you have no facts. You'll probably hear \"sounds interesting\", then nothing.",
+              "good": false
+            },
+            {
+              "id": "end_pushy",
+              "title": "She pulled back",
+              "body": "Sarah goes cooler: \"It's manageable.\" Telling people their problem is worse than they think makes them defend how they work now.",
+              "good": false
+            }
           ]
         }
       ]
@@ -246,7 +800,10 @@
             "Write the rules in your own words, in notes/books.",
             "Pick one question you asked recently that breaks a rule. Rewrite it."
           ],
-          "link": { "label": "The Mom Test (official site)", "url": "https://www.momtestbook.com/" }
+          "link": {
+            "label": "The Mom Test (official site)",
+            "url": "https://www.momtestbook.com/"
+          }
         }
       ]
     },
@@ -310,18 +867,73 @@
     }
   ],
   "sources": [
-    { "id": "hbs-milkshake", "title": "Clay Christensen's Milkshake Marketing", "author": "Carmen Nobel, HBS Working Knowledge", "url": "https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing", "location": "Section \"Hiring A Milkshake\"", "checkedOn": "2027-01-01", "note": "Published 14 Feb 2011. Chain unnamed. The 40% figure is from this article. It says the chain 'could' respond, and reports no sales result." },
-    { "id": "strategyn-ulwick", "title": "Customer Segmentation Is Soured by Milkshake Marketing", "author": "Tony Ulwick, Strategyn", "url": "https://strategyn.com/market-segmentation-is-soured-by-milkshake-marketing/", "location": "Whole article", "checkedOn": "2027-01-01", "note": "Published 16 Jan 2013. Critique by the founder of a competing method." },
-    { "id": "cpa-quickbooks", "title": "The Evolution of Small Business Accounting Software", "author": "Gail Perry, CPA Practice Advisor", "url": "https://www.cpapracticeadvisor.com/2014/06/07/the-evolution-of-small-business-accounting-software/15516/", "location": "Interview with Scott Cook and Brad Smith, \"How did it begin?\"", "checkedOn": "2027-01-01", "note": "Published 7 June 2014. Source for the survey (half were businesses), ignoring the data, calling users, and 'accounting without the accounting'." },
-    { "id": "iweek-cook", "title": "Q&A With Scott Cook: Intuit Founder On Expansion And Customer-Driven Innovation", "author": "Tony Kontzer, InformationWeek", "url": "https://www.informationweek.com/software-services/q-a-with-scott-cook-intuit-founder-on-expansion-and-customer-driven-innovation", "location": "First answer", "checkedOn": "2027-01-01", "note": "Published 16 Nov 2004. Source for 'couldn't use debit/credit accounting' and the 5% mid-market finding." },
-    { "id": "momtest", "title": "The Mom Test", "author": "Rob Fitzpatrick", "url": "https://www.momtestbook.com/", "location": "Official book site", "checkedOn": "2027-01-01", "note": "Book not read by me. Chapter numbers not given." }
+    {
+      "id": "hbs-milkshake",
+      "title": "Clay Christensen's Milkshake Marketing",
+      "author": "Carmen Nobel, HBS Working Knowledge",
+      "url": "https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing",
+      "location": "Section \"Hiring A Milkshake\"",
+      "checkedOn": "2027-01-01",
+      "note": "Published 14 Feb 2011. Chain unnamed. The 40% figure is from this article. It says the chain 'could' respond, and reports no sales result."
+    },
+    {
+      "id": "strategyn-ulwick",
+      "title": "Customer Segmentation Is Soured by Milkshake Marketing",
+      "author": "Tony Ulwick, Strategyn",
+      "url": "https://strategyn.com/market-segmentation-is-soured-by-milkshake-marketing/",
+      "location": "Whole article",
+      "checkedOn": "2027-01-01",
+      "note": "Published 16 Jan 2013. Critique by the founder of a competing method."
+    },
+    {
+      "id": "cpa-quickbooks",
+      "title": "The Evolution of Small Business Accounting Software",
+      "author": "Gail Perry, CPA Practice Advisor",
+      "url": "https://www.cpapracticeadvisor.com/2014/06/07/the-evolution-of-small-business-accounting-software/15516/",
+      "location": "Interview with Scott Cook and Brad Smith, \"How did it begin?\"",
+      "checkedOn": "2027-01-01",
+      "note": "Published 7 June 2014. Source for the survey (half were businesses), ignoring the data, calling users, and 'accounting without the accounting'."
+    },
+    {
+      "id": "iweek-cook",
+      "title": "Q&A With Scott Cook: Intuit Founder On Expansion And Customer-Driven Innovation",
+      "author": "Tony Kontzer, InformationWeek",
+      "url": "https://www.informationweek.com/software-services/q-a-with-scott-cook-intuit-founder-on-expansion-and-customer-driven-innovation",
+      "location": "First answer",
+      "checkedOn": "2027-01-01",
+      "note": "Published 16 Nov 2004. Source for 'couldn't use debit/credit accounting' and the 5% mid-market finding."
+    },
+    {
+      "id": "momtest",
+      "title": "The Mom Test",
+      "author": "Rob Fitzpatrick",
+      "url": "https://www.momtestbook.com/",
+      "location": "Official book site",
+      "checkedOn": "2027-01-01",
+      "note": "Book not read by me. Chapter numbers not given."
+    }
   ],
   "cards": [
-    { "front": "Why is \"Would you use this?\" a weak question?", "back": "Yes costs nothing and no feels rude. You get kind answers, not true ones." },
-    { "front": "Three things to distrust in a customer conversation", "back": "Compliments, vague claims (\"usually\", \"definitely\"), and future promises." },
-    { "front": "The three moves", "back": "Anchor on a recent event. Dig into what happened. Ask what they've tried and paid." },
-    { "front": "Rewrite: \"How much would you pay for this?\"", "back": "\"What do you spend on this now, in money or staff time?\"" },
-    { "front": "What did Intuit learn by calling Quicken users who said they were businesses?", "back": "They were small businesses keeping their books in a home product, because they didn't want debits and credits." }
+    {
+      "front": "Why is \"Would you use this?\" a weak question?",
+      "back": "Yes costs nothing and no feels rude. You get kind answers, not true ones."
+    },
+    {
+      "front": "Three things to distrust in a customer conversation",
+      "back": "Compliments, vague claims (\"usually\", \"definitely\"), and future promises."
+    },
+    {
+      "front": "The three moves",
+      "back": "Anchor on a recent event. Dig into what happened. Ask what they've tried and paid."
+    },
+    {
+      "front": "Rewrite: \"How much would you pay for this?\"",
+      "back": "\"What do you spend on this now, in money or staff time?\""
+    },
+    {
+      "front": "What did Intuit learn by calling Quicken users who said they were businesses?",
+      "back": "They were small businesses keeping their books in a home product, because they didn't want debits and credits."
+    }
   ],
   "unverified": [
     "Whether the chain in the milkshake story acted on the findings, and what happened to its sales. The source doesn't say.",

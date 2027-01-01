@@ -1,12 +1,13 @@
 import TabBar from "@/components/TabBar";
+import ReviewDeck from "@/components/ReviewDeck";
+import { publishedDays } from "@/lib/content";
+import { deckDays, screenIndex } from "@/lib/pageData";
 
 export default function Page() {
+  const days = publishedDays();
   return (
     <div className="tab-page">
-      <main className="list-page">
-        <h1>Review</h1>
-        <p>Spaced review cards arrive in Phase 4.</p>
-      </main>
+      <ReviewDeck deck={deckDays(days)} screens={screenIndex(days)} />
       <TabBar active="Review" />
     </div>
   );

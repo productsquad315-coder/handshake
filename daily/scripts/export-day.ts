@@ -38,6 +38,8 @@ function screen(s: Screen): string[] {
     case "record": return [`**Record (practice).** ${s.prompt}`, `- Model answer: ${s.modelAnswer}`, ...s.checklist.map((c) => `- [ ] ${c}`)];
     case "task": return [`**${s.heading}.** ${s.body}`, ...(s.steps ?? []).map((x, i) => `${i + 1}. ${x}`), ...(s.link ? [`Link: ${s.link.url}`] : [])];
     case "reflect": return [`**${s.heading}**`, ...s.prompts.map((p) => `- ${p}`)];
+    case "sort": return [`**Sort (practice).** ${s.statement} → **${s.categories[s.answer]}**. ${s.why}`];
+    case "rewrite": return [`**Rewrite out loud (practice).** ${s.bad} → model: ${s.model}${s.note ? ` (${s.note})` : ""}`];
   }
 }
 

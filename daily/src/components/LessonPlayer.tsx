@@ -13,6 +13,8 @@ import {
   HookScreen,
   RecordScreen,
   ReflectScreen,
+  RewriteScreen,
+  SortScreen,
   ScriptScreen,
   SourceScreen,
   SwapScreen,
@@ -42,7 +44,10 @@ export default function LessonPlayer({ day }: { day: Day }) {
       if (!alive) return;
       stateRef.current = s;
       setState(s);
-      setIndex(Math.min(s.position, items.length - 1));
+      // ?at=N opens a specific screen (from Saved or a feed post); otherwise resume.
+      const at = Number(new URLSearchParams(window.location.search).get("at"));
+      const start = Number.isInteger(at) && at > 0 ? at : s.position;
+      setIndex(Math.min(start, items.length - 1));
       setLoaded(true);
     });
     requestPersistence();
@@ -67,6 +72,7 @@ export default function LessonPlayer({ day }: { day: Day }) {
       const next = { ...s, position: index };
       if ("kind" in it && it.kind === "core-done" && !s.coreDoneAt) next.coreDoneAt = new Date().toISOString();
       if ("kind" in it && it.kind === "day-done" && !s.dayDoneAt) next.dayDoneAt = new Date().toISOString();
+      if (it.level === "master" && !s.deepDoneAt) next.deepDoneAt = new Date().toISOString();
       return next;
     });
   }, [index, loaded, items, update]);
@@ -188,6 +194,22 @@ export default function LessonPlayer({ day }: { day: Day }) {
             onDone={(d) => update((st) => ({ ...st, tasksDone: { ...st.tasksDone, [i]: d } }))}
           />
         );
+      case "sort":
+        return (
+          <SortScreen
+            s={s}
+            choice={state.drillChoices[i]}
+            onChoose={(c) => update((st) => ({ ...st, drillChoices: { ...st.drillChoices, [i]: c } }))}
+          />
+        );
+      case "rewrite":
+        return (
+          <RewriteScreen
+            s={s}
+            revealed={!!state.tasksDone[i]}
+            onReveal={() => update((st) => ({ ...st, tasksDone: { ...st.tasksDone, [i]: true } }))}
+          />
+        );
       case "reflect":
         return (
           <ReflectScreen
@@ -266,6 +288,7 @@ export default function LessonPlayer({ day }: { day: Day }) {
         <button
           className={saved ? "thumb-btn on" : "thumb-btn"}
           aria-pressed={saved}
+          disabled={!loaded}
           onClick={() =>
             update((s) => ({
               ...s,
@@ -279,9 +302,11 @@ export default function LessonPlayer({ day }: { day: Day }) {
         <button
           className={state.useIt ? "thumb-btn on" : "thumb-btn"}
           aria-pressed={state.useIt}
+          disabled={!loaded}
           onClick={() => {
             const on = !state.useIt;
-            update((s) => ({ ...s, useIt: on }));
+            // Turning it on (again) restarts the follow-up for a later day.
+            update((s) => ({ ...s, useIt: on, useItAt: on ? new Date().toISOString() : s.useItAt, followUp: on ? undefined : s.followUp }));
             setToast(on ? `Your task: ${day.useIt}` : "Removed. No follow-up tomorrow.");
             window.setTimeout(() => setToast(null), 4500);
           }}

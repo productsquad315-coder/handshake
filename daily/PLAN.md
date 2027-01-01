@@ -1,6 +1,6 @@
 # Plan: daily founder-skills app
 
-Status: Phases 2 and 3 built together, at your request ("start building"). Day 1 is a draft waiting for your approval. Updated 2027-01-01.
+Status: Phase 4 built (reviews, notes, follow-ups, progress, backup, track feeds). Day 1 approved; Core is now about 15 minutes with two warm-up practice sets. Waiting for your approval before Phase 5. Updated 2027-01-01.
 
 ## Decisions from your answers
 
