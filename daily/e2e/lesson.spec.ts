@@ -170,3 +170,13 @@ test.describe("small phone", () => {
     expect(await currentIndex(page)).toBe(idx + 1);
   });
 });
+
+test("weekend days open and are listed in the Library (draft build only)", async ({ page }) => {
+  await page.goto("/library/");
+  const weekends = page.getByText("Weekends");
+  test.skip((await weekends.count()) === 0, "weekend days are not approved, so the production build hides them");
+  await page.getByRole("link", { name: /Week 1 · Saturday/ }).click();
+  await expect(page.getByTestId("current-slide")).toContainText("Saturday simulation");
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByTestId("current-slide")).toContainText("The week in one call");
+});

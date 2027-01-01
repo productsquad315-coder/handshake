@@ -1,0 +1,783 @@
+{
+  "id": "w4-d3",
+  "week": 4,
+  "day": 3,
+  "track": "eq",
+  "skill": "Repair after conflict",
+  "hook": "For weeks, users said an AI model had got worse. The company couldn't see it in its own tests. Then it found three bugs, and published exactly what went wrong and why it had missed them. Today: repair after conflict.",
+  "useIt": "Think of one relationship with a crack in it. Send one repair: name what happened, own your part, and say what you'll do differently.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "The postmortem",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "For weeks, users said an AI model had got worse. The company couldn't see it in its own tests. Then it found three bugs, and published exactly what went wrong and why it had missed them. Today: repair after conflict."
+        },
+        {
+          "kind": "text",
+          "body": "The company is Anthropic, which makes the Claude AI models. Note: Claude helped write this lesson, so read this story with that in mind."
+        },
+        {
+          "kind": "text",
+          "body": "In August 2025, some users began reporting worse answers from Claude. At first, the reports were hard to tell apart from the normal ups and downs of user feedback.",
+          "heading": "The complaints"
+        },
+        {
+          "kind": "text",
+          "body": "By late August, the reports were more frequent and more persistent. Anthropic opened an investigation and found three separate infrastructure bugs.",
+          "heading": "The cause"
+        },
+        {
+          "kind": "text",
+          "body": "The postmortem answered a worry head-on. It said plainly: \"We never reduce model quality due to demand, time of day, or server load.\"",
+          "heading": "Said plainly"
+        },
+        {
+          "kind": "text",
+          "body": "And then: \"In these recent incidents, we didn't meet that bar.\"",
+          "heading": "The admission"
+        },
+        {
+          "kind": "text",
+          "body": "It explained why it had missed the bugs. Its tests \"simply didn't capture the degradation users were reporting.\" It had relied too heavily on noisy evaluations. Privacy rules also limited what engineers could see.",
+          "heading": "Why they missed it"
+        },
+        {
+          "kind": "text",
+          "body": "It listed what it would change: more sensitive tests, quality checks run continuously on the real production systems, and faster tools for investigating user reports.",
+          "heading": "What changes"
+        },
+        {
+          "kind": "text",
+          "body": "And it asked users to keep sending feedback, thanking them for it.",
+          "heading": "Keep telling us"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Anthropic, \"A postmortem of three recent issues\", 17 September 2025. Opened. Conflict of interest: Anthropic makes Claude, which helped write this lesson. I chose it because it's a clear, documented public repair, not because it's flattering."
+        },
+        {
+          "kind": "text",
+          "body": "A repair isn't \"sorry you feel that way\". It names what happened, owns your part, explains without excusing, and says what changes.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "What a repair is",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Every working relationship has ruptures: a missed deadline, a sharp email, a broken promise. What matters is what happens next.",
+          "heading": "Ruptures happen"
+        },
+        {
+          "kind": "text",
+          "body": "The Gottman Institute describes a repair attempt as \"any statement or action — silly or otherwise — that prevents negativity from escalating out of control.\"",
+          "heading": "The definition"
+        },
+        {
+          "kind": "text",
+          "body": "\"Masters of relationships repair early and often.\" A small repair today beats a big one next month.",
+          "heading": "Early and often"
+        },
+        {
+          "kind": "text",
+          "body": "A strong repair has four parts: what happened, my part in it, why (not as an excuse), and what I'll do differently.",
+          "heading": "Four parts"
+        },
+        {
+          "kind": "text",
+          "body": "\"I'm sorry if you were upset\" isn't a repair. It puts the problem in them. \"I'm sorry I snapped at you\" is.",
+          "heading": "Own it"
+        },
+        {
+          "kind": "text",
+          "body": "Name your own feeling first (Week 1), and separate fact from story (Week 2). Then you can repair without blaming.",
+          "heading": "Builds on earlier skills"
+        },
+        {
+          "kind": "text",
+          "body": "Then follow through. A repair with no change is just a nicer way to say it will happen again.",
+          "heading": "Follow through"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. Name what happened",
+          "lines": [
+            "\"On Tuesday, I sent you a sharp email about the delay.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Own your part",
+          "lines": [
+            "\"That was unfair of me. I was stressed and took it out on you.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Explain, don't excuse",
+          "lines": [
+            "\"I'd just heard the client might leave. That's not your fault.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. Say what changes",
+          "lines": [
+            "\"Next time I'm stressed, I'll call instead of emailing.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "5. Ask",
+          "lines": [
+            "\"Is there anything else I should know?\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Sorry if that came across badly.\"",
+          "good": "\"I'm sorry I criticised you in front of the team. That wasn't fair.\"",
+          "heading": "A non-apology to a repair"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"It wasn't my fault, the server crashed.\"",
+          "good": "\"The launch failed. I didn't set up an alert that would have caught it. Here's what I've added.\"",
+          "heading": "An excuse to ownership"
+        },
+        {
+          "kind": "text",
+          "body": "Small repairs count too. \"Sorry, that came out wrong. Let me try again.\" in the middle of a tense call can stop it from escalating.",
+          "heading": "Small, in the moment"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: real repair?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each line a real repair, or not a repair?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I'm sorry I missed our deadline. I said yes without checking. I'll check capacity before I commit from now on.\"",
+          "categories": [
+            "Real repair",
+            "Not a repair"
+          ],
+          "answer": 0,
+          "why": "What, my part, what changes."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Sorry you feel that way.\"",
+          "categories": [
+            "Real repair",
+            "Not a repair"
+          ],
+          "answer": 1,
+          "why": "Puts the problem in them."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Mistakes were made.\"",
+          "categories": [
+            "Real repair",
+            "Not a repair"
+          ],
+          "answer": 1,
+          "why": "Nobody made them, apparently."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Sorry, that was sharp. Can I start that again?\"",
+          "categories": [
+            "Real repair",
+            "Not a repair"
+          ],
+          "answer": 0,
+          "why": "A small repair, in the moment."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I'm sorry, but you were late too.\"",
+          "categories": [
+            "Real repair",
+            "Not a repair"
+          ],
+          "answer": 1,
+          "why": "The \"but\" cancels the sorry."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"We got this wrong, and here's what we're changing.\"",
+          "categories": [
+            "Real repair",
+            "Not a repair"
+          ],
+          "answer": 0,
+          "why": "Ownership and change."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each line is a poor repair. Say a real one out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Sorry if I offended anyone.\"",
+          "model": "\"I'm sorry I dismissed your idea in the meeting. It deserved a proper hearing.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"It wasn't really my fault.\"",
+          "model": "\"My part was not telling you sooner. I'll flag delays the day I know.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Let's just forget about it.\"",
+          "model": "\"I'd like to talk about what happened, so it doesn't happen again.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I'm sorry, but you started it.\"",
+          "model": "\"I'm sorry for my part. I raised my voice.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"The bot made a mistake.\"",
+          "model": "\"Our bot gave your customer a wrong price. We didn't test that case. We've added it, and here's the fix.\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "You snapped at your developer on Slack yesterday about a bug. It wasn't really his fault.",
+          "options": [
+            {
+              "text": "Say nothing. He'll get over it.",
+              "reaction": "He's quieter in standups all week.",
+              "why": "Unrepaired ruptures linger.",
+              "best": false
+            },
+            {
+              "text": "\"I was unfair yesterday. I was stressed about the client and took it out on you. Sorry. Next time I'll call you instead.\"",
+              "reaction": "\"Thanks. I appreciated that.\" Work goes back to normal.",
+              "why": "What happened, my part, what changes.",
+              "best": true
+            },
+            {
+              "text": "\"Sorry if I was a bit harsh, but the bug was bad.\"",
+              "reaction": "\"Sure.\" The \"but\" stuck.",
+              "why": "Half a repair.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your AI bot gave a Pune client's customer a wrong delivery date. The customer complained to the client.",
+          "options": [
+            {
+              "text": "\"The bot must have misread the data.\"",
+              "reaction": "The client: \"It's your bot.\"",
+              "why": "Blaming the tool.",
+              "best": false
+            },
+            {
+              "text": "\"Our bot gave your customer a wrong date. We hadn't tested holiday delivery dates. We've added those cases and fixed it. Can I call the customer to apologise too?\"",
+              "reaction": "\"Yes, please. Thank you for owning it.\"",
+              "why": "A full repair, with a change.",
+              "best": true
+            },
+            {
+              "text": "Send a discount code and say nothing else.",
+              "reaction": "The client wonders what else goes wrong unsaid.",
+              "why": "Money isn't a repair on its own.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "In a heated call, a client in London says: \"You're not listening to me.\"",
+          "options": [
+            {
+              "text": "\"I am listening!\"",
+              "reaction": "\"See, you're not.\"",
+              "why": "Defending escalates it.",
+              "best": false
+            },
+            {
+              "text": "\"You're right, I jumped ahead. Sorry. Tell me again, and I'll just listen.\"",
+              "reaction": "The client calms down and explains.",
+              "why": "A small repair, in the moment.",
+              "best": true
+            },
+            {
+              "text": "Go silent.",
+              "reaction": "The client feels ignored.",
+              "why": "Withdrawing isn't repairing.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "You missed a client deadline by a week, without telling them in advance.",
+          "options": [
+            {
+              "text": "\"We've been really busy.\"",
+              "reaction": "\"So have we.\"",
+              "why": "An excuse.",
+              "best": false
+            },
+            {
+              "text": "\"We missed the deadline, and I didn't warn you. That's the bigger problem. From now on, I'll tell you the day I know anything is at risk.\"",
+              "reaction": "\"OK. That's the part that bothered me most.\"",
+              "why": "You owned the part that hurt.",
+              "best": true
+            },
+            {
+              "text": "Deliver it with no mention of the delay.",
+              "reaction": "The client mentions it to a friend.",
+              "why": "Ignoring it doesn't make it go away.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your co-founder apologises to you after an argument. You're still a bit angry.",
+          "options": [
+            {
+              "text": "\"Fine.\"",
+              "reaction": "The tension stays.",
+              "why": "You didn't receive the repair.",
+              "best": false
+            },
+            {
+              "text": "\"Thank you. I appreciate that. I'm still a bit wound up, but I'm glad you said it. Can we talk properly tomorrow?\"",
+              "reaction": "\"Of course.\" The next day goes better.",
+              "why": "Receiving a repair is a skill too.",
+              "best": true
+            },
+            {
+              "text": "\"Well, you should be sorry.\"",
+              "reaction": "Your co-founder regrets apologising.",
+              "why": "Punishing a repair stops future ones.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: repair attempts",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now couples. John Gottman is a psychologist known for research on couples. The Gottman Institute's blog explains one of his central ideas: repair."
+        },
+        {
+          "kind": "text",
+          "body": "A repair attempt is \"any statement or action — silly or otherwise — that prevents negativity from escalating out of control.\"",
+          "heading": "The definition"
+        },
+        {
+          "kind": "text",
+          "body": "The word \"any\" matters. A joke, a touch, \"Can we start again?\", or \"I'm sorry, I'm getting defensive\" can all work.",
+          "heading": "Any"
+        },
+        {
+          "kind": "text",
+          "body": "The post says that in Gottman's research, the consistent failure of repair attempts is a sign of an unhappy future.",
+          "heading": "When repair fails"
+        },
+        {
+          "kind": "text",
+          "body": "It also says couples can survive a lot of conflict, but only if they learn to repair effectively.",
+          "heading": "Conflict is survivable"
+        },
+        {
+          "kind": "text",
+          "body": "The Gottman library includes a Repair Checklist: phrases grouped into categories such as I FEEL, SORRY and GET TO YES, to use when conversations start to escalate.",
+          "heading": "The checklist"
+        },
+        {
+          "kind": "text",
+          "body": "The checklist's point is to agree your repair phrases in advance, together. In the heat of a fight, nobody invents good words.",
+          "heading": "Agree it in advance"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Zach Brittle, \"R is for Repair\", The Gottman Institute blog. Opened. The blog summarises Gottman's research; I didn't open the underlying studies."
+        },
+        {
+          "kind": "text",
+          "body": "A company's postmortem and a couple's \"Can we start again?\" are the same move: stop it getting worse, own your part, and make it safe to continue.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Apologising for everything, all the time, makes your apologies mean less, and can make people manage your guilt.",
+          "heading": "1. Over-apologising"
+        },
+        {
+          "kind": "text",
+          "body": "Repeating the same mistake after a repair teaches people your repairs are empty. Change the behaviour.",
+          "heading": "2. No follow-through"
+        },
+        {
+          "kind": "text",
+          "body": "Rushing someone to accept your repair (\"So we're fine now?\") puts pressure on them. Give them time.",
+          "heading": "3. Demanding forgiveness"
+        },
+        {
+          "kind": "text",
+          "body": "Some ruptures are serious, like harassment or fraud. A repair conversation isn't the right tool. Get proper help.",
+          "heading": "4. The wrong tool"
+        },
+        {
+          "kind": "text",
+          "body": "Companies publish \"we take this very seriously\" with no detail and no change. That's PR, not repair. Look for the specifics.",
+          "heading": "Spot fake repairs"
+        },
+        {
+          "kind": "text",
+          "body": "The postmortem is the company's own account. The Gottman blog summarises decades of couples research, much of it by one research group. Strong clues, not settled science for work.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the broken promise",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. You promised Ahmed, who runs a logistics firm in Manchester, that his AI dispatch assistant would be live by Monday. It's Wednesday. It isn't. He's angry. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Ahmed: \"You promised Monday. My team cleared their week for this.\"",
+              "choices": [
+                {
+                  "text": "\"These things always take longer.\"",
+                  "next": "n2a",
+                  "why": "An excuse."
+                },
+                {
+                  "text": "\"You're right. I promised Monday and missed it, and I didn't warn you. I'm sorry.\"",
+                  "next": "n2b",
+                  "why": "What happened and your part."
+                },
+                {
+                  "text": "\"Your data was late, so…\"",
+                  "next": "n2c",
+                  "why": "Blame, even if partly true."
+                }
+              ]
+            },
+            {
+              "id": "n2a",
+              "line": "Ahmed: \"Then don't promise dates you can't keep.\"",
+              "choices": [
+                {
+                  "text": "\"That's fair. I'm sorry. I should have warned you on Friday when I saw the risk.\"",
+                  "next": "n2b",
+                  "why": "Recovered."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Ahmed: \"Why didn't you tell me?\"",
+              "choices": [
+                {
+                  "text": "\"Honestly, I hoped we'd catch up over the weekend, and didn't want to disappoint you. That made it worse.\"",
+                  "next": "n3",
+                  "why": "Explain, not excuse."
+                },
+                {
+                  "text": "\"I was very busy.\"",
+                  "next": "n2a",
+                  "why": "An excuse."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Ahmed: \"So it's my fault?\"",
+              "choices": [
+                {
+                  "text": "\"No. The data was a day late, but I should have planned for that and told you. That's on me.\"",
+                  "next": "n2b",
+                  "why": "Owned your part."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Ahmed: \"So what now?\"",
+              "choices": [
+                {
+                  "text": "\"It'll be live Friday at 9. I'll send you a short update every day until then. And from now on, I'll tell you the same day if any date is at risk.\"",
+                  "next": "n4",
+                  "why": "What changes, concretely."
+                },
+                {
+                  "text": "\"Soon, I promise.\"",
+                  "next": "end_mid",
+                  "why": "Another vague promise."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Ahmed, calmer: \"OK. Daily updates. And I want to see it working before we switch over.\"",
+              "choices": [
+                {
+                  "text": "\"Of course. Thursday at 4, I'll show you on 20 of your real jobs from last week.\"",
+                  "next": "end_good",
+                  "why": "Follow-through he can see."
+                },
+                {
+                  "text": "\"It'll be fine, don't worry.\"",
+                  "next": "end_mid",
+                  "why": "You didn't take his request seriously."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "Trust rebuilt",
+              "body": "Daily updates arrive. Friday, it goes live. A month later, Ahmed renews: \"You told me straight when it went wrong. That's rare.\"",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "Tense",
+              "body": "It goes live, but Ahmed double-checks everything you say from now on.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. You sent a client an angry email yesterday about a late payment. It turns out their accounts person was ill. Record a repair under 30 seconds.",
+          "modelAnswer": "\"I want to apologise for my email yesterday. It was sharp, and I didn't know your colleague was ill. That wasn't fair. Next time, I'll call first and ask what's happening.\"",
+          "checklist": [
+            "I named what happened.",
+            "I owned my part with no \"but\".",
+            "I said what I'll do differently."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Nonviolent Communication",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Nonviolent Communication (25 min)",
+          "body": "Read Marshall Rosenberg's part on expressing what you observe, feel, need and request, and on receiving others with empathy. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write in notes/books one recent conflict using his four steps.",
+            "Note where his approach might feel unnatural at work."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: an incident note template",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build an incident note template (30 min)",
+          "body": "A short template you send a client when your AI system goes wrong, modelled on a postmortem: what happened, impact, cause, what we changed, how we'll know.",
+          "steps": [
+            "Write the template, one paragraph per heading.",
+            "Fill it in for one real or practice incident.",
+            "Write a prompt that drafts the note from your incident log, without inventing causes or softening the impact.",
+            "Test it on 20 practice incident logs. Check every claim against the log.",
+            "Read Anthropic's postmortem and add one idea to your template."
+          ],
+          "link": {
+            "label": "A postmortem of three recent issues (Anthropic)",
+            "url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues"
+          }
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Make one repair (15 min)",
+          "body": "Repair one crack in a real relationship: a client, a colleague, a friend.",
+          "steps": [
+            "Name what happened.",
+            "Own your part, with no \"but\".",
+            "Say what you'll do differently.",
+            "Write down how they responded."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What did I repair?",
+            "What was hardest to say?",
+            "How did they respond?",
+            "What will I actually do differently, and when?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "anthropic-pm",
+      "title": "A postmortem of three recent issues",
+      "author": "Anthropic",
+      "url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues",
+      "location": "Full post",
+      "checkedOn": "2027-01-01",
+      "note": "17 September 2025. Conflict of interest: Anthropic makes Claude, which helped write this lesson."
+    },
+    {
+      "id": "gottman-repair",
+      "title": "R is for Repair",
+      "author": "Zach Brittle, The Gottman Institute",
+      "url": "https://www.gottman.com/blog/r-is-for-repair/",
+      "location": "Full post",
+      "checkedOn": "2027-01-01",
+      "note": "Summary of Gottman's research; underlying studies not opened."
+    }
+  ],
+  "cards": [
+    {
+      "front": "How does the Gottman Institute define a repair attempt?",
+      "back": "Any statement or action that stops negativity escalating out of control."
+    },
+    {
+      "front": "Four parts of a strong repair?",
+      "back": "What happened, my part, why (not as an excuse), what I'll do differently."
+    },
+    {
+      "front": "Why isn't \"Sorry you feel that way\" a repair?",
+      "back": "It puts the problem in them."
+    },
+    {
+      "front": "What did Anthropic's postmortem admit?",
+      "back": "Its tests didn't catch what users were reporting. \"We didn't meet that bar.\""
+    },
+    {
+      "front": "How do you receive someone's repair?",
+      "back": "Thank them, even if you're still upset. Don't punish it."
+    }
+  ],
+  "unverified": [
+    "The Gottman research itself. I read the Institute's blog summary.",
+    "Whether Anthropic's changes worked afterwards. The post describes plans.",
+    "Which chapters of Nonviolent Communication to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

@@ -1,0 +1,775 @@
+{
+  "id": "w4-d2",
+  "week": 4,
+  "day": 2,
+  "track": "communication",
+  "skill": "Tell a founder story",
+  "hook": "Airbnb went a year with no growth and a binder full of maxed-out credit cards. Why didn't its founders quit? Because of one weekend, three strangers and some airbeds. Today: tell a founder story.",
+  "useIt": "Write your own founder story in five sentences: the moment, what surprised you, what you saw, what you did, why it matters to them. Tell it once this week.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "Three guests on the floor",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Airbnb went a year with no growth and a binder full of maxed-out credit cards. Why didn't its founders quit? Because of one weekend, three strangers and some airbeds. Today: tell a founder story."
+        },
+        {
+          "kind": "text",
+          "body": "Paul Graham wrote about Airbnb's founders in 2020. By late 2008, they'd spent a year on the company and had almost nothing to show for it."
+        },
+        {
+          "kind": "text",
+          "body": "The recession was the worst in decades. One investor walked out of a meeting with them in a café. \"He didn't even finish his smoothie,\" Brian Chesky said.",
+          "heading": "The low point"
+        },
+        {
+          "kind": "text",
+          "body": "So Graham asks: why hadn't they given up? As a way to make money, it had been \"pretty lousy\".",
+          "heading": "The question"
+        },
+        {
+          "kind": "text",
+          "body": "His answer: because of the experience they'd had as the first hosts.",
+          "heading": "The answer"
+        },
+        {
+          "kind": "text",
+          "body": "To pay their rent one month, they rented out airbeds on their floor during a design conference. That was all they hoped for.",
+          "heading": "The moment"
+        },
+        {
+          "kind": "text",
+          "body": "Then something surprising happened. They enjoyed having those first three guests. And the guests enjoyed it too.",
+          "heading": "The surprise"
+        },
+        {
+          "kind": "text",
+          "body": "They'd seen something new. For hosts, a way to earn money that had been right under their noses. For guests, a way to travel that was in many ways better than hotels.",
+          "heading": "What they saw"
+        },
+        {
+          "kind": "text",
+          "body": "That's why they didn't give up, Graham writes. \"They'd seen a glimpse of the future, and they couldn't let it go.\""
+        },
+        {
+          "kind": "source",
+          "body": "Source: Paul Graham, \"The Airbnbs\", paulgraham.com, December 2020. Opened. Graham was their investor, so this is a friendly account."
+        },
+        {
+          "kind": "text",
+          "body": "A founder story isn't your CV. It's one real moment that explains why you care, and why the listener should.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "What makes a founder story work",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "\"I have ten years in tech\" is a fact about you. \"I watched my aunt's clinic miss forty calls in one morning\" is a story. People remember stories.",
+          "heading": "A moment, not a CV"
+        },
+        {
+          "kind": "text",
+          "body": "Good founder stories have a surprise: something you didn't expect, that changed how you saw the problem.",
+          "heading": "A surprise"
+        },
+        {
+          "kind": "text",
+          "body": "Make the story about the customer's problem, with you in it. Not about you, with the customer in it.",
+          "heading": "Their problem, your view"
+        },
+        {
+          "kind": "text",
+          "body": "Keep it short. Five sentences can be enough. Thirty seconds to a minute.",
+          "heading": "Short"
+        },
+        {
+          "kind": "text",
+          "body": "It must be true. Don't borrow a better story, or stretch yours. People check, and a false origin story ruins trust.",
+          "heading": "True, always"
+        },
+        {
+          "kind": "text",
+          "body": "End with why it matters to them: \"That's why we built it for clinics like yours.\"",
+          "heading": "Land it on them"
+        },
+        {
+          "kind": "text",
+          "body": "Last week you made ideas concrete. A founder story is a concrete idea about why you exist.",
+          "heading": "Builds on concrete"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. The moment",
+          "lines": [
+            "Where were you? What happened?",
+            "\"Last year, I spent a morning at my cousin's dental clinic in Madurai.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. The surprise",
+          "lines": [
+            "What didn't you expect?",
+            "\"The phone rang forty times before noon. Nobody could answer most of them.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. What you saw",
+          "lines": [
+            "The insight.",
+            "\"Those weren't just calls. They were patients going elsewhere.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. What you did",
+          "lines": [
+            "\"So I built a simple assistant to answer them, and tested it on her real calls.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "5. Why it matters to them",
+          "lines": [
+            "\"Clinics like yours lose patients the same way, every day.\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"I'm passionate about AI and have always wanted to help small businesses.\"",
+          "good": "\"Last spring I watched my cousin's clinic miss forty calls in one morning. That's why I started this.\"",
+          "heading": "Passion to a moment"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"We're a team of experienced engineers.\"",
+          "good": "\"Our first client was a vet in Leeds who was answering the phone during surgery.\"",
+          "heading": "Credentials to a story"
+        },
+        {
+          "kind": "text",
+          "body": "Practise it out loud. If it takes longer than a minute, cut.",
+          "heading": "Time it"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: story or pitch?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each opening a founder story, or just a pitch?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"We're an innovative AI company serving SMEs.\"",
+          "categories": [
+            "Founder story",
+            "Just a pitch"
+          ],
+          "answer": 1,
+          "why": "A description, not a story."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Two years ago, I watched a plumber lose a £4,000 job because he was under a sink when the phone rang.\"",
+          "categories": [
+            "Founder story",
+            "Just a pitch"
+          ],
+          "answer": 0,
+          "why": "A moment, a person, a cost."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I've always loved technology.\"",
+          "categories": [
+            "Founder story",
+            "Just a pitch"
+          ],
+          "answer": 1,
+          "why": "True for millions of people."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"My mum runs a shop in Kerala. Last Diwali she spent every evening answering the same WhatsApp question.\"",
+          "categories": [
+            "Founder story",
+            "Just a pitch"
+          ],
+          "answer": 0,
+          "why": "A specific moment with a surprise coming."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Our mission is to democratise AI.\"",
+          "categories": [
+            "Founder story",
+            "Just a pitch"
+          ],
+          "answer": 1,
+          "why": "A slogan."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"The first time I ran 20 real questions through my bot, it got 7 wrong. That's when I learned to test.\"",
+          "categories": [
+            "Founder story",
+            "Just a pitch"
+          ],
+          "answer": 0,
+          "why": "An honest moment that explains how you work."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each opening is a pitch. Say a story version out loud before you look. Then tap to compare. Use only true details from your own life."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I'm passionate about helping small businesses.\"",
+          "model": "\"[A real moment] — e.g. \"I spent a week in my uncle's hardware shop and counted the calls he missed.\"\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"We've built a cutting-edge platform.\"",
+          "model": "\"Our first client was [real person], who [real problem]. We built it for her.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I have a background in SaaS.\"",
+          "model": "\"I'd built SaaS for years. Then I watched a client's team copy data between two systems all day.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"We believe in AI.\"",
+          "model": "\"The first time our bot answered a patient at 11pm, the clinic owner texted me a screenshot.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Founded in 2025.\"",
+          "model": "\"It started when [the moment]. That's when I saw [the insight].\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "At a Bengaluru meetup, someone asks: \"So why did you start this?\"",
+          "options": [
+            {
+              "text": "\"I saw a big market opportunity in AI for SMEs.\"",
+              "reaction": "\"Sure, everyone's doing AI.\" They move on.",
+              "why": "A market, not a moment.",
+              "best": false
+            },
+            {
+              "text": "\"A friend's clinic was losing patients because nobody could answer the phone. I spent a day there and counted 40 missed calls before lunch. That's when I started building.\"",
+              "reaction": "\"Forty? My sister has a clinic. Can I connect you?\"",
+              "why": "A true moment they could picture, and pass on.",
+              "best": true
+            },
+            {
+              "text": "\"It's a long story.\"",
+              "reaction": "\"Oh, OK.\" The conversation ends.",
+              "why": "You skipped the story entirely.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your founder story is true but takes four minutes to tell.",
+          "options": [
+            {
+              "text": "Tell it in full every time. It's all important.",
+              "reaction": "People's eyes glaze over by minute two.",
+              "why": "Long isn't the same as deep.",
+              "best": false
+            },
+            {
+              "text": "Cut it to the moment, the surprise and why it matters to them. Under a minute.",
+              "reaction": "People ask follow-up questions, which is where the rest of the story can come out.",
+              "why": "Short invites questions.",
+              "best": true
+            },
+            {
+              "text": "Drop the story. Just give facts.",
+              "reaction": "You're forgettable.",
+              "why": "You lost your best tool.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A co-founder suggests: \"Let's say we started because a grandmother couldn't book a doctor. It's more emotional.\" It didn't happen.",
+          "options": [
+            {
+              "text": "Use it. Everyone embellishes.",
+              "reaction": "An investor asks to meet the grandmother.",
+              "why": "A false story can be checked.",
+              "best": false
+            },
+            {
+              "text": "\"Let's find the true moment. It'll be stronger because we can answer any question about it.\"",
+              "reaction": "You find the real moment: a clinic owner's late-night text. It works.",
+              "why": "True stories survive questions.",
+              "best": true
+            },
+            {
+              "text": "Use it, but vaguely.",
+              "reaction": "It sounds vague, and it's still false.",
+              "why": "Vague and false.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A UK investor says: \"Tell me about yourself.\"",
+          "options": [
+            {
+              "text": "Walk through your CV from university.",
+              "reaction": "They check their watch.",
+              "why": "A CV, not a story.",
+              "best": false
+            },
+            {
+              "text": "\"The short version: I built SaaS for years, then spent a month inside small clinics watching them drown in phone calls. I've been working on that since.\"",
+              "reaction": "\"What did you see in that month?\"",
+              "why": "A story in one breath, with an opening for more.",
+              "best": true
+            },
+            {
+              "text": "\"I'm a serial entrepreneur with a passion for innovation.\"",
+              "reaction": "\"Aren't we all.\"",
+              "why": "A label, not a story.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "You tell your founder story to a Texas roofing company owner.",
+          "options": [
+            {
+              "text": "End with: \"…and that's why I love AI.\"",
+              "reaction": "\"OK. Good for you.\"",
+              "why": "It ended on you.",
+              "best": false
+            },
+            {
+              "text": "End with: \"…and that's why we built it for trades like yours, where you can't pick up the phone on a roof.\"",
+              "reaction": "\"That's literally me every day.\"",
+              "why": "It landed on them.",
+              "best": true
+            },
+            {
+              "text": "End with: \"…so, want to buy?\"",
+              "reaction": "\"Hold on.\"",
+              "why": "A pitch bolted onto a story.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: paying the bills",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "You met Intuit in Week 1. Here's its origin, as told in a 2014 article on the history of small business accounting software."
+        },
+        {
+          "kind": "text",
+          "body": "Intuit launched a personal finance program called Quicken. It was developed to help its founder, Scott Cook, give his wife an easier way to pay bills.",
+          "heading": "The moment"
+        },
+        {
+          "kind": "text",
+          "body": "Not \"a market of consumers with financial management needs\". One person, at a kitchen table, paying bills.",
+          "heading": "One person"
+        },
+        {
+          "kind": "text",
+          "body": "Then the surprise, from Week 1: a survey found about half of Quicken's users were using it for business. Cook's first reaction: \"that must be a mistake.\"",
+          "heading": "The surprise"
+        },
+        {
+          "kind": "text",
+          "body": "It wasn't a mistake. It was the start of QuickBooks.",
+          "heading": "What they saw"
+        },
+        {
+          "kind": "text",
+          "body": "That's a founder story with every part: a real moment, a surprise, an insight, an action, and a reason customers care.",
+          "heading": "All five parts"
+        },
+        {
+          "kind": "source",
+          "body": "Source: CPA Practice Advisor, \"The Evolution of Small Business Accounting Software\", 2014. Opened in Week 1. A short account; I haven't read Cook's own telling of the bill-paying origin."
+        },
+        {
+          "kind": "text",
+          "body": "Airbnb had three guests on airbeds. Intuit had a kitchen table. Neither story starts with the company. Both start with a person.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "A false or stretched origin story is a time bomb. Journalists, investors and customers check. Only tell what happened.",
+          "heading": "1. Inventing it"
+        },
+        {
+          "kind": "text",
+          "body": "The same story told word for word for years can sound rehearsed. Keep the facts; let the words change.",
+          "heading": "2. Over-rehearsed"
+        },
+        {
+          "kind": "text",
+          "body": "A story that makes you the hero and the customer a victim feels patronising. Make them the smart one with a problem.",
+          "heading": "3. You as the hero"
+        },
+        {
+          "kind": "text",
+          "body": "Using someone's real story without their permission, especially a client's, can hurt them. Ask first, or remove details.",
+          "heading": "4. Borrowing without asking"
+        },
+        {
+          "kind": "text",
+          "body": "Sellers use sad stories to make you feel you owe them. Ask: is it true? Does it tell me anything about the product?",
+          "heading": "Spot it used on you"
+        },
+        {
+          "kind": "text",
+          "body": "Both cases are famous successes, told afterwards. Plenty of founders had moving stories and failed. A good story helps people remember you; it doesn't prove your business works.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the sceptical investor",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Priyanka is an angel investor in Mumbai. She has ten minutes and has heard a hundred AI pitches this year. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Priyanka: \"Why you? Why this?\"",
+              "choices": [
+                {
+                  "text": "\"We're building AI agents for SMEs. The market is $X billion.\"",
+                  "next": "n2a",
+                  "why": "A pitch, not a story."
+                },
+                {
+                  "text": "\"Last year I spent a month inside five clinics. One morning I counted 40 unanswered calls. Each was a patient who might go elsewhere. I've been working on that ever since.\"",
+                  "next": "n2b",
+                  "why": "A true moment, a number and why you care."
+                },
+                {
+                  "text": "\"I've always been passionate about AI.\"",
+                  "next": "n2a",
+                  "why": "A label."
+                }
+              ]
+            },
+            {
+              "id": "n2a",
+              "line": "Priyanka: \"Everyone says that. What did you see that others didn't?\"",
+              "choices": [
+                {
+                  "text": "Tell the true clinic story.",
+                  "next": "n2b",
+                  "why": "Recovered with the story."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Priyanka: \"Forty. Did you check what happened to them?\"",
+              "choices": [
+                {
+                  "text": "\"For one clinic, yes: they called back 12, and 5 booked. The rest were lost. That's when I knew the cost was real.\"",
+                  "next": "n3",
+                  "why": "Facts that support the story. Only if true."
+                },
+                {
+                  "text": "\"I'm sure most were lost.\"",
+                  "next": "n3b",
+                  "why": "A story without the facts to back it."
+                }
+              ]
+            },
+            {
+              "id": "n3b",
+              "line": "Priyanka: \"You're sure, or you know?\"",
+              "choices": [
+                {
+                  "text": "\"Honestly, I didn't track it then. I have since. Here's what the current clinics show.\"",
+                  "next": "n3",
+                  "why": "Honest recovery."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Priyanka: \"And what did you do?\"",
+              "choices": [
+                {
+                  "text": "\"I built a simple assistant, tested it on 20 of their real calls, and it got 14 right. I fixed the rest before launch. Now it answers about 30 calls a day for them.\"",
+                  "next": "n4",
+                  "why": "What you did, with honest numbers."
+                },
+                {
+                  "text": "\"We built a revolutionary platform.\"",
+                  "next": "end_mid",
+                  "why": "The story collapsed into a pitch."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Priyanka: \"Why should I care?\"",
+              "choices": [
+                {
+                  "text": "\"Because there are thousands of clinics like that in India alone, and each one is losing patients every morning.\"",
+                  "next": "end_good",
+                  "why": "Landed on why it matters."
+                },
+                {
+                  "text": "\"Because I'm really committed.\"",
+                  "next": "end_mid",
+                  "why": "About you, not the problem."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "A second meeting",
+              "body": "Priyanka: \"Send me the data from the clinics. Let's meet next week.\" She'll remember the 40 calls.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "Polite interest",
+              "body": "She says it's interesting. She won't remember which founder you were.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Record your own founder story in under 60 seconds. Use only true details. Moment, surprise, what you saw, what you did, why it matters to the listener.",
+          "modelAnswer": "A shape to follow, not a script: \"[When and where.] [What happened that surprised me.] [What I realised.] [What I did about it.] [Why that matters to people like you.]\"",
+          "checklist": [
+            "It starts with a real moment, not my CV.",
+            "Every detail is true.",
+            "It ends on why it matters to the listener."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Supercommunicators",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Supercommunicators (25 min)",
+          "body": "Read Charles Duhigg's part on how stories and questions create connection, and on matching the kind of conversation the other person wants. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write in notes/books your five-sentence founder story.",
+            "Note one idea about adapting it to different listeners."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a story checker",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a story checker (30 min)",
+          "body": "A prompt that reads a founder bio or \"About us\" page and checks for the five parts, flags vague claims, and asks you questions, without inventing details.",
+          "steps": [
+            "Collect 20 \"About us\" pages from AI agencies and SaaS companies.",
+            "Score each yourself: moment, surprise, insight, action, why it matters.",
+            "Write a prompt that scores the same parts and lists questions to ask the founder.",
+            "Check it never invents story details. Fix the prompt if it does.",
+            "Run it on your own page."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Tell your story once (15 min)",
+          "body": "Tell your founder story to one real person this week: a prospect, at a meetup, or to a friend.",
+          "steps": [
+            "Keep it under a minute.",
+            "Watch for the moment they lean in or ask a question.",
+            "Write down what they asked."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "Who did I tell?",
+            "Which part did they react to?",
+            "What did they ask?",
+            "What will I cut or add next time?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pg-airbnbs",
+      "title": "The Airbnbs",
+      "author": "Paul Graham",
+      "url": "https://paulgraham.com/airbnbs.html",
+      "location": "Full essay",
+      "checkedOn": "2027-01-01",
+      "note": "December 2020."
+    },
+    {
+      "id": "cpa-intuit",
+      "title": "The Evolution of Small Business Accounting Software",
+      "author": "CPA Practice Advisor",
+      "url": "https://www.cpapracticeadvisor.com/2014/06/07/the-evolution-of-small-business-accounting-software/15516/",
+      "location": "Section on Intuit",
+      "checkedOn": "2027-01-01",
+      "note": "2014. Also used in Week 1."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Why didn't Airbnb's founders give up, according to Graham?",
+      "back": "Their experience hosting the first three guests showed them something new."
+    },
+    {
+      "front": "Five parts of a founder story?",
+      "back": "The moment, the surprise, what you saw, what you did, why it matters to them."
+    },
+    {
+      "front": "How long should it be?",
+      "back": "Under a minute. Let questions bring out the rest."
+    },
+    {
+      "front": "What's the one rule you never break?",
+      "back": "It must be true."
+    },
+    {
+      "front": "Who should the story end on?",
+      "back": "The listener: why it matters to them."
+    }
+  ],
+  "unverified": [
+    "Cook's own account of the bill-paying origin. Only the CPA Practice Advisor summary was checked.",
+    "The numbers in the practice examples (40 calls, 12 called back). They're placeholders. Use your own real numbers.",
+    "Which chapters of Supercommunicators to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

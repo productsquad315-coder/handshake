@@ -7,6 +7,7 @@ import { TRACK_INFO } from "@/lib/tracks";
 
 export default function Page() {
   const days = publishedDays();
+  const weekend = days.filter((d) => d.track === "mixed");
   return (
     <div className="tab-page">
       <main className="list-page">
@@ -35,6 +36,23 @@ export default function Page() {
               </li>
             );
           })}
+          {weekend.length > 0 && (
+            <li className="track-block" style={{ ["--track" as string]: TRACK_INFO.mixed.color }}>
+              <span className="track-link">
+                <span className="track-name">Weekends</span>
+                <span className="muted">Simulations and reviews</span>
+              </span>
+              <ul>
+                {weekend.map((d) => (
+                  <li key={d.id}>
+                    <Link href={`/lesson/${d.id}/`}>
+                      Week {d.week} · {d.kind === "simulation" ? "Saturday" : "Sunday"} · {d.skill.replace(/^(Simulation|Review): /, "")}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          )}
         </ul>
         <Link className="secondary wide" href="/notes/">
           My notes

@@ -1,0 +1,773 @@
+{
+  "id": "w4-d1",
+  "week": 4,
+  "day": 1,
+  "track": "sales",
+  "skill": "Get a clear next step",
+  "hook": "Most founders asked \"Will you try our beta?\" and, if the answer was yes, sent a link. Stripe's founders said \"Right then, give me your laptop\" and set people up on the spot. Today: get a clear next step.",
+  "useIt": "End your next sales call by asking for one specific next step, with a date and time, and put it in both calendars before you hang up.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "Give me your laptop",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Most founders asked \"Will you try our beta?\" and, if the answer was yes, sent a link. Stripe's founders said \"Right then, give me your laptop\" and set people up on the spot. Today: get a clear next step."
+        },
+        {
+          "kind": "text",
+          "body": "Stripe makes software that lets websites take payments. It was founded by two brothers, the Collisons, who went through Y Combinator."
+        },
+        {
+          "kind": "text",
+          "body": "Paul Graham, who co-founded Y Combinator, wrote about them in a 2013 essay called \"Do Things that Don't Scale\"."
+        },
+        {
+          "kind": "text",
+          "body": "Stripe's early users were other startups. Y Combinator had funded many, so there was a big pool to recruit from.",
+          "heading": "The setting"
+        },
+        {
+          "kind": "text",
+          "body": "Graham describes what most founders did. They'd ask \"Will you try our beta?\" If the answer was yes, they'd say \"Great, we'll send you a link.\"",
+          "heading": "The usual way"
+        },
+        {
+          "kind": "text",
+          "body": "The Collisons didn't wait. When anyone agreed to try Stripe, they'd say \"Right then, give me your laptop\" and set them up then and there.",
+          "heading": "The Stripe way"
+        },
+        {
+          "kind": "text",
+          "body": "At Y Combinator, Graham says, this became known as the \"Collison installation\".",
+          "heading": "It got a name"
+        },
+        {
+          "kind": "text",
+          "body": "Why does it matter? A link can be forgotten. An installation, done while you're both in the room, has already happened.",
+          "heading": "Why it works"
+        },
+        {
+          "kind": "text",
+          "body": "Graham adds that founders often resist recruiting users one by one out of shyness and laziness. They'd rather write code than talk to people.",
+          "heading": "Why founders don't"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Paul Graham, \"Do Things that Don't Scale\", paulgraham.com, July 2013. Opened. Graham's account; I didn't find the Collisons' own version."
+        },
+        {
+          "kind": "text",
+          "body": "\"Sounds great, let's stay in touch\" isn't a next step. A next step has a who, a what and a when, and ideally it happens before you leave.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "What a next step is",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "A meeting ends with a next step, or it ends with a wish. \"I'll think about it\" and \"Let's keep in touch\" are wishes.",
+          "heading": "Step or wish"
+        },
+        {
+          "kind": "text",
+          "body": "A clear next step has three parts: who does it, what exactly, and by when. Better: something they give, like time, data or an introduction.",
+          "heading": "Three parts"
+        },
+        {
+          "kind": "text",
+          "body": "If they won't commit to any step, that's information. They may be polite, not interested (Week 1).",
+          "heading": "No step is a signal"
+        },
+        {
+          "kind": "text",
+          "body": "Asking for a step can feel pushy. It isn't, if it follows from what they told you. It's respectful of both your time.",
+          "heading": "Not pushy"
+        },
+        {
+          "kind": "text",
+          "body": "The smaller and sooner the step, the more likely it happens. \"Send me one real customer email now\" beats \"Let's plan a pilot.\"",
+          "heading": "Small and soon"
+        },
+        {
+          "kind": "text",
+          "body": "Today's second case shows that writing down a date and a time made people more likely to follow through.",
+          "heading": "Date and time"
+        },
+        {
+          "kind": "text",
+          "body": "Put it in the calendar before you hang up. Send a short summary the same day.",
+          "heading": "Lock it in"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. Summarise",
+          "lines": [
+            "\"So the main problem is missed calls on Saturdays. Is that right?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Propose one step",
+          "lines": [
+            "\"Could you send me last Saturday's call log today?\"",
+            "\"Shall we set it up on one phone line now? It takes ten minutes.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Ask for a date and time",
+          "lines": [
+            "\"When's good for the review, Thursday at 10?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. Lock it in",
+          "lines": [
+            "Send the invite while you're on the call.",
+            "Send a three-line summary the same day."
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Great chatting, let's stay in touch!\"",
+          "good": "\"Can we book 20 minutes on Thursday at 10 to look at your call log together?\"",
+          "heading": "Wish to step"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"I'll send you some information.\"",
+          "good": "\"I'll send the one-page plan by 5pm today. Can you reply by Friday with a yes or no?\"",
+          "heading": "Both sides commit"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Let me know if you're interested.\"",
+          "good": "\"What would you need to see to decide?\"",
+          "heading": "Find the real step"
+        },
+        {
+          "kind": "text",
+          "body": "Ask for something they give: time, data, an introduction, a signature. That's what shows real interest.",
+          "heading": "Ask them to give"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: clear step or vague?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each ending a clear next step, or vague?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Let's catch up sometime next month.\"",
+          "categories": [
+            "Clear next step",
+            "Vague"
+          ],
+          "answer": 1,
+          "why": "No who, what or when."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I'll send the contract tonight. Can you sign by Friday?\"",
+          "categories": [
+            "Clear next step",
+            "Vague"
+          ],
+          "answer": 0,
+          "why": "Who, what, when, and a commitment from them."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Send me something and I'll take a look.\"",
+          "categories": [
+            "Clear next step",
+            "Vague"
+          ],
+          "answer": 1,
+          "why": "A polite way to end the conversation."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Can you introduce me to your operations manager this week?\"",
+          "categories": [
+            "Clear next step",
+            "Vague"
+          ],
+          "answer": 0,
+          "why": "They give something: an introduction."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Sounds interesting, keep me posted.\"",
+          "categories": [
+            "Clear next step",
+            "Vague"
+          ],
+          "answer": 1,
+          "why": "A wish."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Let's set it up on your laptop now. It takes ten minutes.\"",
+          "categories": [
+            "Clear next step",
+            "Vague"
+          ],
+          "answer": 0,
+          "why": "The Collison installation."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each ending is vague. Say a clear next step out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Let me know what you think.\"",
+          "model": "\"Can we speak Thursday at 3 to decide?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I'll follow up next week.\"",
+          "model": "\"I'll call you Tuesday at 11. Does that work?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Let's explore a pilot.\"",
+          "model": "\"Can you send me 20 real customer messages by Friday so I can test it?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Hope to work together soon!\"",
+          "model": "\"Shall we set it up on one phone line right now?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Think it over.\"",
+          "model": "\"What would help you decide? Who else needs to be involved?\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A physio in Bristol says at the end of a good call: \"This sounds great. Send me some info.\"",
+          "options": [
+            {
+              "text": "\"Will do! Speak soon.\"",
+              "reaction": "You send the info. No reply.",
+              "why": "A wish, not a step.",
+              "best": false
+            },
+            {
+              "text": "\"Happy to. What would you need to see in it to decide? And can we book 15 minutes on Thursday to go through it?\"",
+              "reaction": "\"Costs and setup time. Thursday at 1 works.\"",
+              "why": "A step with a date, and you learned what matters.",
+              "best": true
+            },
+            {
+              "text": "\"Can you sign today?\"",
+              "reaction": "\"I haven't seen anything yet.\"",
+              "why": "Too big a step, too soon.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A Chennai restaurant owner agrees to try your AI order-taker on WhatsApp.",
+          "options": [
+            {
+              "text": "\"Great, I'll send you the setup guide.\"",
+              "reaction": "Two weeks later, he hasn't set it up.",
+              "why": "A link can be forgotten.",
+              "best": false
+            },
+            {
+              "text": "\"Great. If you have ten minutes now, let's connect it to your WhatsApp together.\"",
+              "reaction": "It's live before you leave. He takes an order that evening.",
+              "why": "The Collison installation.",
+              "best": true
+            },
+            {
+              "text": "\"Great, let me know when you're ready.\"",
+              "reaction": "He never feels ready.",
+              "why": "You left the step to him.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "An IT manager in Ohio says: \"I need to run it past my boss.\"",
+          "options": [
+            {
+              "text": "\"OK, let me know what they say.\"",
+              "reaction": "Silence. You don't know who the boss is.",
+              "why": "You let the deal leave the room.",
+              "best": false
+            },
+            {
+              "text": "\"Makes sense. What will your boss want to know? Could the three of us have 20 minutes next week?\"",
+              "reaction": "\"She'll care about security. Tuesday could work.\"",
+              "why": "A step that includes the decision-maker.",
+              "best": true
+            },
+            {
+              "text": "\"Can I email your boss directly?\"",
+              "reaction": "\"I'd rather you didn't.\"",
+              "why": "Going around them damages trust.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A prospect says: \"Not right now. Maybe next quarter.\"",
+          "options": [
+            {
+              "text": "\"OK! I'll check in next quarter.\"",
+              "reaction": "Next quarter, they don't remember you.",
+              "why": "No step.",
+              "best": false
+            },
+            {
+              "text": "\"Understood. What happens next quarter that makes it a better time? Shall I put a call in for the first week of April?\"",
+              "reaction": "\"Budget resets. Yes, 3 April.\"",
+              "why": "A real reason and a date.",
+              "best": true
+            },
+            {
+              "text": "\"If you sign now I can give you 20% off.\"",
+              "reaction": "\"I said not now.\"",
+              "why": "False urgency (Week 3).",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "At the end of a discovery call, you realise they don't have the problem you solve.",
+          "options": [
+            {
+              "text": "Push for a demo anyway.",
+              "reaction": "They agree politely and don't show up.",
+              "why": "A step towards nothing.",
+              "best": false
+            },
+            {
+              "text": "\"From what you've said, this might not be a fit right now. Is there anyone you know who has this problem?\"",
+              "reaction": "\"Actually, my brother-in-law runs three clinics.\" An introduction.",
+              "why": "An honest close, and a different next step.",
+              "best": true
+            },
+            {
+              "text": "\"Let's stay in touch.\"",
+              "reaction": "You both move on.",
+              "why": "A wish.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: date and time",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now a workplace flu clinic. Researchers led by Milkman ran a field experiment, published in 2011, at a large company offering free on-site flu shots."
+        },
+        {
+          "kind": "text",
+          "body": "All eligible employees got a reminder letter listing the clinic times and places."
+        },
+        {
+          "kind": "text",
+          "body": "Some letters, at random, also asked people to write down a plan. One version asked for just the date. Another asked for the date and the time.",
+          "heading": "The test"
+        },
+        {
+          "kind": "text",
+          "body": "Among people who got the normal letter, 33.1% got vaccinated.",
+          "heading": "The baseline"
+        },
+        {
+          "kind": "text",
+          "body": "Writing a date: 1.5 percentage points higher. Too small to be sure it wasn't chance.",
+          "heading": "Date only"
+        },
+        {
+          "kind": "text",
+          "body": "Writing a date and a time: 4.2 percentage points higher. A real and meaningful difference.",
+          "heading": "Date and time"
+        },
+        {
+          "kind": "text",
+          "body": "The only change was a line on a letter asking for a specific plan. More specific plans were followed more often.",
+          "heading": "What mattered"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Milkman and others, \"Using implementation intentions prompts to enhance influenza vaccination rates\", PNAS, 2011. Abstract opened via Europe PMC."
+        },
+        {
+          "kind": "text",
+          "body": "Stripe got the step done on the spot. Milkman got people to name a date and time. Both remove the moment where good intentions fade.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Asking for a contract on a first call, when they're still learning, pushes them away. Match the step to where they are.",
+          "heading": "1. Too big, too soon"
+        },
+        {
+          "kind": "text",
+          "body": "A step they agreed to under pressure won't happen. Ask, don't trap.",
+          "heading": "2. Forced yes"
+        },
+        {
+          "kind": "text",
+          "body": "Booking a follow-up \"just to check in\" with nothing to decide wastes both your time. Every step needs a purpose.",
+          "heading": "3. Empty steps"
+        },
+        {
+          "kind": "text",
+          "body": "Setting things up on the spot is great for simple tools. For anything with data or security, agree the step and do it properly.",
+          "heading": "4. Installing risky things"
+        },
+        {
+          "kind": "text",
+          "body": "\"Let's just sign the paperwork now, we can sort the details later\" is a next step used as pressure. Details first.",
+          "heading": "Spot it used on you"
+        },
+        {
+          "kind": "text",
+          "body": "Stripe's story is Graham's account. The flu study is one firm, about vaccination, not sales. Both support the idea; neither proves it for your deals.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the almost-yes",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Lisa runs three veterinary clinics in Edinburgh. You've had a good call about an AI receptionist. It's the last five minutes. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Lisa: \"This sounds really useful. Send me something and I'll have a think.\"",
+              "choices": [
+                {
+                  "text": "\"Will do, thanks Lisa!\"",
+                  "next": "end_drift",
+                  "why": "A wish, not a step."
+                },
+                {
+                  "text": "\"Happy to. Before I do: what would you need to see to decide?\"",
+                  "next": "n2",
+                  "why": "Find the real step."
+                },
+                {
+                  "text": "\"Can we sign today?\"",
+                  "next": "n2c",
+                  "why": "Too big, too soon."
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "line": "Lisa: \"Whether it can handle our emergency calls. Those can't wait.\"",
+              "choices": [
+                {
+                  "text": "\"Good point. Could you forward me last week's call log today, so I can show you how it would have handled each emergency?\"",
+                  "next": "n3",
+                  "why": "A small step she gives: data."
+                },
+                {
+                  "text": "\"It definitely can.\"",
+                  "next": "end_drift",
+                  "why": "A claim instead of a step."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Lisa: \"I'm not there yet.\"",
+              "choices": [
+                {
+                  "text": "\"Of course. What would you need to see to decide?\"",
+                  "next": "n2",
+                  "why": "Recovered."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Lisa: \"I can get that to you tomorrow.\"",
+              "choices": [
+                {
+                  "text": "\"Great. And can we book 20 minutes on Thursday at 2 to go through it together? I'll send the invite now.\"",
+                  "next": "n4",
+                  "why": "Date, time, locked in."
+                },
+                {
+                  "text": "\"Great, I'll be in touch.\"",
+                  "next": "end_mid",
+                  "why": "Data, but no date to review it."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Lisa: \"Thursday at 2 is fine. Should my practice manager come?\"",
+              "choices": [
+                {
+                  "text": "\"Yes please. Is there anyone else who'd need to agree?\"",
+                  "next": "end_good",
+                  "why": "You've found the other decision-maker."
+                },
+                {
+                  "text": "\"No need, just you.\"",
+                  "next": "end_mid",
+                  "why": "You've left out someone who may block it later."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "A real path to yes",
+              "body": "The log arrives. On Thursday, Lisa and her manager see how it handles emergencies. They agree a one-clinic trial starting Monday.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "Progress, slowly",
+              "body": "Something happens, but without a clear date or the right people, it takes weeks.",
+              "good": false
+            },
+            {
+              "id": "end_drift",
+              "title": "Drift",
+              "body": "You send the info. Lisa means to read it. A month later, nothing.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. A prospect says: \"This is interesting. Let's talk again sometime.\" Record a reply under 20 seconds that gets a clear next step.",
+          "modelAnswer": "\"I'd like that. To make it useful, could you send me last week's customer messages, and we look at them together Thursday at 10? I'll send the invite now.\"",
+          "checklist": [
+            "I proposed one specific step.",
+            "I asked for a date and time.",
+            "I asked them to give something (data, time, an introduction)."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: The Mom Test",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read The Mom Test (25 min)",
+          "body": "Read Rob Fitzpatrick's part on commitment and advancement: how to tell if a meeting went well by what the other person gives. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write in notes/books your last five meetings. For each, what did they give?",
+            "Note one meeting you thought went well but had no next step."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a next-step tracker",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a next-step tracker (30 min)",
+          "body": "A simple sheet or tool that shows every open deal, its next step, and the date. Anything without a dated step is flagged.",
+          "steps": [
+            "Columns: prospect, last contact, next step (who, what), date, what they gave.",
+            "Fill it with your current 10 to 20 prospects.",
+            "Flag every row without a dated next step.",
+            "Optional: a prompt that reads call notes and extracts the agreed next step. Test it on 20 notes.",
+            "Check: how many of your deals have a real next step?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Get one clear next step (15 min)",
+          "body": "End your next sales conversation with a specific, dated step they commit to.",
+          "steps": [
+            "Summarise what you heard.",
+            "Propose one small step.",
+            "Ask for a date and time, and send the invite on the call.",
+            "If they won't commit to anything, note that honestly."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What step did we agree?",
+            "What did they give?",
+            "Did I ask for too much, or too little?",
+            "What happened when the date came?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pg-dtds",
+      "title": "Do Things that Don't Scale",
+      "author": "Paul Graham",
+      "url": "https://paulgraham.com/ds.html",
+      "location": "Section on recruiting users",
+      "checkedOn": "2027-01-01",
+      "note": "July 2013."
+    },
+    {
+      "id": "milkman-2011",
+      "title": "Using implementation intentions prompts to enhance influenza vaccination rates",
+      "author": "Milkman and others, PNAS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21670283/",
+      "location": "Abstract",
+      "checkedOn": "2027-01-01",
+      "note": "2011. Full paper not opened."
+    }
+  ],
+  "cards": [
+    {
+      "front": "What did the Collisons say when someone agreed to try Stripe?",
+      "back": "\"Right then, give me your laptop.\" They set them up on the spot."
+    },
+    {
+      "front": "Three parts of a clear next step?",
+      "back": "Who does it, what exactly, and by when."
+    },
+    {
+      "front": "In the flu study, what worked better than writing a date?",
+      "back": "Writing a date and a time."
+    },
+    {
+      "front": "What's a sign of real interest?",
+      "back": "They give something: time, data, an introduction, a signature."
+    },
+    {
+      "front": "What do you do before you hang up?",
+      "back": "Send the calendar invite."
+    }
+  ],
+  "unverified": [
+    "The Collison installation from the Collisons' own account. Only Graham's essay was checked.",
+    "Whether the flu study's effect applies to sales meetings.",
+    "Which chapters of The Mom Test to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

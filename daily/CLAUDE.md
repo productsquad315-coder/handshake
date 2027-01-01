@@ -4,7 +4,9 @@ A mobile PWA for one founder: one skill a day, learned deeply, used in real life
 
 ## Working rules
 - Stop for the owner's approval after each phase.
-- Write later weeks only after 7 days of use and the owner's feedback.
+- The owner asked for all four weeks at once (overriding the old "7 days of use first" rule). New content still waits for their feedback.
+- Days have a `kind`: `skill` (one of the five tracks, needs sources), `simulation` (Saturday) or `review` (Sunday). Weekend days use track `mixed`, appear under "Weekends" in the Library, and never in feeds.
+- A day whose Core was finished today stays on Today until tomorrow.
 - Say plainly what is not working or not checked.
 - The repo is public. Never commit notes, names of real contacts, recordings or backups.
 

@@ -37,7 +37,12 @@ describe("pickToday", () => {
   it("starts at day 1", () => expect(pickToday(days, [])!.id).toBe("w1-d1"));
   it("moves on only after Core is done", () => {
     expect(pickToday(days, [st("w1-d1")])!.id).toBe("w1-d1");
-    expect(pickToday(days, [st("w1-d1", "2027-01-01")])!.id).toBe("w1-d2");
+    expect(pickToday(days, [st("w1-d1", "2027-01-01T09:00:00")], new Date("2027-01-02T09:00:00"))!.id).toBe("w1-d2");
+  });
+  it("keeps today's finished day until tomorrow", () => {
+    const done = [st("w1-d1", "2027-01-01T09:00:00")];
+    expect(pickToday(days, done, new Date("2027-01-01T20:00:00"))!.id).toBe("w1-d1");
+    expect(pickToday(days, done, new Date("2027-01-02T07:00:00"))!.id).toBe("w1-d2");
   });
 });
 

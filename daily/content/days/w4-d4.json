@@ -1,0 +1,765 @@
+{
+  "id": "w4-d4",
+  "week": 4,
+  "day": 4,
+  "track": "street",
+  "skill": "Know when to walk away",
+  "hook": "In 2008, Microsoft offered to buy Yahoo. It raised its bid by about $5 billion. Yahoo wanted at least $4 a share more. After three months, Microsoft walked away. Today: know when to walk away.",
+  "useIt": "Before your next negotiation, write down your walk-away point, in numbers, and what you'll do instead if you reach it.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "Microsoft and Yahoo",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "In 2008, Microsoft offered to buy Yahoo. It raised its bid by about $5 billion. Yahoo wanted at least $4 a share more. After three months, Microsoft walked away. Today: know when to walk away."
+        },
+        {
+          "kind": "text",
+          "body": "On 31 January 2008, Microsoft's CEO, Steve Ballmer, called Yahoo's CEO, Jerry Yang, with an offer to buy the company. It was a 62% premium over Yahoo's share price."
+        },
+        {
+          "kind": "text",
+          "body": "Microsoft believed the combination would give consumers, publishers and advertisers more choice. It was a huge deal, and it wanted it.",
+          "heading": "Wanting it badly"
+        },
+        {
+          "kind": "text",
+          "body": "After more than three months of talks, Ballmer said Microsoft was willing to go to $33.00 a share. That added about $5 billion more.",
+          "heading": "The raise"
+        },
+        {
+          "kind": "text",
+          "body": "Yahoo's final position: another $5 billion or more, or at least $4 a share above $33.00.",
+          "heading": "Their ask"
+        },
+        {
+          "kind": "text",
+          "body": "Microsoft could have gone around Yahoo's board, straight to shareholders. Ballmer decided that wasn't sensible: a long fight, during which Yahoo might make itself less attractive.",
+          "heading": "The other path"
+        },
+        {
+          "kind": "text",
+          "body": "On 3 May 2008, Microsoft withdrew its proposal. Ballmer: \"the economics demanded by Yahoo! do not make sense for us\".",
+          "heading": "Walking away"
+        },
+        {
+          "kind": "text",
+          "body": "He wrote that the week's talks had given him \"for the first time… real clarity on what is and is not possible.\" He thanked Yang personally.",
+          "heading": "Clarity, and courtesy"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Microsoft, \"Microsoft Withdraws Proposal to Acquire Yahoo!\", press release and Ballmer's letter to Jerry Yang, 3 May 2008. Opened. Microsoft's own account. I haven't checked what happened to either company afterwards, so I don't say."
+        },
+        {
+          "kind": "text",
+          "body": "Walking away isn't failure. It's a decision that the deal on the table is worse than your alternative.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "Walking away",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Before any negotiation, know what you'll do if there's no deal. That's your alternative. The better it is, the easier it is to walk away.",
+          "heading": "Know your alternative"
+        },
+        {
+          "kind": "text",
+          "body": "Set your walk-away point before you start, in numbers. During the talk, emotions move it.",
+          "heading": "Set it in advance"
+        },
+        {
+          "kind": "text",
+          "body": "The more time and hope you've put in, the harder it is to stop. That's the sunk-cost effect, today's second case.",
+          "heading": "Sunk cost"
+        },
+        {
+          "kind": "text",
+          "body": "Signs it's time: the deal only works if you break your own rules, they keep moving the goalposts, or trust is gone.",
+          "heading": "The signs"
+        },
+        {
+          "kind": "text",
+          "body": "Walk away politely. Thank them. Leave the door open. Ballmer thanked Yang. Today's no can become next year's yes.",
+          "heading": "Leave well"
+        },
+        {
+          "kind": "text",
+          "body": "Walking away is not a bluff. Don't threaten to leave unless you will.",
+          "heading": "Not a bluff"
+        },
+        {
+          "kind": "text",
+          "body": "For founders, the most common version is the wrong client: one who'll cost more than they pay, in money or stress.",
+          "heading": "The wrong client"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "Before",
+          "lines": [
+            "Write your walk-away point: price, terms, scope.",
+            "Write your alternative: what you'll do instead.",
+            "Tell someone, so you're held to it."
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "During",
+          "lines": [
+            "Check: is this still above my line?",
+            "Notice: am I staying because of what I've already spent?"
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "To walk away",
+          "lines": [
+            "\"Thanks for your time. I don't think we can make this work on these terms.\"",
+            "\"If anything changes, I'd be glad to talk again.\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"OK, fine, I'll do it for that.\"",
+          "good": "\"I can't do it for that and do it well. I'd rather say no now than let you down later.\"",
+          "heading": "Below your line"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"We've come so far, let's just agree.\"",
+          "good": "\"Let's look at it fresh. Would I take this deal if we'd just started?\"",
+          "heading": "Sunk cost check"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"If you don't agree, we're leaving!\" (You won't.)",
+          "good": "\"Our limit is £900. If that doesn't work, I understand.\"",
+          "heading": "No bluffing"
+        },
+        {
+          "kind": "text",
+          "body": "Ask: if I were starting today, with no time spent, would I take this deal? If not, the time already spent isn't a reason.",
+          "heading": "The fresh-start test"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: walk or stay?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Should you walk away, or stay and work on it?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "The client wants 40% off, unpaid extra features, and 120-day payment terms.",
+          "categories": [
+            "Walk away",
+            "Stay and work on it"
+          ],
+          "answer": 0,
+          "why": "Every term is below your line."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "The client is hesitant about price but clear about the problem.",
+          "categories": [
+            "Walk away",
+            "Stay and work on it"
+          ],
+          "answer": 1,
+          "why": "That's a normal objection (Week 3)."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "They've changed the scope three times since agreeing it.",
+          "categories": [
+            "Walk away",
+            "Stay and work on it"
+          ],
+          "answer": 0,
+          "why": "Moving goalposts."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "They asked for a week to decide.",
+          "categories": [
+            "Walk away",
+            "Stay and work on it"
+          ],
+          "answer": 1,
+          "why": "Reasonable. Give it, with a date."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "You'd only agree because you've spent two months on the deal.",
+          "categories": [
+            "Walk away",
+            "Stay and work on it"
+          ],
+          "answer": 0,
+          "why": "Sunk cost."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "They want a smaller first project than you hoped.",
+          "categories": [
+            "Walk away",
+            "Stay and work on it"
+          ],
+          "answer": 1,
+          "why": "A smaller yes can be a good start."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each line gives in or bluffs. Say a clear, calm version out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"OK, fine, whatever you can pay.\"",
+          "model": "\"Our minimum for this scope is £800. If that doesn't work, I understand.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"We can't walk away now, we've put in so much.\"",
+          "model": "\"If we were starting today, would we take this deal?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Take it or leave it!\"",
+          "model": "\"This is as far as I can go. If it doesn't work, no hard feelings.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I'll just absorb the extra work.\"",
+          "model": "\"Extra features are extra cost. Shall we price them separately?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "(Silently walking off a deal.)",
+          "model": "\"Thank you for your time. I don't think we can make this work. If things change, I'd be glad to talk.\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A Dallas client wants an AI system for $3,000. Your cost to build it well is $5,000.",
+          "options": [
+            {
+              "text": "Take it. It's a foot in the door.",
+              "reaction": "You cut corners. It breaks. They blame you.",
+              "why": "Below your line, it fails twice.",
+              "best": false
+            },
+            {
+              "text": "\"I can't build it well for $3,000. I could do a smaller version that handles just bookings, for that budget.\"",
+              "reaction": "\"Let's start with bookings.\"",
+              "why": "Walk away from the bad deal, offer a good one.",
+              "best": true
+            },
+            {
+              "text": "\"$3,000? That's insulting.\"",
+              "reaction": "They leave, and tell others you're rude.",
+              "why": "Walking away rudely burns bridges.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "You've spent two months on a deal. The client now wants half the price.",
+          "options": [
+            {
+              "text": "Agree. You can't waste two months.",
+              "reaction": "You lose money on the project too.",
+              "why": "Sunk cost decided for you.",
+              "best": false
+            },
+            {
+              "text": "Ask: \"If we were starting today, would I take this deal?\" The answer is no. \"Thanks, I don't think we can make this work.\"",
+              "reaction": "You lose the deal. You free up time for two better clients.",
+              "why": "The fresh-start test.",
+              "best": true
+            },
+            {
+              "text": "Threaten to leave, hoping they'll back down.",
+              "reaction": "\"OK, bye.\" You didn't mean it.",
+              "why": "A bluff, called.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A prospect in Mumbai keeps adding requirements after every call.",
+          "options": [
+            {
+              "text": "Keep saying yes. They'll sign eventually.",
+              "reaction": "Six months later, still not signed.",
+              "why": "Moving goalposts don't stop by themselves.",
+              "best": false
+            },
+            {
+              "text": "\"We've added a lot since we started. Can we agree a fixed scope and price this week? If not, we may not be the right fit.\"",
+              "reaction": "\"Fair. Let's fix it.\"",
+              "why": "A clear line, calmly drawn.",
+              "best": true
+            },
+            {
+              "text": "Stop replying.",
+              "reaction": "They tell others you disappeared.",
+              "why": "Ghosting isn't walking away well.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "An investor offers money but wants 51% of your company.",
+          "options": [
+            {
+              "text": "Take it. Money is money.",
+              "reaction": "You're no longer in control of your company.",
+              "why": "Some terms cost more than money.",
+              "best": false
+            },
+            {
+              "text": "\"Thank you. We can't give up control at this stage. If you'd consider a smaller stake, I'd be glad to talk.\"",
+              "reaction": "They decline. You find a smaller investor later.",
+              "why": "Walk away, with the door open.",
+              "best": true
+            },
+            {
+              "text": "\"That's ridiculous.\"",
+              "reaction": "They tell other investors you're difficult.",
+              "why": "Rude exits travel.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A client pays well but is abusive to your team.",
+          "options": [
+            {
+              "text": "Keep them. Revenue matters.",
+              "reaction": "Your best developer quits.",
+              "why": "Some costs aren't on the invoice.",
+              "best": false
+            },
+            {
+              "text": "Raise it once, clearly. If it continues: \"We're going to end our work together at the end of the month. Here's our handover plan.\"",
+              "reaction": "Your team is relieved. You replace the revenue within a quarter.",
+              "why": "Walking away, professionally.",
+              "best": true
+            },
+            {
+              "text": "Drop them immediately without notice.",
+              "reaction": "They threaten legal action.",
+              "why": "Leave properly, with notice.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: good money after bad",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now psychology. Arkes and Blumer, in 1985, described the sunk-cost effect as the tendency \"to continue an endeavor once an investment in money, effort, or time has been made.\""
+        },
+        {
+          "kind": "text",
+          "body": "Economics says past costs shouldn't matter. You can't get them back. Only future gains and losses should guide the decision.",
+          "heading": "The logic"
+        },
+        {
+          "kind": "text",
+          "body": "Yet people often keep going. Earlier research suggested the driver is the bad feeling of having wasted an investment. Arkes argued it's about not wanting to waste.",
+          "heading": "Why we don't stop"
+        },
+        {
+          "kind": "text",
+          "body": "In 2019, Dijkstra and Hong ran three studies with decision scenarios. People who had a stronger bad-feeling reaction to a scenario were more likely to keep investing in a failing plan.",
+          "heading": "The studies"
+        },
+        {
+          "kind": "text",
+          "body": "In their third study, people who had to justify their decision were more resistant to the sunk-cost trap, and felt less negative.",
+          "heading": "What helped"
+        },
+        {
+          "kind": "text",
+          "body": "That's useful: explaining your decision, to yourself or someone else, may weaken the pull of what you've already spent.",
+          "heading": "Justify it"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Dijkstra and Hong, \"The feeling of throwing good money after bad: The role of affective reaction in the sunk-cost fallacy\", PLOS ONE, 2019. Opened. Studies used scenarios, not real money."
+        },
+        {
+          "kind": "text",
+          "body": "Microsoft had spent three months and raised its bid by billions. It still stopped. The money already offered wasn't a reason to offer more.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Walking away too early, at the first objection, loses good deals. Objections are normal (Week 3). Goalposts moving again and again aren't.",
+          "heading": "1. Too early"
+        },
+        {
+          "kind": "text",
+          "body": "A walk-away point set emotionally, too high, means walking away from fair deals. Base it on your costs and your alternative.",
+          "heading": "2. The wrong line"
+        },
+        {
+          "kind": "text",
+          "body": "Threatening to leave as a tactic, then staying, teaches them your limits aren't real.",
+          "heading": "3. Empty threats"
+        },
+        {
+          "kind": "text",
+          "body": "Leaving rudely, or without notice, damages your reputation more than the deal was worth.",
+          "heading": "4. Leaving badly"
+        },
+        {
+          "kind": "text",
+          "body": "\"We've both invested so much in this, let's not throw it away\" is sunk cost used on you. Apply the fresh-start test.",
+          "heading": "Spot it used on you"
+        },
+        {
+          "kind": "text",
+          "body": "The Microsoft letter is its own account. The sunk-cost studies used hypothetical scenarios. The effect is widely studied; how strong it is in real business is less clear.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the last-minute squeeze",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. You've negotiated for six weeks with Sandeep, who runs a chain of coaching centres in Hyderabad. You agreed ₹1.5 lakh a month. Today, on the signing call, he changes things. Your walk-away point is ₹1.2 lakh. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Sandeep: \"My partner says ₹90,000, and you add WhatsApp support free.\"",
+              "choices": [
+                {
+                  "text": "\"OK, we've come this far.\"",
+                  "next": "end_bad",
+                  "why": "Sunk cost decided."
+                },
+                {
+                  "text": "\"That's a big change from what we agreed. What's happened?\"",
+                  "next": "n2",
+                  "why": "A calibrated question first."
+                },
+                {
+                  "text": "\"Then forget it.\"",
+                  "next": "n2c",
+                  "why": "Walking away before understanding."
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "line": "Sandeep: \"My partner thinks we're overpaying. He wasn't in the earlier calls.\"",
+              "choices": [
+                {
+                  "text": "\"Could the three of us talk? I'd like to explain the cost to him directly.\"",
+                  "next": "n3",
+                  "why": "Involve the real decision-maker."
+                },
+                {
+                  "text": "\"Fine, ₹90,000.\"",
+                  "next": "end_bad",
+                  "why": "Below your line."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Sandeep: \"Wait, let's not be hasty.\"",
+              "choices": [
+                {
+                  "text": "\"Sorry, I reacted quickly. What's changed?\"",
+                  "next": "n2",
+                  "why": "Recovered."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "On the call, the partner insists: ₹90,000, plus WhatsApp free, or no deal.",
+              "choices": [
+                {
+                  "text": "\"I understand. Our minimum for this scope is ₹1.2 lakh, and WhatsApp would be extra. If that doesn't work, I'd rather say so now than build something I can't support.\"",
+                  "next": "n4",
+                  "why": "Your line, stated calmly."
+                },
+                {
+                  "text": "\"Let me think about it.\"",
+                  "next": "n4b",
+                  "why": "Delaying a decision you already know."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Partner: \"Then no deal.\"",
+              "choices": [
+                {
+                  "text": "\"I understand. Thank you both for your time. If things change, I'd be glad to talk again.\"",
+                  "next": "end_good",
+                  "why": "A clean, courteous walk-away."
+                },
+                {
+                  "text": "\"OK, OK, ₹95,000?\"",
+                  "next": "end_bad",
+                  "why": "You crossed your own line."
+                }
+              ]
+            },
+            {
+              "id": "n4b",
+              "line": "A week later, same offer. You've spent another week on it.",
+              "choices": [
+                {
+                  "text": "State your line and walk away if needed.",
+                  "next": "n4",
+                  "why": "Late, but right."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "Walked away well",
+              "body": "No deal. Two months later, Sandeep calls: the cheaper provider didn't work out. He asks if ₹1.3 lakh still stands.",
+              "good": true
+            },
+            {
+              "id": "end_bad",
+              "title": "A deal below cost",
+              "body": "You sign. Each month costs you money and energy. Next year they'll ask for less.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. A client asks for terms below your walk-away point. Record a calm walk-away under 20 seconds.",
+          "modelAnswer": "\"Thank you for being clear. At that price, I can't do the work well, so I'd rather not take it on. If your budget changes, I'd really like to talk again.\"",
+          "checklist": [
+            "I stated my line calmly.",
+            "I didn't bluff or insult.",
+            "I left the door open."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Getting Past No",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Getting Past No (25 min)",
+          "body": "Read William Ury's part on knowing your alternative and using it without making enemies. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write in notes/books your alternative for your current biggest deal.",
+            "Write your walk-away point for it, in numbers."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a deal scorecard",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a deal scorecard (30 min)",
+          "body": "A one-page scorecard that tells you, in numbers, whether a deal is above or below your line.",
+          "steps": [
+            "Inputs: price, your cost to deliver, payment terms, scope changes so far, how they treat your team.",
+            "Set your walk-away thresholds for each.",
+            "Score your last 10 to 20 deals, won and lost.",
+            "Check: which ones would you have walked away from, with hindsight?",
+            "Optional: a prompt that reads deal notes and flags moving goalposts."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Set one line (15 min)",
+          "body": "For one current deal or client relationship, set your walk-away point and tell someone you trust.",
+          "steps": [
+            "Write the number or condition.",
+            "Write your alternative.",
+            "Tell a co-founder, mentor or friend.",
+            "If you reach it, walk away politely."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What's my line?",
+            "Is there a deal I'm in only because of what I've already spent?",
+            "What would I do if I walked away?",
+            "What happened when I said it out loud?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ms-yahoo",
+      "title": "Microsoft Withdraws Proposal to Acquire Yahoo!",
+      "author": "Microsoft (press release and letter from Steve Ballmer to Jerry Yang)",
+      "url": "https://news.microsoft.com/source/2008/05/03/microsoft-withdraws-proposal-to-acquire-yahoo/",
+      "location": "Full release and letter",
+      "checkedOn": "2027-01-01",
+      "note": "3 May 2008. Microsoft's own account."
+    },
+    {
+      "id": "dijkstra-2019",
+      "title": "The feeling of throwing good money after bad: The role of affective reaction in the sunk-cost fallacy",
+      "author": "Dijkstra and Hong, PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0209900",
+      "location": "Abstract and introduction",
+      "checkedOn": "2027-01-01",
+      "note": "2019."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Why did Microsoft withdraw its Yahoo offer?",
+      "back": "\"The economics demanded by Yahoo! do not make sense for us.\""
+    },
+    {
+      "front": "What's the sunk-cost effect?",
+      "back": "The tendency to continue once money, effort or time has been invested."
+    },
+    {
+      "front": "The fresh-start test?",
+      "back": "If I were starting today, would I take this deal?"
+    },
+    {
+      "front": "What helped people resist the sunk-cost trap in Dijkstra and Hong's study?",
+      "back": "Having to justify their decision."
+    },
+    {
+      "front": "How do you walk away well?",
+      "back": "State your line, thank them, leave the door open."
+    }
+  ],
+  "unverified": [
+    "What happened to Microsoft and Yahoo after 2008. Not in the source I opened.",
+    "Whether the scenario-based sunk-cost findings hold for real business decisions.",
+    "Which chapters of Getting Past No to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

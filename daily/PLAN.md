@@ -74,7 +74,7 @@ Content model: as you wrote it (Day, Section, Drill, Branch, Source, Status). I 
 | 2 Content | Day 1 at Core and Deep, plus Master tasks, shown in full | Read it, then approve |
 | 3 App | Swipe lesson with Day 1, tests, phone screenshots, install steps | Use it on your phone |
 | 4 Habit | Track feeds, reviews, follow-ups, progress, backup | Use it |
-| 5 Scale | Rest of Week 1 | Use it for 7 days, then tell me what to change |
+| 5 Scale | All four weeks (28 days), written early at your request | Read and approve each day; use it, then tell me what to change |
 
 The feed is in Phase 4 because with one day of content it would be nearly empty.
 

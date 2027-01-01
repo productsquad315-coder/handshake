@@ -1,0 +1,397 @@
+{
+  "id": "w4-d7",
+  "week": 4,
+  "day": 7,
+  "kind": "review",
+  "track": "mixed",
+  "skill": "Review: weak spots and real conversations",
+  "hook": "Sunday review. The end of the month. Today: this week's five skills, then a look back across all twenty. Find your weakest, and plan the conversations that will make it stronger.",
+  "useIt": "Put three conversations in your calendar for next week, each with the skill you'll practise. Then tell the app's builder what to change before next month.",
+  "sections": [
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "The week in five screens",
+      "minutes": 2,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Sunday review. The end of the month. Today: this week's five skills, then a look back across all twenty. Find your weakest, and plan the conversations that will make it stronger."
+        },
+        {
+          "kind": "text",
+          "body": "\"Right then, give me your laptop.\" Who, what, when. Ask them to give something. Date and time beat a date alone.",
+          "heading": "1. Clear next step"
+        },
+        {
+          "kind": "text",
+          "body": "Three guests on airbeds. A kitchen table and household bills. The moment, the surprise, what you did, why it matters to them. Only true details.",
+          "heading": "2. Founder story"
+        },
+        {
+          "kind": "text",
+          "body": "What happened, my part, why without excuses, what changes. Repair early and often. Then follow through.",
+          "heading": "3. Repair"
+        },
+        {
+          "kind": "text",
+          "body": "Microsoft raised its bid by about $5 billion, then stopped. Set your line in advance. Would I take this deal if we started today?",
+          "heading": "4. Walk away"
+        },
+        {
+          "kind": "text",
+          "body": "Claudius and the onion contract. Limit what the AI can do. Humans approve money, contracts and anything irreversible. Hand over with a name and a time.",
+          "heading": "5. Security and handover"
+        },
+        {
+          "kind": "text",
+          "body": "Go to the Review tab after this. Your memory cards from the week are waiting. Rate them honestly; the app brings the weak ones back sooner.",
+          "heading": "Then do your cards"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: which skill fits?",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. For each moment, which of this week's skills fits best?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A meeting ends with \"Let's keep in touch.\"",
+          "categories": [
+            "Clear next step",
+            "Founder story",
+            "Repair",
+            "Walk away",
+            "Security and handover"
+          ],
+          "answer": 0,
+          "why": "Ask for a dated step."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "An investor asks: \"Why you?\"",
+          "categories": [
+            "Clear next step",
+            "Founder story",
+            "Repair",
+            "Walk away",
+            "Security and handover"
+          ],
+          "answer": 1,
+          "why": "A short, true moment."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "You snapped at your co-founder yesterday.",
+          "categories": [
+            "Clear next step",
+            "Founder story",
+            "Repair",
+            "Walk away",
+            "Security and handover"
+          ],
+          "answer": 2,
+          "why": "Name it, own it, say what changes."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A client wants double the scope for the same price, after months of talks.",
+          "categories": [
+            "Clear next step",
+            "Founder story",
+            "Repair",
+            "Walk away",
+            "Security and handover"
+          ],
+          "answer": 3,
+          "why": "The fresh-start test."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A customer tells the bot the owner promised them a refund.",
+          "categories": [
+            "Clear next step",
+            "Founder story",
+            "Repair",
+            "Walk away",
+            "Security and handover"
+          ],
+          "answer": 4,
+          "why": "The bot hands it to a person."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Your bot gave a wrong answer and the client is upset.",
+          "categories": [
+            "Clear next step",
+            "Founder story",
+            "Repair",
+            "Walk away",
+            "Security and handover"
+          ],
+          "answer": 2,
+          "why": "Repair, then fix."
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills: mixed recall",
+      "minutes": 6,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Month recap, Week 1: a prospect says \"We'd definitely use that.\"",
+          "options": [
+            {
+              "text": "\"Great! Shall I send a contract?\"",
+              "reaction": "\"Maybe later.\"",
+              "why": "A future promise.",
+              "best": false
+            },
+            {
+              "text": "\"When did this problem last happen? What did it cost?\"",
+              "reaction": "A real story, with a cost.",
+              "why": "Ask about the past.",
+              "best": true
+            },
+            {
+              "text": "\"How much would you pay?\"",
+              "reaction": "A guess.",
+              "why": "Still the future.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Month recap, Week 2: a client asks why your bot got a policy question wrong.",
+          "options": [
+            {
+              "text": "\"AI makes mistakes.\"",
+              "reaction": "They lose confidence.",
+              "why": "Not an answer.",
+              "best": false
+            },
+            {
+              "text": "\"Let me check which document it found.\"",
+              "reaction": "Last year's version. You fix the source.",
+              "why": "Retrieval: check the documents.",
+              "best": true
+            },
+            {
+              "text": "Use a bigger model.",
+              "reaction": "Same wrong answer.",
+              "why": "The model wasn't the problem.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Month recap, Week 3: a vendor says the price ends tonight.",
+          "options": [
+            {
+              "text": "Sign now.",
+              "reaction": "Same offer next month.",
+              "why": "False urgency.",
+              "best": false
+            },
+            {
+              "text": "\"What happens if I decide Friday?\"",
+              "reaction": "\"Friday's fine.\"",
+              "why": "The wait test.",
+              "best": true
+            },
+            {
+              "text": "\"You're manipulating me.\"",
+              "reaction": "Defensive.",
+              "why": "Test, don't accuse.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Week 4: at the end of a good call, the prospect says \"Send me something.\"",
+          "options": [
+            {
+              "text": "Send it and wait.",
+              "reaction": "Silence.",
+              "why": "A wish.",
+              "best": false
+            },
+            {
+              "text": "\"Happy to. What would you need to see to decide? Can we review it Thursday at 10?\"",
+              "reaction": "\"Pricing and setup. Thursday works.\"",
+              "why": "A dated step.",
+              "best": true
+            },
+            {
+              "text": "\"Can you sign today?\"",
+              "reaction": "Too soon.",
+              "why": "Too big a step.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Week 4: a client asks for the AI to approve discounts automatically.",
+          "options": [
+            {
+              "text": "Build it.",
+              "reaction": "A customer talks it into 50% off.",
+              "why": "No human check.",
+              "best": false
+            },
+            {
+              "text": "It prepares discount requests; a person approves each in one click.",
+              "reaction": "Time saved, risk controlled.",
+              "why": "Human approval.",
+              "best": true
+            },
+            {
+              "text": "Refuse outright.",
+              "reaction": "The client finds someone who'll build it badly.",
+              "why": "Offer a safe middle path.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "deep",
+      "title": "Find your weak spot",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "Which skill is weakest?",
+          "prompts": [
+            "Which skill did I use for real this week? Which did I avoid?",
+            "Which drill or simulation choice did I get wrong most often?",
+            "Which review card do I keep forgetting?",
+            "Pick one skill to focus on next week. Why that one?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "deep",
+      "title": "Look back at the month",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "Across all four weeks",
+          "prompts": [
+            "Which three skills have I used for real most often?",
+            "Which have I never used outside the app?",
+            "What's one conversation that went differently because of this?",
+            "What do I want to change about the app, the content or the daily structure?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "deep",
+      "title": "Plan three real conversations",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Plan three conversations (15 min)",
+          "body": "Choose three real people you'll speak to this coming week. For each, write the skill you'll practise and the exact first line you'll use.",
+          "steps": [
+            "One client or prospect.",
+            "One teammate, supplier or partner.",
+            "One moment you expect to be tense.",
+            "Put all three in your calendar, with the first line in the event note."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Look back over the month. Pick your weakest skill of all twenty. Record a 30-second reply using it: a prospect says, \"We tried an AI agency last year. It was a disaster.\"",
+          "modelAnswer": "One good version, mixing skills: \"That's useful to hear. What happened, and what did it cost you? Whatever we do, we'd test it on 20 of your real messages first, and you'd approve anything risky.\"",
+          "checklist": [
+            "I used the skill I picked, on purpose.",
+            "I didn't pitch or push.",
+            "I ended with a question."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Redo your weakest day",
+      "minutes": 45,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Redo your weakest day's Master work (45 min)",
+          "body": "Go back to the day whose skill is weakest. Redo its real-person task, or the part you skipped.",
+          "steps": [
+            "Open it from the Library tab.",
+            "Reread its technique screens first (five minutes).",
+            "Do the real-person task, even in a small form.",
+            "If there's time, run its Build task on 20 real examples."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What did I redo, and how did it go this time?",
+            "What is still hard?",
+            "What do I want to change about how I use this app next week?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "cards": [],
+  "unverified": [],
+  "status": "source-checked"
+}

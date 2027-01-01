@@ -4,14 +4,23 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { allDayStates, CARDS, getAll, type DayState } from "@/lib/storage";
 import { followUpDue } from "@/lib/habit";
+import { localDay } from "@/lib/dates";
 import { isDue, type ReviewRecord } from "@/lib/reviews";
 import FollowUp from "./FollowUp";
 import type { DaySummary } from "@/lib/summary";
 import { TRACK_INFO } from "@/lib/tracks";
 
-/** The next day is the first one whose Core isn't finished. A missed calendar day just waits. */
-export function pickToday(days: DaySummary[], states: DayState[]): DaySummary | undefined {
+/**
+ * The next day is the first one whose Core isn't finished. A missed calendar day just waits.
+ * A day whose Core was finished today stays on Today until tomorrow: every day has a clear end.
+ */
+export function pickToday(days: DaySummary[], states: DayState[], now: Date = new Date()): DaySummary | undefined {
   const byId = new Map(states.map((s) => [s.dayId, s]));
+  const today = localDay(now);
+  const doneToday = states
+    .filter((s) => s.coreDoneAt && localDay(s.coreDoneAt) === today && days.some((d) => d.id === s.dayId))
+    .sort((a, b) => b.coreDoneAt!.localeCompare(a.coreDoneAt!))[0];
+  if (doneToday) return days.find((d) => d.id === doneToday.dayId);
   return days.find((d) => !byId.get(d.id)?.coreDoneAt) ?? days[days.length - 1];
 }
 
@@ -47,7 +56,7 @@ export default function Today({ days }: { days: DaySummary[] }) {
     );
   }
 
-  const day = pickToday(days, states)!;
+  const day = pickToday(days, states, now)!;
   const st = states.find((s) => s.dayId === day.id);
   const started = !!st && st.position > 0;
   const coreDone = !!st?.coreDoneAt;

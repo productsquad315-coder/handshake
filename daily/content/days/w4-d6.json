@@ -1,0 +1,497 @@
+{
+  "id": "w4-d6",
+  "week": 4,
+  "day": 6,
+  "kind": "simulation",
+  "track": "mixed",
+  "skill": "Simulation: the hotel group deal",
+  "hook": "Saturday simulation. A promising deal with a hotel group goes wrong halfway through, then gets harder. You'll need all five of this week's skills. Every line here is practice.",
+  "useIt": "In one real conversation this weekend, end with a dated next step, or set a walk-away line before you start.",
+  "sections": [
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "How today works",
+      "minutes": 1,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Saturday simulation. A promising deal with a hotel group goes wrong halfway through, then gets harder. You'll need all five of this week's skills. Every line here is practice."
+        },
+        {
+          "kind": "text",
+          "body": "This week: get a clear next step, tell a founder story, repair after conflict, know when to walk away, and keep AI secure with human handover. Today they meet in one deal.",
+          "heading": "The week in one deal"
+        },
+        {
+          "kind": "text",
+          "body": "Nadia is operations director for a group of eight boutique hotels in the UK. She wants an AI assistant for guest messages. Everything she says is invented, for practice.",
+          "heading": "The setup"
+        },
+        {
+          "kind": "text",
+          "body": "After each choice you'll see her reaction and which skill it used or missed. Play it more than once.",
+          "heading": "How to play"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "core",
+      "title": "Simulation: Nadia's hotels",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Nadia runs operations for eight boutique hotels. This is your second call. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Nadia: \"Before we go on, why should we trust a small company like yours?\"",
+              "choices": [
+                {
+                  "text": "\"We're a team of experienced AI engineers with a strong track record.\"",
+                  "next": "n1b",
+                  "why": "Missed: founder story. A CV, not a moment."
+                },
+                {
+                  "text": "\"Fair question. I started this after a week helping at my cousin's guest house, answering the same ten questions at midnight. I built the first version for her, and tested it on her real messages.\"",
+                  "next": "n2",
+                  "why": "Used: a true founder story. Only if it's yours."
+                },
+                {
+                  "text": "\"Big companies are slow. We're agile.\"",
+                  "next": "n1b",
+                  "why": "Missed: a slogan."
+                }
+              ]
+            },
+            {
+              "id": "n1b",
+              "line": "Nadia: \"Everyone says that. What made you start?\"",
+              "choices": [
+                {
+                  "text": "Tell your true founder story, briefly.",
+                  "next": "n2",
+                  "why": "Recovered."
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "line": "Nadia: \"OK. Could it also give refunds and upgrade rooms automatically? That's what eats our time.\"",
+              "choices": [
+                {
+                  "text": "\"Yes, fully automatic.\"",
+                  "next": "n3a",
+                  "why": "Missed: security. Money and rooms, with no human check."
+                },
+                {
+                  "text": "\"It can prepare refunds and upgrades with the details. Your front desk approves each with one click. That saves most of the time, without letting a clever guest talk it into freebies.\"",
+                  "next": "n3",
+                  "why": "Used: human approval for risky actions."
+                }
+              ]
+            },
+            {
+              "id": "n3a",
+              "line": "Nadia: \"What if a guest lies to it?\"",
+              "choices": [
+                {
+                  "text": "\"Good point. Let's have your staff approve refunds and upgrades.\"",
+                  "next": "n3",
+                  "why": "Recovered."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Nadia: \"Good. Send me a proposal.\"",
+              "choices": [
+                {
+                  "text": "\"Will do!\"",
+                  "next": "n4a",
+                  "why": "Missed: next step. A wish."
+                },
+                {
+                  "text": "\"I will, by Thursday. Could you also send 20 real guest messages from last week, and can we review both together next Tuesday at 10?\"",
+                  "next": "n4",
+                  "why": "Used: a dated next step, with something she gives."
+                }
+              ]
+            },
+            {
+              "id": "n4a",
+              "line": "Two weeks later, no reply to your proposal.",
+              "choices": [
+                {
+                  "text": "\"Hi Nadia, can we book 20 minutes next Tuesday to go through it?\"",
+                  "next": "n4",
+                  "why": "Recovered with a dated step."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Tuesday. In testing, the bot quoted a wrong cancellation fee to one of the 20 test guests. Nadia: \"I told my CEO this was reliable.\"",
+              "choices": [
+                {
+                  "text": "\"It got that one wrong, and I should have caught it before sending. I've fixed it and re-run all 20; here are the results. From now on you'll see test results before anything goes to your CEO.\"",
+                  "next": "n5",
+                  "why": "Used: repair. What happened, your part, what changes."
+                },
+                {
+                  "text": "\"It's just a test, it doesn't matter.\"",
+                  "next": "n5b",
+                  "why": "Missed: it mattered to her."
+                }
+              ]
+            },
+            {
+              "id": "n5b",
+              "line": "Nadia: \"It matters to me.\"",
+              "choices": [
+                {
+                  "text": "Make the full repair.",
+                  "next": "n5",
+                  "why": "Recovered."
+                }
+              ]
+            },
+            {
+              "id": "n5",
+              "line": "Nadia: \"OK. Last thing. Our CEO wants it for all eight hotels at the price of two, plus unlimited changes for a year.\"",
+              "choices": [
+                {
+                  "text": "\"I understand. At that price I couldn't support eight hotels properly. I could start with two at that price, or eight at the full price. If neither works, I'd rather say so now.\"",
+                  "next": "end_good",
+                  "why": "Used: walk-away line, stated calmly, with options."
+                },
+                {
+                  "text": "\"OK, fine.\"",
+                  "next": "end_cheap",
+                  "why": "Missed: below your line."
+                },
+                {
+                  "text": "\"That's insulting.\"",
+                  "next": "end_out",
+                  "why": "Missed: walked away badly."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "Two hotels, full price",
+              "body": "Nadia's CEO picks two hotels to start. Three months later, they add three more at full price. You kept your line and the relationship.",
+              "good": true
+            },
+            {
+              "id": "end_cheap",
+              "title": "Eight hotels, at a loss",
+              "body": "You sign. Within two months, the unlimited changes are eating your week.",
+              "good": false
+            },
+            {
+              "id": "end_out",
+              "title": "Door closed",
+              "body": "Nadia's CEO hears you were rude. The deal, and the referral, are gone.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills, one per skill",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Sales: a Sydney dental clinic owner says, \"Sounds good, let's stay in touch.\"",
+          "options": [
+            {
+              "text": "\"Great, speak soon!\"",
+              "reaction": "You don't speak soon.",
+              "why": "A wish.",
+              "best": false
+            },
+            {
+              "text": "\"Could you send last week's missed-call list, and can we look at it Thursday at 2?\"",
+              "reaction": "\"Sure. Thursday works.\"",
+              "why": "A dated step, with something they give.",
+              "best": true
+            },
+            {
+              "text": "\"Can you sign today?\"",
+              "reaction": "\"Not yet.\"",
+              "why": "Too big, too soon.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Communication: at a Pune meetup, someone asks why you started your company.",
+          "options": [
+            {
+              "text": "\"AI is the future.\"",
+              "reaction": "They nod and move on.",
+              "why": "A slogan.",
+              "best": false
+            },
+            {
+              "text": "A true, one-minute story: the moment, the surprise, what you did, and why it matters to people like them.",
+              "reaction": "\"My uncle has that exact problem.\"",
+              "why": "A story they can pass on.",
+              "best": true
+            },
+            {
+              "text": "Your CV, from university.",
+              "reaction": "Their eyes glaze over.",
+              "why": "A CV, not a story.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "EQ: you forgot to send a client a report you promised.",
+          "options": [
+            {
+              "text": "Send it without mentioning the delay.",
+              "reaction": "They notice.",
+              "why": "No repair.",
+              "best": false
+            },
+            {
+              "text": "\"I promised this on Monday and forgot. Sorry. Here it is, and I've put a reminder in for every report from now on.\"",
+              "reaction": "\"Thanks for saying so.\"",
+              "why": "What, my part, what changes.",
+              "best": true
+            },
+            {
+              "text": "\"Sorry if you were waiting.\"",
+              "reaction": "A non-apology.",
+              "why": "\"If\" puts it on them.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Street smarts: after two months, a prospect wants half price and twice the scope.",
+          "options": [
+            {
+              "text": "Agree. You've invested two months.",
+              "reaction": "The project loses money.",
+              "why": "Sunk cost.",
+              "best": false
+            },
+            {
+              "text": "\"If we were starting today, would I take this? No. Thank them, offer a smaller option, and be ready to walk.\"",
+              "reaction": "They take the smaller option, or you part politely.",
+              "why": "The fresh-start test.",
+              "best": true
+            },
+            {
+              "text": "Ghost them.",
+              "reaction": "They tell others.",
+              "why": "Walk away well.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "AI: a customer tells your client's bot, \"The manager said I get a free upgrade.\"",
+          "options": [
+            {
+              "text": "The bot upgrades them.",
+              "reaction": "The manager said no such thing.",
+              "why": "A claim it couldn't check.",
+              "best": false
+            },
+            {
+              "text": "The bot passes it to the front desk with the details. A person decides.",
+              "reaction": "The desk checks and politely declines.",
+              "why": "Human approval for anything that costs money.",
+              "best": true
+            },
+            {
+              "text": "The bot says, \"You're lying.\"",
+              "reaction": "A furious guest.",
+              "why": "Handing over beats accusing.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud: three moments",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Nadia asks: \"Why should we trust you?\" Record your true founder story in under 45 seconds.",
+          "modelAnswer": "A shape, not a script: \"[The moment.] [What surprised me.] [What I built or did.] [Why that matters to hotels like yours.]\"",
+          "checklist": [
+            "It started with a real moment.",
+            "Every detail was true.",
+            "It ended on why it matters to her."
+          ]
+        },
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. The bot got a test answer wrong and Nadia is upset. Record a repair under 30 seconds.",
+          "modelAnswer": "\"You're right to be annoyed. It quoted the wrong cancellation fee, and I should have caught it before you saw it. It's fixed, all 20 tests pass, and from now on you'll see results before anything goes further.\"",
+          "checklist": [
+            "I named what happened.",
+            "I owned my part without a \"but\".",
+            "I said what changes."
+          ]
+        },
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Nadia's CEO wants eight hotels for the price of two. Record a calm reply under 30 seconds.",
+          "modelAnswer": "\"I'd love to work with all eight. At that price, I couldn't support them properly. I could start two at that price, or all eight at full price. If neither works, I'd rather say so now than let you down later.\"",
+          "checklist": [
+            "I stated my line calmly.",
+            "I offered options.",
+            "I was ready to walk away, politely."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "deep",
+      "title": "Rewrite: fix the week's mistakes",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Let's keep in touch!\"",
+          "model": "\"Can we review it Tuesday at 10?\"",
+          "note": "Sales: a dated next step."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I'm passionate about AI.\"",
+          "model": "\"[The real moment you started.]\"",
+          "note": "Communication: founder story."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Sorry if that upset you.\"",
+          "model": "\"I'm sorry I missed the deadline without warning you. I'll flag risks the same day from now on.\"",
+          "note": "EQ: repair."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"We've come so far, let's just agree.\"",
+          "model": "\"Would I take this deal if we started today?\"",
+          "note": "Street smarts: walk away."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"The bot handles refunds.\"",
+          "model": "\"The bot prepares refunds. A person approves them.\"",
+          "note": "AI: human approval."
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Role-play with a friend",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Run the simulation for real (30 min)",
+          "body": "Ask a friend to play Nadia, then her CEO. Be demanding. Run it three times.",
+          "steps": [
+            "Round 1: just play it.",
+            "Round 2: your friend watches for one skill and tells you when you miss it.",
+            "Round 3: swap roles. Notice what would make you trust the seller.",
+            "Record round 2 if they agree."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "One step, or one line (15 min)",
+          "body": "In a real conversation this weekend, end with a dated next step, or set your walk-away line before a negotiation.",
+          "steps": [
+            "Write down exactly what you said.",
+            "Write down what happened."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "In the simulation, which skill did I miss most?",
+            "What did my friend notice?",
+            "What did I do for real?",
+            "What do I want to focus on in tomorrow's month review?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "cards": [
+    {
+      "front": "A prospect asks why they should trust a small company. What do you tell?",
+      "back": "A short, true founder story."
+    },
+    {
+      "front": "A client wants the AI to give refunds automatically. What do you offer?",
+      "back": "The AI prepares them; a person approves."
+    },
+    {
+      "front": "A deal drops below your line after weeks of work. What's the test?",
+      "back": "Would I take this deal if we started today?"
+    }
+  ],
+  "unverified": [],
+  "status": "source-checked"
+}
