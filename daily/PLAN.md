@@ -1,6 +1,6 @@
 # Plan: daily founder-skills app
 
-Status: Phase 1, waiting for your approval. Written 2027-01-01.
+Status: Phases 2 and 3 built together, at your request ("start building"). Day 1 is a draft waiting for your approval. Updated 2027-01-01.
 
 ## Decisions from your answers
 
