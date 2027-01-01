@@ -1,0 +1,815 @@
+{
+  "id": "w1-d2",
+  "week": 1,
+  "day": 2,
+  "track": "communication",
+  "skill": "Answer first",
+  "hook": "The US Army has a rule for every memo: the main point goes first. A writing course taught to McKinsey consultants says the same. Today: answer first, so people get your point in one quick read.",
+  "useIt": "Start your next three messages with the answer. Put any background after it.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "The pyramid",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "The US Army has a rule for every memo: the main point goes first. A writing course taught to McKinsey consultants says the same. Today: answer first, so people get your point in one quick read."
+        },
+        {
+          "kind": "text",
+          "body": "Barbara Minto has an MBA from Harvard Business School. At McKinsey, the consulting firm, she developed a writing course and taught it for several years."
+        },
+        {
+          "kind": "text",
+          "body": "She taught McKinsey's consultants and many of its clients. She later lectured at business schools including Harvard, MIT, Stanford, London and Manchester. All of this comes from her own website."
+        },
+        {
+          "kind": "text",
+          "body": "Her method starts from how people think. You gather facts. You notice that some are alike. You draw an insight from them. Then you group the insights, until one idea holds everything together.",
+          "heading": "How thinking works"
+        },
+        {
+          "kind": "text",
+          "body": "That is bottom-up. Most people write in the same order they thought: facts, then patterns, then the point. The reader has to wade through everything before they learn what you think.",
+          "heading": "How writing goes wrong"
+        },
+        {
+          "kind": "text",
+          "body": "Her fix is a pyramid. One main point at the top. A few supporting ideas under it. The facts under those. You build it from the bottom. You present it from the top.",
+          "heading": "The pyramid"
+        },
+        {
+          "kind": "text",
+          "body": "In her words, communicating your thinking then \"requires only that you guide the reader down the pyramid.\""
+        },
+        {
+          "kind": "text",
+          "body": "How do you find the top line? Her course teaches a frame she calls Situation, Complication, Question. It helps you see the question already in the reader's mind. Your top line answers it.",
+          "heading": "Find the question"
+        },
+        {
+          "kind": "text",
+          "body": "An example of my own. Situation: we use one supplier. Complication: they raised prices 20%. Question: should we switch? Top line: \"Yes, switch by March. Here's why.\""
+        },
+        {
+          "kind": "text",
+          "body": "She says the method works for any document: an email, a one-page memo, a long report or a slide deck."
+        },
+        {
+          "kind": "text",
+          "body": "Her course ends with a 45-minute one-to-one session with each person, on something they are about to write. She says this session is what makes the technique \"take\"."
+        },
+        {
+          "kind": "source",
+          "body": "Source: barbaraminto.com, the Course and Concept pages, opened 1 January 2027. This is her own account of her work. The claim that her method is standard at consulting firms is also hers."
+        },
+        {
+          "kind": "text",
+          "body": "What I couldn't check: McKinsey's own account of her time there was blocked. So there are no dates or \"firsts\" here. Her textbook is The Minto Pyramid Principle (1996 edition)."
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "Why the point goes first",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Your listener is already asking a question. Until you answer it, they aren't weighing your reasons. They're waiting for the point.",
+          "heading": "They're waiting"
+        },
+        {
+          "kind": "text",
+          "body": "If they don't know your point, each fact is just noise to hold on to. Once they know it, each fact becomes evidence for or against.",
+          "heading": "Facts need a home"
+        },
+        {
+          "kind": "text",
+          "body": "Say the answer in one sentence. Give two or three reasons. Offer detail only if they want it.",
+          "heading": "Answer, reasons, detail"
+        },
+        {
+          "kind": "text",
+          "body": "A client, an investor or your co-founder may stop after your first line. If the point is there, they still got it.",
+          "heading": "Busy people stop early"
+        },
+        {
+          "kind": "text",
+          "body": "Leading with the answer forces you to have one. If you can't write the first line, you're not ready to send the message.",
+          "heading": "It makes you decide"
+        },
+        {
+          "kind": "text",
+          "body": "With the answer out, the other person can push back on it straight away. The conversation moves to what matters.",
+          "heading": "It starts the real talk"
+        },
+        {
+          "kind": "text",
+          "body": "Sometimes a short setup should come first: someone is upset, or they'll reject the point on sight. You'll see these in Deep.",
+          "heading": "Not always"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. One-line answer",
+          "lines": [
+            "\"Short answer: yes, by Friday.\"",
+            "\"I recommend we start with the Chennai clinic.\"",
+            "\"Bottom line: we're two weeks late.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Then the reasons",
+          "lines": [
+            "\"Two reasons. First…\"",
+            "\"It comes down to three things…\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Then offer detail",
+          "lines": [
+            "\"Want the numbers?\"",
+            "\"Happy to walk you through how I got there.\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Hi Tom, following up on our call. I've looked into a few options and there are some things to consider…\"",
+          "good": "\"Hi Tom, I recommend the monthly plan. It costs less until you pass 500 calls. Details below.\"",
+          "heading": "Rewrite the email opening"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"So, we looked at the data, and there were some interesting trends, and…\"",
+          "good": "\"Cancellations rose last month. Most came from one type of customer. Here's who.\"",
+          "heading": "Rewrite the meeting update"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Good question. It depends on a few things, like how your files are set up…\"",
+          "good": "\"Yes, it can read your PDFs. Setup takes about a week. Want to know what that week involves?\"",
+          "heading": "Rewrite the answer to a client"
+        },
+        {
+          "kind": "text",
+          "body": "Could they stop after your first sentence and still know what you think? If not, move your point up.",
+          "heading": "The test"
+        },
+        {
+          "kind": "text",
+          "body": "Say that first. \"I don't know yet. I'll know by Thursday. Here's what I'm checking.\" That is still an answer.",
+          "heading": "If you don't know yet"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: find the answer",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Each line is someone's first sentence. Is the answer first, buried, or missing?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Yes, we can start Monday. Two things need to happen first.\"",
+          "categories": [
+            "Answer first",
+            "Buried answer",
+            "No answer"
+          ],
+          "answer": 0,
+          "why": "The decision is the first thing they hear."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"So I spoke to the supplier, and they mentioned the new rules, and in the end it looks like we can start Monday.\"",
+          "categories": [
+            "Answer first",
+            "Buried answer",
+            "No answer"
+          ],
+          "answer": 1,
+          "why": "The answer is there, but only at the end."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"There are a lot of moving parts here, and it's a complex situation.\"",
+          "categories": [
+            "Answer first",
+            "Buried answer",
+            "No answer"
+          ],
+          "answer": 2,
+          "why": "It sounds thoughtful. It says nothing."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"We should drop the Pune pilot. It costs more than it earns.\"",
+          "categories": [
+            "Answer first",
+            "Buried answer",
+            "No answer"
+          ],
+          "answer": 0,
+          "why": "Recommendation, then the reason."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Great question! Let me give you some background first.\"",
+          "categories": [
+            "Answer first",
+            "Buried answer",
+            "No answer"
+          ],
+          "answer": 2,
+          "why": "Background first, answer later, if ever."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"After going through all the invoices line by line for the past week, I think we're owed about £2,000.\"",
+          "categories": [
+            "Answer first",
+            "Buried answer",
+            "No answer"
+          ],
+          "answer": 1,
+          "why": "Lead with the £2,000. The week of work can follow."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each line is weak. Say a better version out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Hi, just wanted to touch base and see if you'd had any thoughts on the proposal?\"",
+          "model": "\"Hi, can we agree the proposal by Friday? If not, what's stopping it?\"",
+          "note": "Ask for the decision you need."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I've been thinking a lot about our pricing and there are pros and cons to each option.\"",
+          "model": "\"I think we should charge per location, not per user. Here's why.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"It's been a busy week with lots of progress on several fronts.\"",
+          "model": "\"Two of three clinics are live. The third goes live Tuesday.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Sorry to bother you, I was just wondering if you might possibly have time to look at the contract?\"",
+          "model": "\"Can you review the contract by Thursday? Page 3 is the part I need checked.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"There's been a bit of an issue with the server that we've been looking into.\"",
+          "model": "\"The site was down for two hours this morning. It's back. Here's what caused it.\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Rahul is CFO of a textile exporter in Tiruppur. On your call he asks: \"How long will the rollout take?\" You think six weeks, if his team sends data on time.",
+          "options": [
+            {
+              "text": "\"Well, it depends on a lot of factors, like your data quality and your team's availability…\"",
+              "reaction": "Rahul: \"Roughly?\" He sounds impatient. He asked a simple question.",
+              "why": "He had to ask twice. The answer was hidden behind the caveats.",
+              "best": false
+            },
+            {
+              "text": "\"Six weeks, if we get your data by the 10th. The data is the main risk.\"",
+              "reaction": "Rahul: \"OK. Who on my side sends the data?\" He's planning already.",
+              "why": "Answer first, then the one condition that matters. He can act on it.",
+              "best": true
+            },
+            {
+              "text": "\"Don't worry, we'll be quick.\"",
+              "reaction": "Rahul: \"Quick meaning what?\"",
+              "why": "Reassurance isn't an answer. He still has no number to plan with.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Emma, a partner at an accountancy firm in Bristol, emails: \"Can your tool handle our client files?\" It handles PDFs and spreadsheets, but not their old scanned faxes.",
+          "options": [
+            {
+              "text": "\"Thanks for your email! Our tool is built on the latest AI and supports many formats…\"",
+              "reaction": "Emma skims and replies: \"So is that a yes?\"",
+              "why": "Marketing first, answer missing. She had to ask again.",
+              "best": false
+            },
+            {
+              "text": "\"Mostly, yes: PDFs and spreadsheets. Not scanned faxes. Could you send three sample files so I can check?\"",
+              "reaction": "Emma: \"Sure, sending now.\" She knows exactly where she stands.",
+              "why": "The answer, the limit, and one next step. Nothing to decode.",
+              "best": true
+            },
+            {
+              "text": "\"Yes, absolutely.\"",
+              "reaction": "Emma sends the faxes first. They fail. She's annoyed.",
+              "why": "Fast, but not true. Answer-first still has to be honest.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Mike owns an HVAC company in Dallas. On the phone: \"What's this going to cost me?\" Your price is $400 a month, plus setup of $1,500.",
+          "options": [
+            {
+              "text": "\"$400 a month, plus $1,500 to set up. Most clients earn that back if it books about three extra jobs a month.\"",
+              "reaction": "Mike: \"Three jobs. OK, that's not crazy.\"",
+              "why": "The number first, then a way to judge it. He can decide.",
+              "best": true
+            },
+            {
+              "text": "\"Before I get to price, let me explain what's included…\"",
+              "reaction": "Mike: \"Just give me the number.\"",
+              "why": "He asked for a number. Delay makes it sound worse than it is.",
+              "best": false
+            },
+            {
+              "text": "\"It really depends on your needs.\"",
+              "reaction": "Mike: \"Ballpark?\" He's getting suspicious.",
+              "why": "Vague pricing sounds like you're sizing him up.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "An angel investor asks: \"How many paying customers do you have?\" You have three, and eight more in trials.",
+          "options": [
+            {
+              "text": "\"We have strong interest from many businesses across three countries…\"",
+              "reaction": "The investor waits, then: \"So how many pay you?\"",
+              "why": "Dodging the number makes three sound like zero.",
+              "best": false
+            },
+            {
+              "text": "\"Three paying. Eight more in trials, and two of those decide this month.\"",
+              "reaction": "Investor: \"What do they pay?\" The conversation moves on.",
+              "why": "A small honest number, stated first, builds more trust than a fog.",
+              "best": true
+            },
+            {
+              "text": "\"Three, but that's because we haven't really started selling.\"",
+              "reaction": "Investor: \"Why not?\"",
+              "why": "The excuse invites a new worry. Give the number, then the plan.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your teammate asks on Slack: \"Should we take the Bengaluru bank project?\" You think no: it needs security certifications you don't have.",
+          "options": [
+            {
+              "text": "\"Hmm, interesting one. Banks are a big market, there are pros and cons…\"",
+              "reaction": "Teammate: \"So yes or no?\"",
+              "why": "They needed a decision, not a list.",
+              "best": false
+            },
+            {
+              "text": "\"No. It needs security certifications we don't have, and getting them takes months.\"",
+              "reaction": "Teammate: \"Makes sense. I'll tell them.\"",
+              "why": "Decision, then the reason. Done in one message.",
+              "best": true
+            },
+            {
+              "text": "\"Let's discuss on a call.\"",
+              "reaction": "The call gets booked for Thursday. The bank waits three days.",
+              "why": "Sometimes a call is right. Here a one-line answer would have done.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: the US Army",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now a different world: the military. The US Army has a regulation for letters and memos. It's called AR 25-50, Preparing and Managing Correspondence."
+        },
+        {
+          "kind": "text",
+          "body": "The current version is dated 10 October 2020, with an administrative revision in October 2024."
+        },
+        {
+          "kind": "text",
+          "body": "It sets a standard for Army writing. Good writing, it says, \"is understood by the reader in a single rapid reading\"."
+        },
+        {
+          "kind": "text",
+          "body": "It names two essential requirements. Put the main point at the beginning. That's what \"bottom line up front\" means. And use the active voice."
+        },
+        {
+          "kind": "text",
+          "body": "Its active-voice example: \"The time you spent in training last year entitles you to jump pay.\" The reader learns what it means for them in one sentence."
+        },
+        {
+          "kind": "text",
+          "body": "It also shows how passive voice wastes words. \"The test was passed by SGT Jones\" is seven words. \"SGT Jones passed the test\" says the same in five."
+        },
+        {
+          "kind": "text",
+          "body": "For a memo, the order is set. Start with a short purpose sentence. Then put \"the recommendation, conclusion, or most important information\". It says purpose and main point can be combined."
+        },
+        {
+          "kind": "text",
+          "body": "The regulation doesn't explain why. My reading: orders are read by busy people who must act. A buried point can cause the wrong action. The rule puts the work of clarity on the writer.",
+          "heading": "Why an army cares"
+        },
+        {
+          "kind": "text",
+          "body": "A consultant writing to a CEO and an officer writing to a commander have the same reader: busy, and about to decide something. Both rules say the same thing. Point first.",
+          "heading": "Same rule, two worlds"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Army Regulation 25-50, Preparing and Managing Correspondence, Headquarters, Department of the Army, 10 October 2020 (revised 4 October 2024). Paragraph 1-38 and the memo format rules. Opened on armypubs.army.mil."
+        },
+        {
+          "kind": "text",
+          "body": "For you: a client email, a WhatsApp to a supplier, a status update to your team. The same rule applies."
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Leading with \"No\" to someone upset can feel cold. Acknowledge them in one line first, then answer. \"I know this matters to you. The answer is no, and here's why.\"",
+          "heading": "1. They're upset"
+        },
+        {
+          "kind": "text",
+          "body": "With a sceptical listener, a bare conclusion can be dismissed before it's heard. One shared fact first can help: \"We both saw last month's numbers.\" Then the point. Keep it to one line.",
+          "heading": "2. They'll reject it on sight"
+        },
+        {
+          "kind": "text",
+          "body": "Stating a guess as if it were a conclusion is worse than not knowing. Say what you know, what you don't, and when you'll know.",
+          "heading": "3. You don't have an answer"
+        },
+        {
+          "kind": "text",
+          "body": "\"No.\" is answer-first, but it isn't helpful. Give the answer, then at least one reason.",
+          "heading": "4. Too short"
+        },
+        {
+          "kind": "text",
+          "body": "In some workplaces, a blunt recommendation to a senior person can seem rude. This is common advice; I haven't checked research on it. Watch how respected people in the room open.",
+          "heading": "5. Norms differ"
+        },
+        {
+          "kind": "text",
+          "body": "Some people state a conclusion first, and confidently, to shut down debate. Answer-first is for clarity, not for ending questions. If it's done to you, ask: \"What would change your mind?\"",
+          "heading": "Watch for misuse"
+        },
+        {
+          "kind": "text",
+          "body": "I found no controlled study comparing answer-first with other orders in business writing. The support here is practical: an Army rule and consulting practice. Treat it as a strong habit, not a proven law.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the late pilot",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Vikram is COO of a logistics firm in Mumbai. Your AI pilot for matching invoices is two weeks late. He calls you. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Vikram: \"Where are we with the pilot?\"",
+              "choices": [
+                {
+                  "text": "\"So, we've been working through the data, and the invoices came in a lot of formats, and…\"",
+                  "next": "n2a",
+                  "why": "You started with the story, not the status."
+                },
+                {
+                  "text": "\"We're two weeks late. New date is the 20th. The cause was invoice formats, and we've fixed most of it.\"",
+                  "next": "n2b",
+                  "why": "Status, date and cause in three sentences."
+                },
+                {
+                  "text": "\"Great question! Overall it's going really well.\"",
+                  "next": "n2c",
+                  "why": "Cheerful, and not true. He'll find out."
+                }
+              ]
+            },
+            {
+              "id": "n2a",
+              "line": "Vikram: \"Stop. Is it late or not?\"",
+              "choices": [
+                {
+                  "text": "\"Yes. Two weeks. New date is the 20th.\"",
+                  "next": "n3",
+                  "why": "You answered once pressed. He had to ask twice."
+                },
+                {
+                  "text": "\"It's not really late, it's more that the scope…\"",
+                  "next": "end_lost",
+                  "why": "He asked a yes-or-no question and got a dodge."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Vikram: \"Two weeks. My board meets on the 15th. What do I tell them?\"",
+              "choices": [
+                {
+                  "text": "\"Tell them three of five invoice formats work today, and all five by the 20th. I'll send you one slide by Friday.\"",
+                  "next": "end_good",
+                  "why": "You gave him a line he can use, and a next step."
+                },
+                {
+                  "text": "\"Maybe just say it's going fine?\"",
+                  "next": "n3c",
+                  "why": "You asked him to say something untrue to his board."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Vikram: \"Going well? My team says it's late.\"",
+              "choices": [
+                {
+                  "text": "\"You're right. It's two weeks late. New date is the 20th. I should have said that first.\"",
+                  "next": "n3",
+                  "why": "You corrected yourself quickly. That helps, but it cost you."
+                },
+                {
+                  "text": "\"Well, some of the delay was on your side.\"",
+                  "next": "end_lost",
+                  "why": "Blame, after a dodge. Trust drops fast."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Vikram: \"OK. What caused it?\"",
+              "choices": [
+                {
+                  "text": "\"Invoice formats. There were five, not the two we planned for. Three are done.\"",
+                  "next": "end_mixed",
+                  "why": "Clear cause. But he had to dig for the headline."
+                },
+                {
+                  "text": "\"It's a long story, honestly.\"",
+                  "next": "end_lost",
+                  "why": "He asked for the cause. A long story is not an answer."
+                }
+              ]
+            },
+            {
+              "id": "n3c",
+              "line": "Vikram: \"I'm not telling my board it's fine when it's late.\"",
+              "choices": [
+                {
+                  "text": "\"Fair. Say it's two weeks late, three of five formats work, and all five by the 20th.\"",
+                  "next": "end_mixed",
+                  "why": "You got there, after a bad suggestion."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "He has his line for the board",
+              "body": "Vikram knows the status, the new date and the cause, and gets a slide by Friday. Late news, delivered first and plainly, kept his trust.",
+              "good": true
+            },
+            {
+              "id": "end_mixed",
+              "title": "You got there, late",
+              "body": "He got the facts, but only after digging or pushing back. Next time, lead with the status.",
+              "good": false
+            },
+            {
+              "id": "end_lost",
+              "title": "Trust dropped",
+              "body": "He asked simple questions and got fog or blame. He asks his team for weekly updates on you from now on.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Emma asks: \"Can your AI tool read our scanned receipts?\" It reads printed receipts well, but not handwritten ones. Record your reply. Keep it under 30 seconds.",
+          "modelAnswer": "\"Mostly, yes. It reads printed receipts well. It doesn't read handwriting reliably, so those would need a person. Could I test it on twenty of yours this week?\"",
+          "checklist": [
+            "My first sentence answered the question.",
+            "I stated the limit plainly.",
+            "I ended with one clear next step."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: The Pyramid Principle",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read The Minto Pyramid Principle (25 min)",
+          "body": "Read the opening part that explains why ideas should be grouped in a pyramid under one point, and how to find the reader's question. Use the contents page. I haven't checked chapter numbers for your edition.",
+          "steps": [
+            "Write the pyramid idea in your own words, in notes/books.",
+            "Take one email you sent this week. Draw its pyramid. Was the top line first?"
+          ],
+          "link": {
+            "label": "The Minto Pyramid Principle (author's site)",
+            "url": "https://www.barbaraminto.com/textbook"
+          }
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: an answer-first checker",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build an answer-first checker (30 min)",
+          "body": "A small tool that reads a draft message and says whether the main point is in the first sentence. It also practises testing before you trust an AI tool.",
+          "steps": [
+            "Collect 20 messages you sent recently.",
+            "Label each by hand: answer first, buried, or missing.",
+            "Write a prompt that gives the same label and quotes the main point.",
+            "Run it on all 20. Count where it disagrees with you.",
+            "Read each disagreement. Fix the prompt once and re-run.",
+            "Note the final score and the kind of message it gets wrong."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Three answer-first messages (15 min)",
+          "body": "Today, start three real messages with the answer. At least one goes to a client or prospect.",
+          "steps": [
+            "Write the first sentence before anything else.",
+            "Check: could they stop there and know what you think?",
+            "Move background to the end, or delete it.",
+            "Notice how quickly, and how, they reply."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "Which messages did I rewrite?",
+            "Did replies come faster or clearer?",
+            "Where was it hard to find my answer?",
+            "What will I do differently next time?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "minto-site",
+      "title": "The Minto Pyramid Principle: Concept and Course pages",
+      "author": "Barbara Minto",
+      "url": "https://www.barbaraminto.com/course",
+      "location": "Course and Concept pages",
+      "checkedOn": "2027-01-01",
+      "note": "Her own account. McKinsey's alumni article about her was blocked, so it wasn't used."
+    },
+    {
+      "id": "ar-25-50",
+      "title": "Army Regulation 25-50: Preparing and Managing Correspondence",
+      "author": "Headquarters, Department of the Army",
+      "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42124-AR_25-50-007-WEB-13.pdf",
+      "location": "Paragraph 1-38, Standards for Army writing; memorandum format rules",
+      "checkedOn": "2027-01-01",
+      "note": "Dated 10 October 2020, administrative revision 4 October 2024."
+    }
+  ],
+  "cards": [
+    {
+      "front": "What does \"bottom line up front\" mean?",
+      "back": "Put the main point first: the recommendation, conclusion or most important fact."
+    },
+    {
+      "front": "The Army's standard for good writing?",
+      "back": "Understood by the reader in a single rapid reading."
+    },
+    {
+      "front": "Minto's pyramid: how do you build it, and how do you present it?",
+      "back": "Build it bottom-up from the facts. Present it top-down, point first."
+    },
+    {
+      "front": "What if you don't know the answer yet?",
+      "back": "Say so first, and say when you'll know."
+    },
+    {
+      "front": "The answer-first test?",
+      "back": "Could they stop after your first sentence and still know what you think?"
+    }
+  ],
+  "unverified": [
+    "Barbara Minto's dates and role at McKinsey beyond what her own site says. McKinsey's page was blocked.",
+    "Whether answer-first writing has been tested in a controlled study. I didn't find one.",
+    "Which chapters of The Minto Pyramid Principle to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

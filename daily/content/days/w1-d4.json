@@ -1,0 +1,777 @@
+{
+  "id": "w1-d4",
+  "week": 1,
+  "day": 4,
+  "track": "street",
+  "skill": "Label the other person's worry",
+  "hook": "1998, Harlem. Three armed fugitives behind a door on the 27th floor. An FBI negotiator talked through that door for six hours. All three came out, hands first. His tool: name what the other side fears. Today: label their worry.",
+  "useIt": "In your next sales conversation, when they hesitate, say \"It sounds like you're worried about…\" and then stop talking.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "The door in Harlem",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "1998, Harlem. Three armed fugitives behind a door on the 27th floor. An FBI negotiator talked through that door for six hours. All three came out, hands first. His tool: name what the other side fears. Today: label their worry."
+        },
+        {
+          "kind": "text",
+          "body": "Chris Voss led the New York City FBI Crisis Negotiation Team. He tells this story himself, in a 2017 article for Time that Fortune republished."
+        },
+        {
+          "kind": "text",
+          "body": "It was 1998. He stood in a narrow hallway outside an apartment on the 27th floor of a Harlem high-rise. He was the primary negotiator."
+        },
+        {
+          "kind": "text",
+          "body": "Investigators said at least three heavily armed fugitives were inside. Days earlier, they'd used automatic weapons in a shootout with a rival gang."
+        },
+        {
+          "kind": "text",
+          "body": "Behind Voss stood the FBI SWAT team. Snipers on nearby rooftops were aiming at the windows."
+        },
+        {
+          "kind": "text",
+          "body": "Traditional advice says keep a poker face. Don't get emotional. Separate the people from the problem.",
+          "heading": "The usual advice"
+        },
+        {
+          "kind": "text",
+          "body": "Voss disagreed. How can you separate people from the problem, he asks, when their emotions are the problem? Especially scared people with guns."
+        },
+        {
+          "kind": "text",
+          "body": "He talked through the door for six hours that afternoon. Then all three surrendered peacefully, hands out first, ready for handcuffs.",
+          "heading": "Six hours"
+        },
+        {
+          "kind": "text",
+          "body": "He credits emotional intelligence: listening more, talking less, and techniques from psychology and counselling. One of them he calls tactical empathy.",
+          "heading": "What he says worked"
+        },
+        {
+          "kind": "text",
+          "body": "In his words: \"Proactively label their fears.\" He suggests phrases like \"It sounds like you are afraid of…\" and \"It looks like you're concerned about…\"",
+          "heading": "Label their fears"
+        },
+        {
+          "kind": "text",
+          "body": "The article doesn't say what he actually said at that door. So I won't invent it. What's clear is his method, and the result he reports.",
+          "heading": "What we don't know"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Chris Voss, \"5 Tactics to Win a Negotiation, According to an FBI Agent\", Fortune, 11 April 2017 (first published by Time). This is his own account. I found no second source."
+        },
+        {
+          "kind": "text",
+          "body": "Your buyers aren't armed. But they are scared: of wasting money, looking foolish to their boss, or breaking something that works. Those fears decide the deal.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "Why labelling works",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "While someone is worried, they're only half-listening. Part of them is waiting for the thing they fear.",
+          "heading": "Worry blocks hearing"
+        },
+        {
+          "kind": "text",
+          "body": "When you name their worry, they don't have to hide it or defend it. It's on the table, where you can both deal with it.",
+          "heading": "Naming puts it on the table"
+        },
+        {
+          "kind": "text",
+          "body": "Yesterday's study was about naming feelings in words. Voss applies the same move to other people. The lab evidence for that step is thinner.",
+          "heading": "Yesterday, yours. Today, theirs"
+        },
+        {
+          "kind": "text",
+          "body": "\"It sounds like…\" is a guess they can correct. \"You're scared\" is a verdict. Guesses invite talk. Verdicts invite argument.",
+          "heading": "A guess, not a verdict"
+        },
+        {
+          "kind": "text",
+          "body": "After a label, pause. Let them confirm, correct or add. What they add is the real information.",
+          "heading": "Then stop talking"
+        },
+        {
+          "kind": "text",
+          "body": "If they say \"No, it's not that\", they'll usually tell you what it is.",
+          "heading": "Being wrong helps too"
+        },
+        {
+          "kind": "text",
+          "body": "Voss also suggests listing the worst things they might think about you, and saying them first. An unspoken accusation grows.",
+          "heading": "Say the bad thing first"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. Spot the worry",
+          "lines": [
+            "They hesitate, or say \"but…\"",
+            "They ask the same question twice",
+            "They change the subject"
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Label it",
+          "lines": [
+            "\"It sounds like you're worried about…\"",
+            "\"It seems like the risk for you is…\"",
+            "\"It looks like you've been burned before.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Pause",
+          "lines": [
+            "Count to three in your head.",
+            "Don't fill the silence."
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. Let them correct you",
+          "lines": [
+            "\"Is that right?\"",
+            "\"Or is it something else?\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Don't worry, it's totally secure.\"",
+          "good": "\"It sounds like you're worried about patient data leaving your clinic.\"",
+          "heading": "Reassuring versus labelling"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"It's really good value, honestly.\"",
+          "good": "\"It seems like you'd need to justify this to your partners.\"",
+          "heading": "When they hesitate on price"
+        },
+        {
+          "kind": "swap",
+          "bad": "(Hoping they don't see you as another AI hype vendor.)",
+          "good": "\"You probably get ten AI pitches a week, and most of them overpromise.\"",
+          "heading": "Say it before they do"
+        },
+        {
+          "kind": "text",
+          "body": "\"I understand how you feel\" claims something they can't check. A specific label shows you do.",
+          "heading": "Not \"I understand\""
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: label or not?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each line a label, a reassurance, or a verdict?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"It sounds like you're worried the staff won't use it.\"",
+          "categories": [
+            "Label",
+            "Reassurance",
+            "Verdict"
+          ],
+          "answer": 0,
+          "why": "A tentative guess about their worry, open to correction."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Don't worry, everyone loves it.\"",
+          "categories": [
+            "Label",
+            "Reassurance",
+            "Verdict"
+          ],
+          "answer": 1,
+          "why": "It tells them how to feel. It doesn't show you heard them."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"You're just scared of change.\"",
+          "categories": [
+            "Label",
+            "Reassurance",
+            "Verdict"
+          ],
+          "answer": 2,
+          "why": "It sounds like a label, but it's a judgement. Expect a defensive reply."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"It seems like you've had a bad experience with a vendor before.\"",
+          "categories": [
+            "Label",
+            "Reassurance",
+            "Verdict"
+          ],
+          "answer": 0,
+          "why": "Specific and tentative."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Trust me, it'll be fine.\"",
+          "categories": [
+            "Label",
+            "Reassurance",
+            "Verdict"
+          ],
+          "answer": 1,
+          "why": "Asking for trust you haven't earned yet."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"You're being too cautious.\"",
+          "categories": [
+            "Label",
+            "Reassurance",
+            "Verdict"
+          ],
+          "answer": 2,
+          "why": "A verdict on them. It shuts the conversation down."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each line is weak. Say a better version out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Relax, it's really easy to set up.\"",
+          "model": "\"It sounds like you're worried setup will eat your team's time.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I understand completely.\"",
+          "model": "\"It seems like the real risk is your busy season.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"You clearly don't trust AI.\"",
+          "model": "\"It sounds like you've seen AI get things wrong.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Trust me, your staff will pick it up in no time.\"",
+          "model": "\"It sounds like you're worried about training time in your busy season.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Everyone has that concern at first.\"",
+          "model": "\"It seems like you'd be the one answering for it if it went wrong.\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Dr. Lakshmi owns a dental clinic in Coimbatore. She says: \"I'm not sure about patients talking to a robot.\"",
+          "options": [
+            {
+              "text": "\"Patients love it! Our satisfaction scores are great.\"",
+              "reaction": "Lakshmi: \"Maybe yours do.\" She sounds less sure than before.",
+              "why": "You argued with her worry. Now she has to defend it.",
+              "best": false
+            },
+            {
+              "text": "\"It sounds like you're worried patients will feel brushed off.\"",
+              "reaction": "Lakshmi: \"Exactly. Many of our patients are older. They want a person.\"",
+              "why": "Now you know the real concern, and can design around it.",
+              "best": true
+            },
+            {
+              "text": "\"Robots are the future. Every clinic will have one.\"",
+              "reaction": "Lakshmi: \"Then I'll wait until every clinic has one.\"",
+              "why": "A prediction doesn't touch her worry about her patients.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Gary runs a builders' merchant near Leeds. \"We tried a software thing two years ago. Waste of money.\"",
+          "options": [
+            {
+              "text": "\"Ours is completely different.\"",
+              "reaction": "Gary: \"That's what they said.\" Arms crossed.",
+              "why": "Every vendor says this. It proves nothing.",
+              "best": false
+            },
+            {
+              "text": "\"It sounds like you got burned, and you don't want to explain another failure.\"",
+              "reaction": "Gary: \"Too right. My partner still mentions it.\" He starts telling you what went wrong.",
+              "why": "You named the cost he actually fears: looking foolish again.",
+              "best": true
+            },
+            {
+              "text": "\"What was it? It probably wasn't very good.\"",
+              "reaction": "Gary: \"I chose it, mate.\" You've insulted his judgement.",
+              "why": "Criticising his past choice puts him on the defensive.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Sofia, head of operations at an insurance broker in Houston, asks about data security for the second time.",
+          "options": [
+            {
+              "text": "Answer again, in more detail.",
+              "reaction": "Sofia nods, then asks a third time, in different words.",
+              "why": "The facts weren't the problem. The worry under them was.",
+              "best": false
+            },
+            {
+              "text": "\"It seems like security is the thing that could stop this. Is that right?\"",
+              "reaction": "Sofia: \"Yes. If client data leaks, I lose my job.\"",
+              "why": "Now you know what's at stake for her personally.",
+              "best": true
+            },
+            {
+              "text": "\"As I said, it's secure.\"",
+              "reaction": "Sofia goes quiet. The call ends politely. No next step.",
+              "why": "Repeating yourself sounds like you weren't listening.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Arjun, your developer, says \"Fine, I'll do the weekend deploy\" in a flat voice.",
+          "options": [
+            {
+              "text": "\"Great, thanks!\"",
+              "reaction": "Arjun does it. Two weeks later he mentions he's interviewing elsewhere.",
+              "why": "You took the words and ignored the tone.",
+              "best": false
+            },
+            {
+              "text": "\"It sounds like the weekend deploys keep landing on you.\"",
+              "reaction": "Arjun: \"Yeah. Third one this month.\" You agree to share the next ones.",
+              "why": "A light label let him say it without complaining.",
+              "best": true
+            },
+            {
+              "text": "\"You don't seem happy. What's your problem?\"",
+              "reaction": "Arjun: \"No problem.\" The conversation is over.",
+              "why": "A verdict plus a demand. He closes up.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "First call with Helen, a cautious partner at a London law firm.",
+          "options": [
+            {
+              "text": "Launch into your features.",
+              "reaction": "Helen listens politely. Her questions are all about what could go wrong.",
+              "why": "Her worry was in the room the whole time, unspoken.",
+              "best": false
+            },
+            {
+              "text": "\"You probably think we're another AI startup that will overpromise and disappear. That's a fair worry.\"",
+              "reaction": "Helen laughs. \"That's exactly what I thought.\" Then she asks a real question.",
+              "why": "Saying the accusation first took its sting out.",
+              "best": true
+            },
+            {
+              "text": "\"We're not like other AI startups.\"",
+              "reaction": "Helen: \"Of course.\" She doesn't believe you.",
+              "why": "Denying a worry she hasn't said makes it bigger.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: bad news in a clinic",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now medicine. Doctors often have to give very bad news: a serious illness, or a treatment that isn't working."
+        },
+        {
+          "kind": "text",
+          "body": "One widely used way to respond to a patient's emotion is called NURSE: Name, Understand, Respect, Support, Explore. The first step is naming the emotion."
+        },
+        {
+          "kind": "text",
+          "body": "In a 2026 study, researchers in Japan tested whether NURSE statements actually lower anxiety."
+        },
+        {
+          "kind": "text",
+          "body": "Japanese patients with serious illness, and family members, watched one of three videos of a doctor giving difficult news.",
+          "heading": "The design"
+        },
+        {
+          "kind": "text",
+          "body": "In one video the doctor gave no empathetic response. In another, the doctor used the US version of NURSE. In the third, a version adapted for Japanese culture."
+        },
+        {
+          "kind": "text",
+          "body": "Among 120 participants, both NURSE groups had significantly lower anxiety and higher satisfaction than the no-empathy group. The US and Japanese versions worked about the same.",
+          "heading": "The result"
+        },
+        {
+          "kind": "text",
+          "body": "These were videos, not real consultations. People watched a doctor; nobody was speaking to them. Real conversations may differ.",
+          "heading": "The limit"
+        },
+        {
+          "kind": "text",
+          "body": "Bad news causes fear. Naming and acknowledging the fear lowered anxiety, even in a short video. Your hard messages are the same: a price rise, a delay, a no.",
+          "heading": "What carries over"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Hashimoto and others, \"Effect of Clinicians' Empathetic Communication on Anxiety: A Randomized Video Vignette Study\", Journal of General and Family Medicine, 2026. Abstract opened via Europe PMC."
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Labels used to steer someone, with no interest in their answer, tend to get noticed. People can hear a script.",
+          "heading": "1. As a trick"
+        },
+        {
+          "kind": "text",
+          "body": "A wrong label is fine if you let them correct it. Insisting \"No, I think you are worried\" is not.",
+          "heading": "2. Wrong and insistent"
+        },
+        {
+          "kind": "text",
+          "body": "\"It sounds like you fear failure\" to someone you met five minutes ago is intrusive. Stay with the business worry.",
+          "heading": "3. Too deep, too soon"
+        },
+        {
+          "kind": "text",
+          "body": "If the worry is valid, naming it isn't enough. You have to deal with it too: a trial, a guarantee, a reference.",
+          "heading": "4. Naming instead of fixing"
+        },
+        {
+          "kind": "text",
+          "body": "Voss says his tactics give a guaranteed edge. That's marketing. His stories are his own accounts. Use the method; don't expect magic.",
+          "heading": "5. Big claims"
+        },
+        {
+          "kind": "text",
+          "body": "\"It sounds like you're worried about missing out\" may plant a fear rather than name one. Ask yourself: is that my worry, or one they want me to have?",
+          "heading": "Spot it used on you"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the hesitant dentist",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Dr. Lakshmi owns two dental clinics in Coimbatore. She likes your AI booking assistant, but keeps hesitating. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Lakshmi: \"It looks good. But… I don't know. Let me think about it.\"",
+              "choices": [
+                {
+                  "text": "\"Sure! I'll follow up next week.\"",
+                  "next": "end_drift",
+                  "why": "You let the worry leave the room unspoken."
+                },
+                {
+                  "text": "\"It sounds like something about it is bothering you. Is that fair?\"",
+                  "next": "n2b",
+                  "why": "A soft label, and an invitation to correct it."
+                },
+                {
+                  "text": "\"What's there to think about? It's a great deal.\"",
+                  "next": "n2c",
+                  "why": "Pushing past the hesitation."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Lakshmi: \"Well… my receptionist, Meena, has been with me twelve years.\"",
+              "choices": [
+                {
+                  "text": "\"It sounds like you're worried this would make Meena feel replaced.\"",
+                  "next": "n3",
+                  "why": "You named the worry behind the fact."
+                },
+                {
+                  "text": "\"The assistant can do her job for less.\"",
+                  "next": "end_lost",
+                  "why": "You confirmed her worst fear."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Lakshmi: \"I just need time.\"",
+              "choices": [
+                {
+                  "text": "\"Of course. It seems like there's a worry I haven't heard yet?\"",
+                  "next": "n2b",
+                  "why": "You recovered with a label."
+                },
+                {
+                  "text": "\"The discount ends Friday.\"",
+                  "next": "end_lost",
+                  "why": "Pressure instead of listening. She notices."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Lakshmi: \"Yes. She's like family. I won't do that to her.\"",
+              "choices": [
+                {
+                  "text": "\"What if Meena chose how it's used? It could take the after-hours calls she can't answer now.\"",
+                  "next": "end_good",
+                  "why": "You dealt with the worry, not just named it."
+                },
+                {
+                  "text": "\"She'll get used to it.\"",
+                  "next": "end_lost",
+                  "why": "You dismissed the thing she cares about most."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "Meena joins the next call",
+              "body": "Lakshmi asks Meena to join. Meena likes the idea of not answering the phone at 9pm. The worry became part of the design.",
+              "good": true
+            },
+            {
+              "id": "end_drift",
+              "title": "\"Still thinking\"",
+              "body": "Next week: \"Still thinking.\" Then silence. The worry was never said, so it was never solved.",
+              "good": false
+            },
+            {
+              "id": "end_lost",
+              "title": "Politely, no",
+              "body": "Lakshmi thanks you and says it's not the right time. It was the right time. It wasn't the right conversation.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Gary runs a builders' merchant near Leeds. He says: \"Last software we bought, my lads never used it.\" Record your reply. Keep it under 30 seconds.",
+          "modelAnswer": "\"It sounds like you're worried you'd pay for something that sits unused again. Is that it? If so, what if we start with the one job your lads hate most, and you only keep it if they're using it after a month?\"",
+          "checklist": [
+            "I labelled his worry, starting with \"It sounds like\" or similar.",
+            "I checked it with him: \"Is that it?\"",
+            "I didn't say \"Don't worry\" or argue."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Never Split the Difference",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Never Split the Difference (25 min)",
+          "body": "Read the part on tactical empathy and labels: how to spot emotions, phrase a label, and use silence after it. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write three labels you could use with your own clients, in notes/books.",
+            "Note one claim in the book you'd want evidence for."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a worry spotter",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a worry spotter (30 min)",
+          "body": "A prompt that reads a prospect's email and suggests the likely worry, with one label you could say. Remove names and company details before you use real emails.",
+          "steps": [
+            "Collect 20 hesitant emails or messages, with names removed.",
+            "For each, write the worry you think is behind it.",
+            "Write a prompt that names the worry and suggests one label.",
+            "Run all 20. Count how often it matches you.",
+            "Check that no label is a verdict (\"You're scared\"). Fix the prompt once and re-run."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "One real label (15 min)",
+          "body": "In a real conversation today, with a client, prospect or teammate, label one worry and then stay quiet.",
+          "steps": [
+            "Listen for hesitation, a \"but\", or a repeated question.",
+            "Say: \"It sounds like you're worried about…\"",
+            "Count to three. Let them answer.",
+            "Write down exactly what they said next."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What worry did I label?",
+            "Was I right? If not, what was the real worry?",
+            "What did they say after the pause?",
+            "What will I do differently next time?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "voss-fortune",
+      "title": "5 Tactics to Win a Negotiation, According to an FBI Agent",
+      "author": "Chris Voss, Fortune (first published by Time)",
+      "url": "https://fortune.com/2017/04/11/fbi-agent-win-negotiation-tactic/",
+      "location": "Opening story and tactic 2, \"Practice tactical empathy\"",
+      "checkedOn": "2027-01-01",
+      "note": "11 April 2017. Voss's own account; no second source found."
+    },
+    {
+      "id": "hashimoto-2026",
+      "title": "Effect of Clinicians' Empathetic Communication on Anxiety: A Randomized Video Vignette Study",
+      "author": "Hashimoto and others, Journal of General and Family Medicine",
+      "url": "https://doi.org/10.1002/jgf2.70173",
+      "location": "Abstract (via Europe PMC, PMC13595034)",
+      "checkedOn": "2027-01-01",
+      "note": "Full paper not opened."
+    }
+  ],
+  "cards": [
+    {
+      "front": "What did Voss call naming the other side's fears?",
+      "back": "Tactical empathy. \"It sounds like you are afraid of…\""
+    },
+    {
+      "front": "Why say \"It sounds like…\" rather than \"You're scared\"?",
+      "back": "It's a guess they can correct, not a verdict."
+    },
+    {
+      "front": "What do you do straight after a label?",
+      "back": "Pause. Let them confirm, correct or add."
+    },
+    {
+      "front": "What's an accusation audit?",
+      "back": "Saying the worst things they may think about you, before they do."
+    },
+    {
+      "front": "What does NURSE stand for?",
+      "back": "Name, Understand, Respect, Support, Explore."
+    }
+  ],
+  "unverified": [
+    "What Voss actually said at the Harlem door. His article doesn't say.",
+    "Any independent source for the Harlem story beyond Voss's own account.",
+    "Which chapters of Never Split the Difference to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

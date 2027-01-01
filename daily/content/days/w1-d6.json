@@ -1,0 +1,511 @@
+{
+  "id": "w1-d6",
+  "week": 1,
+  "day": 6,
+  "kind": "simulation",
+  "track": "mixed",
+  "skill": "Simulation: one call, five skills",
+  "hook": "Saturday simulation. One ten-minute call with a busy lab owner. To win it you'll need all five skills from this week, often in the same breath. Every line here is practice.",
+  "useIt": "In one real conversation this weekend, use two of this week's skills on purpose, and note which two.",
+  "sections": [
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "How today works",
+      "minutes": 1,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Saturday simulation. One ten-minute call with a busy lab owner. To win it you'll need all five skills from this week, often in the same breath. Every line here is practice."
+        },
+        {
+          "kind": "text",
+          "body": "This week: ask about the past, answer first, name your own feeling, label their worry, and test with 20 real questions. Today they meet in one conversation.",
+          "heading": "The week in one call"
+        },
+        {
+          "kind": "text",
+          "body": "Neha runs four diagnostic labs in Pune. She agreed to a short call about AI that answers routine phone calls. She's busy and a little sceptical. Everything she says is invented, for practice.",
+          "heading": "The setup"
+        },
+        {
+          "kind": "text",
+          "body": "After each choice you'll see her reaction and which skill it used or missed. Play it more than once. Try to find the good ending without using pressure.",
+          "heading": "How to play"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "core",
+      "title": "Simulation: Neha's labs",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Neha owns four diagnostic labs in Pune. She has ten minutes. You offer AI that answers routine calls. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Neha: \"I've got ten minutes. What is it you do?\"",
+              "choices": [
+                {
+                  "text": "\"Well, we started two years ago, and we work with lots of healthcare businesses, and our platform uses the latest models…\"",
+                  "next": "n1b",
+                  "why": "Missed: answer first. She's still waiting for the point."
+                },
+                {
+                  "text": "\"We set up AI that answers routine calls, like 'Is my report ready?'. Can I ask how those calls go today?\"",
+                  "next": "n2",
+                  "why": "Used: answer first, then a question about her reality."
+                },
+                {
+                  "text": "\"Would you like AI to save you money?\"",
+                  "next": "n1c",
+                  "why": "Missed: ask about the past. A future question gets a polite, empty yes."
+                }
+              ]
+            },
+            {
+              "id": "n1b",
+              "line": "Neha: \"Sorry, bottom line?\"",
+              "choices": [
+                {
+                  "text": "\"AI that answers routine calls. How are those handled today?\"",
+                  "next": "n2",
+                  "why": "Recovered: answer first, once asked."
+                },
+                {
+                  "text": "Keep explaining the platform.",
+                  "next": "end_out",
+                  "why": "She asked twice for the point."
+                }
+              ]
+            },
+            {
+              "id": "n1c",
+              "line": "Neha: \"Everyone wants to save money. What is it?\"",
+              "choices": [
+                {
+                  "text": "\"AI that answers routine calls. When did those calls last swamp your front desk?\"",
+                  "next": "n2",
+                  "why": "Recovered: answer, then a past question."
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "line": "Neha: \"Last Monday, honestly. Forty-odd calls before noon, mostly 'Is my report ready?'. Two staff were off.\"",
+              "choices": [
+                {
+                  "text": "\"What happened to the calls nobody could answer?\"",
+                  "next": "n3",
+                  "why": "Used: stay in the past. Dig for the cost."
+                },
+                {
+                  "text": "\"Our AI would solve that instantly!\"",
+                  "next": "n3b",
+                  "why": "Missed: you pitched the moment you heard a problem."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Neha: \"Some patients just turned up at the counter, angry. One referring doctor complained to me directly.\"",
+              "choices": [
+                {
+                  "text": "\"It sounds like you're worried about doctors losing confidence in your labs.\"",
+                  "next": "n4",
+                  "why": "Used: label their worry."
+                },
+                {
+                  "text": "\"So, it's ₹30,000 a month.\"",
+                  "next": "n4b",
+                  "why": "Missed: price before you understood what's at stake for her."
+                }
+              ]
+            },
+            {
+              "id": "n3b",
+              "line": "Neha looks at her phone. \"Everyone says that. I've been burned by software before.\" You feel a flash of irritation.",
+              "choices": [
+                {
+                  "text": "Silently: \"I'm irritated, and feeling brushed off.\" Then: \"It sounds like the last one cost you more than money.\"",
+                  "next": "n4",
+                  "why": "Used: name your feeling, then label hers."
+                },
+                {
+                  "text": "\"We're not like other vendors.\"",
+                  "next": "end_out",
+                  "why": "Missed: the irritation spoke, and denied her worry."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Neha: \"Exactly. Referring doctors are our business. If a bot tells a patient a report is ready when it isn't, I lose that doctor.\"",
+              "choices": [
+                {
+                  "text": "\"Then let's not guess. Send me 20 real patient calls or messages from last week. I'll show you what it gets right and wrong before anything goes live.\"",
+                  "next": "n5",
+                  "why": "Used: test with 20 real questions."
+                },
+                {
+                  "text": "\"It won't make mistakes.\"",
+                  "next": "end_out",
+                  "why": "Missed: an overclaim she knows is false."
+                }
+              ]
+            },
+            {
+              "id": "n4b",
+              "line": "Neha: \"That's a lot for something I haven't seen work.\"",
+              "choices": [
+                {
+                  "text": "\"Fair. It sounds like you'd need proof first. What if we test it on 20 of your real messages before you pay anything?\"",
+                  "next": "n5",
+                  "why": "Recovered: label, then offer a real test."
+                },
+                {
+                  "text": "\"It's cheaper than hiring staff.\"",
+                  "next": "end_out",
+                  "why": "Argued with her instead of hearing her."
+                }
+              ]
+            },
+            {
+              "id": "n5",
+              "line": "Neha: \"And if it fails half of them?\"",
+              "choices": [
+                {
+                  "text": "\"Then I'll tell you plainly, and we either fix it or stop there.\"",
+                  "next": "end_good",
+                  "why": "Used: answer first, honestly, about failure."
+                },
+                {
+                  "text": "\"It won't.\"",
+                  "next": "end_mid",
+                  "why": "Missed: a promise you can't keep, right at the end."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "Pilot agreed",
+              "body": "Neha: \"Fine. My manager will send 20 messages by Friday.\" You won with honesty and questions, not pressure.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "\"Let me think about it\"",
+              "body": "She's interested, but the last promise sounded like every other vendor. She'll probably go quiet.",
+              "good": false
+            },
+            {
+              "id": "end_out",
+              "title": "Call ends at minute six",
+              "body": "Neha: \"I have to go.\" She meant it. Play again and find a different path.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills, one per skill",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Sales: a café owner in Austin says, \"Yeah, I'd totally use an AI ordering system.\" What next?",
+          "options": [
+            {
+              "text": "\"Great! Shall I send a proposal?\"",
+              "reaction": "She says \"Sure\" and never opens it.",
+              "why": "A compliment about the future isn't a commitment.",
+              "best": false
+            },
+            {
+              "text": "\"How did ordering go last Saturday?\"",
+              "reaction": "\"Chaos. The queue was out the door at 11. Two people walked out.\"",
+              "why": "A real day gives you facts and a cost.",
+              "best": true
+            },
+            {
+              "text": "\"How much would you pay for it?\"",
+              "reaction": "\"Oh, I don't know. Not much?\"",
+              "why": "A guess about the future is still a guess.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Communication: your co-founder asks, \"Did the Leeds client sign?\" They haven't. They want a smaller first project.",
+          "options": [
+            {
+              "text": "\"So we had a good meeting, and they liked the demo, and…\"",
+              "reaction": "\"Did they sign or not?\"",
+              "why": "The answer was buried.",
+              "best": false
+            },
+            {
+              "text": "\"Not yet. They want a smaller first project. I think we should say yes.\"",
+              "reaction": "\"Agreed. Draft it today.\"",
+              "why": "Answer, then the one fact that matters, then your view.",
+              "best": true
+            },
+            {
+              "text": "\"It's complicated.\"",
+              "reaction": "\"Complicated how?\"",
+              "why": "No answer at all.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Emotional intelligence: a prospect posts a harsh public review of your free trial. Your stomach drops.",
+          "options": [
+            {
+              "text": "Reply publicly within a minute, defending the product.",
+              "reaction": "The thread grows. Others pile in.",
+              "why": "The drop in your stomach wrote the reply.",
+              "best": false
+            },
+            {
+              "text": "Name it: \"I'm embarrassed and angry.\" Reply an hour later, thanking them and asking what went wrong.",
+              "reaction": "The reviewer replies with details and softens the review.",
+              "why": "Naming it bought you a calm, useful reply.",
+              "best": true
+            },
+            {
+              "text": "Ignore it and hope nobody sees it.",
+              "reaction": "It stays at the top of the page for a month.",
+              "why": "Avoiding the feeling avoided the problem too.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Street smarts: a UK practice manager says, \"We're happy with our current phone system, thanks.\" Her voice is tight.",
+          "options": [
+            {
+              "text": "\"Ours is much better.\"",
+              "reaction": "\"I'm sure.\" The call ends.",
+              "why": "You argued with her position.",
+              "best": false
+            },
+            {
+              "text": "\"It sounds like changing systems would land on you if it went wrong.\"",
+              "reaction": "\"Honestly, yes. I'm the one who'd get the complaints.\"",
+              "why": "The label found the real worry behind \"we're happy\".",
+              "best": true
+            },
+            {
+              "text": "\"No problem, goodbye.\"",
+              "reaction": "Fine, but you never learn why.",
+              "why": "Giving up isn't the same as respecting a no.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "AI: your assistant answered all 10 of your demo questions correctly. The client wants to launch.",
+          "options": [
+            {
+              "text": "Launch. Ten out of ten.",
+              "reaction": "Week one: it mishandles a question about late fees.",
+              "why": "Your ten questions weren't their customers' questions.",
+              "best": false
+            },
+            {
+              "text": "Ask for 20 real customer messages and test on those first.",
+              "reaction": "You find two failures on fees and fix them before launch.",
+              "why": "Real questions find real failures.",
+              "best": true
+            },
+            {
+              "text": "Ask another model whether the answers look right.",
+              "reaction": "It says they look great. The late-fee bug is still there.",
+              "why": "A second model can help, but it doesn't replace real questions and an answer key.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud: three moments",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Neha asks: \"What do you do?\" Record a reply under 15 seconds that answers first and ends with a question about her past.",
+          "modelAnswer": "\"We set up AI that answers routine calls, like 'Is my report ready?'. When did those calls last swamp your front desk?\"",
+          "checklist": [
+            "My first sentence said what we do.",
+            "I didn't list features or history.",
+            "I ended with a question about a real, recent event."
+          ]
+        },
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Neha says: \"I've been burned by software before.\" Record a reply under 20 seconds that labels her worry.",
+          "modelAnswer": "\"It sounds like the last one cost you more than money. Maybe time, and some trust with your team. Is that fair?\"",
+          "checklist": [
+            "I used \"It sounds like\" or similar.",
+            "I didn't defend my product.",
+            "I checked my label with her."
+          ]
+        },
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Neha asks: \"How do I know it won't give patients wrong answers?\" Record a reply under 30 seconds.",
+          "modelAnswer": "\"You don't yet, and neither do I. Send me 20 real messages from last week. I'll test it on those, show you every miss, and we only go live if you're happy with the result.\"",
+          "checklist": [
+            "I didn't promise it would be perfect.",
+            "I offered a test on her real messages, with a number.",
+            "I said she decides after seeing the results."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "deep",
+      "title": "Rewrite: fix the week's mistakes",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Would your team use something like this?\"",
+          "model": "\"How did your team handle this last week?\"",
+          "note": "Sales: past, not future."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"So, some background first about how we got here…\"",
+          "model": "\"We're a week late. The new date is the 14th. Here's why.\"",
+          "note": "Communication: answer first."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I'm fine. Whatever.\"",
+          "model": "\"I'm frustrated. I'll reply after lunch.\"",
+          "note": "EQ: name it precisely."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Don't worry, it's secure.\"",
+          "model": "\"It sounds like you're worried about data leaving the building.\"",
+          "note": "Street smarts: label their worry."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"It worked in the demo.\"",
+          "model": "\"It passed 18 of your 20 real questions. Here are the two misses.\"",
+          "note": "AI: test on real questions."
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Role-play with a friend",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Run the simulation for real (30 min)",
+          "body": "Ask a friend or colleague to play Neha. Give them the setup and tell them to be busy and sceptical. Run the call three times.",
+          "steps": [
+            "Round 1: just play it.",
+            "Round 2: your friend picks one skill to watch for and tells you each time you miss it.",
+            "Round 3: swap roles. You play Neha. Notice what makes you want to end the call.",
+            "Record round 2 on your phone if they agree."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Two skills, one real conversation (15 min)",
+          "body": "In a real conversation this weekend, with a client, supplier, friend or family member, use two of this week's skills on purpose.",
+          "steps": [
+            "Pick the two before you start.",
+            "Afterwards, write down exactly what you said."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "In the simulation, which skill did I miss most often?",
+            "In the role-play, what did my friend notice?",
+            "Which two skills did I use for real, and how did it go?",
+            "Which skill do I want to work on in Sunday's review?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "cards": [
+    {
+      "front": "A prospect asks \"What do you do?\" What's your shape?",
+      "back": "One-line answer, then a question about their recent past."
+    },
+    {
+      "front": "You feel irritated mid-call. First move?",
+      "back": "Name it silently, precisely. Then respond."
+    },
+    {
+      "front": "A prospect says \"I've been burned before.\" What do you say?",
+      "back": "Label it: \"It sounds like the last one cost you more than money.\""
+    },
+    {
+      "front": "They ask \"How do I know it works?\" What do you offer?",
+      "back": "A test on 20 of their real messages, before they commit."
+    }
+  ],
+  "unverified": [],
+  "status": "source-checked"
+}

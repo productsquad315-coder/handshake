@@ -1,6 +1,9 @@
 import { z } from "zod";
 
 export const TRACKS = ["sales", "communication", "eq", "street", "ai"] as const;
+/** Day tracks: the five skills, plus "mixed" for Saturday simulations and Sunday reviews. */
+export const DAY_TRACKS = [...TRACKS, "mixed"] as const;
+export const DAY_KINDS = ["skill", "simulation", "review"] as const;
 export const LEVELS = ["core", "deep", "master"] as const;
 export const STATUSES = ["draft", "source-checked", "approved"] as const;
 
@@ -148,12 +151,13 @@ export const Day = z
     id: z.string().regex(/^w\d+-d\d+$/),
     week: z.number().int().positive(),
     day: z.number().int().min(1).max(7),
-    track: z.enum(TRACKS),
+    kind: z.enum(DAY_KINDS).default("skill"),
+    track: z.enum(DAY_TRACKS),
     skill: text,
     hook: text,
     useIt: text,
     sections: z.array(Section).min(1),
-    sources: z.array(Source).min(1),
+    sources: z.array(Source),
     cards: z.array(Card).default([]),
     unverified: z.array(text).default([]),
     status: z.enum(STATUSES),
@@ -168,6 +172,12 @@ export const Day = z
       }
       last = idx;
     });
+    if (day.kind === "skill" && day.sources.length === 0) {
+      ctx.addIssue({ code: "custom", path: ["sources"], message: "A skill day needs at least one checked source" });
+    }
+    if ((day.kind === "skill") !== (day.track !== "mixed")) {
+      ctx.addIssue({ code: "custom", path: ["track"], message: "Skill days use one of the five tracks; weekend days use mixed" });
+    }
     if (!day.sections.some((s) => s.level === "core")) {
       ctx.addIssue({ code: "custom", path: ["sections"], message: "A day needs a core section" });
     }
@@ -178,4 +188,6 @@ export type Section = z.infer<typeof Section>;
 export type Screen = z.infer<typeof Screen>;
 export type Source = z.infer<typeof Source>;
 export type Track = (typeof TRACKS)[number];
+export type DayTrack = (typeof DAY_TRACKS)[number];
+export type DayKind = (typeof DAY_KINDS)[number];
 export type Level = (typeof LEVELS)[number];

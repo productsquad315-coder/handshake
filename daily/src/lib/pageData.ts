@@ -1,14 +1,14 @@
-import type { Day, Track } from "./schema";
+import type { Day, DayTrack } from "./schema";
 import { flattenDay, isScreen } from "./flatten";
 import { screenText } from "./time";
 
-export type DeckDay = { dayId: string; skill: string; track: Track; cards: { front: string; back: string }[] };
+export type DeckDay = { dayId: string; skill: string; track: DayTrack; cards: { front: string; back: string }[] };
 
 export function deckDays(days: Day[]): DeckDay[] {
   return days.map((d) => ({ dayId: d.id, skill: d.skill, track: d.track, cards: d.cards }));
 }
 
-export type ScreenRef = { skill: string; track: Track; section: string; text: string };
+export type ScreenRef = { skill: string; track: DayTrack; section: string; text: string };
 
 /** Text of every screen, keyed `${dayId}:${index}`, so saved items can be shown outside the lesson. */
 export function screenIndex(days: Day[]): Record<string, ScreenRef> {

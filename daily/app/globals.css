@@ -13,6 +13,7 @@
   --track-eq: #b0266b;
   --track-street: #2f7d32;
   --track-ai: #6d3fd1;
+  --track-mixed: #4a5568;
   --track: var(--fg);
   --tabbar-h: 64px;
   --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
@@ -35,6 +36,7 @@
     --track-eq: #ff7ab6;
     --track-street: #74c97a;
     --track-ai: #b39bff;
+    --track-mixed: #a0aec0;
   }
 }
 

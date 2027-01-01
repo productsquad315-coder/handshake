@@ -1,0 +1,812 @@
+{
+  "id": "w1-d3",
+  "week": 1,
+  "day": 3,
+  "track": "eq",
+  "skill": "Name the feeling",
+  "hook": "In a UCLA brain-scan study, people looked at angry and frightened faces. Picking the word \"angry\" quietened their brain's alarm. Picking a name did not. Today: name the feeling, starting with your own.",
+  "useIt": "Before your next hard reply today, name your feeling in one precise word. Then decide what to send.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "The angry faces",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "In a UCLA brain-scan study, people looked at angry and frightened faces. Picking the word \"angry\" quietened their brain's alarm. Picking a name did not. Today: name the feeling, starting with your own."
+        },
+        {
+          "kind": "text",
+          "body": "In 2007, psychologist Matthew Lieberman and colleagues at UCLA ran a brain-imaging study. Thirty people took part: 18 women and 12 men, aged 18 to 36."
+        },
+        {
+          "kind": "text",
+          "body": "Each person lay in an fMRI scanner and looked at photos of faces showing emotions such as anger and fear."
+        },
+        {
+          "kind": "text",
+          "body": "Under some faces were two feeling words, like \"angry\" and \"fearful\". People picked the one that fit. Under others were two names, like \"Harry\" and \"Sally\". People picked the name that matched the face.",
+          "heading": "Two tasks"
+        },
+        {
+          "kind": "text",
+          "body": "The researchers watched the amygdala. It's a brain region that acts like an alarm. It reacts strongly to angry or fearful faces, even ones flashed too fast to see.",
+          "heading": "The alarm"
+        },
+        {
+          "kind": "text",
+          "body": "When people picked a feeling word, the amygdala responded less. When they picked a name, it didn't. Same faces. Only putting the feeling into words made the difference.",
+          "heading": "The result"
+        },
+        {
+          "kind": "text",
+          "body": "Another region became more active during labelling. It sits behind the forehead and has been linked to thinking in words about emotions."
+        },
+        {
+          "kind": "text",
+          "body": "Lieberman compared it to driving. You see a yellow light and hit the brake. \"When you put feelings into words, you seem to be hitting the brakes on your emotional responses.\""
+        },
+        {
+          "kind": "text",
+          "body": "He was careful about size. He said the effects were likely to be modest.",
+          "heading": "Modest"
+        },
+        {
+          "kind": "text",
+          "body": "He also noted that people don't realise labelling helps. You don't have to be trying to feel better. That may be part of why it works.",
+          "heading": "Nobody expects it"
+        },
+        {
+          "kind": "source",
+          "body": "Sources: Lieberman and others, \"Putting feelings into words\", Psychological Science, 2007 (abstract opened via Europe PMC); and UCLA's press release by Stuart Wolpert, 21 June 2007."
+        },
+        {
+          "kind": "text",
+          "body": "This was a lab task with photos, not a real argument. It shows a brain effect. It doesn't show that labelling fixes a hard day. Deep has a test closer to real life.",
+          "heading": "A lab, not life"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "Why naming helps",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "An unnamed feeling tends to drive your reaction before you've thought. Naming it gives the thinking part of you something to hold.",
+          "heading": "Named, it loosens"
+        },
+        {
+          "kind": "text",
+          "body": "\"Bad\" is a weather report. \"Embarrassed\", \"anxious\" or \"resentful\" each point to a different cause, and a different next step.",
+          "heading": "Precise beats general"
+        },
+        {
+          "kind": "text",
+          "body": "The label isn't a plan. \"I'm anxious about this call\" is enough. In the study, people only named. They didn't solve anything.",
+          "heading": "You don't have to fix it"
+        },
+        {
+          "kind": "text",
+          "body": "You can't read the room while your own alarm is going off. Name your feeling first. Then you can notice theirs.",
+          "heading": "Yours first"
+        },
+        {
+          "kind": "text",
+          "body": "Naming it silently counts. Saying it out loud to others is a separate choice, for later.",
+          "heading": "Inside your head is fine"
+        },
+        {
+          "kind": "text",
+          "body": "\"I'm angry\" helps. \"I'm stupid for being angry\" starts a second fight.",
+          "heading": "Name, don't judge"
+        },
+        {
+          "kind": "text",
+          "body": "A prospect goes silent. A client complains in front of your team. An investor says no. Each one starts with a feeling. Name it before you reply.",
+          "heading": "Founder moments"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. Pause and ask",
+          "lines": [
+            "\"What am I feeling right now?\"",
+            "\"Where do I feel it in my body?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Pick a precise word",
+          "lines": [
+            "Instead of \"stressed\": anxious, overloaded, cornered, rushed",
+            "Instead of \"annoyed\": disrespected, impatient, let down",
+            "Instead of \"bad\": embarrassed, guilty, disappointed"
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Say one short sentence",
+          "lines": [
+            "\"I'm anxious about this pitch.\"",
+            "\"I notice I'm irritated.\"",
+            "\"Part of me is disappointed.\""
+          ],
+          "note": "Saying it in your head is fine."
+        },
+        {
+          "kind": "script",
+          "heading": "4. Then decide",
+          "lines": [
+            "\"What do I want to happen next?\"",
+            "\"Reply now, or in an hour?\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"I'm fine. Just send the reply.\"",
+          "good": "\"I'm stung by that email. I'll reply after lunch.\"",
+          "heading": "Rewrite the self-talk"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Whatever. Let's move on.\"",
+          "good": "\"I'm frustrated we've missed this twice. Can we fix the cause?\"",
+          "heading": "Rewrite it for a team meeting"
+        },
+        {
+          "kind": "text",
+          "body": "Before any hard reply, type one word for how you feel at the top of the draft. Delete it before you send.",
+          "heading": "The quick version"
+        },
+        {
+          "kind": "text",
+          "body": "If one word won't come, use two. \"Anxious, and a bit angry.\" Close enough is enough.",
+          "heading": "Can't find the word?"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: feeling or not?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each line a precise feeling, a vague one, or not a feeling at all?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I'm embarrassed.\"",
+          "categories": [
+            "Precise feeling",
+            "Vague feeling",
+            "Not a feeling"
+          ],
+          "answer": 0,
+          "why": "One clear word. It points to a cause: being seen to fail."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I feel bad.\"",
+          "categories": [
+            "Precise feeling",
+            "Vague feeling",
+            "Not a feeling"
+          ],
+          "answer": 1,
+          "why": "True, but it doesn't say which kind of bad."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I feel that he's wrong.\"",
+          "categories": [
+            "Precise feeling",
+            "Vague feeling",
+            "Not a feeling"
+          ],
+          "answer": 2,
+          "why": "That's a judgement wearing a feeling's clothes."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I'm anxious about payroll next week.\"",
+          "categories": [
+            "Precise feeling",
+            "Vague feeling",
+            "Not a feeling"
+          ],
+          "answer": 0,
+          "why": "Feeling, plus what it's about."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I'm so stressed.\"",
+          "categories": [
+            "Precise feeling",
+            "Vague feeling",
+            "Not a feeling"
+          ],
+          "answer": 1,
+          "why": "Stressed could mean anxious, overloaded or cornered. Which one?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I feel like they don't respect us.\"",
+          "categories": [
+            "Precise feeling",
+            "Vague feeling",
+            "Not a feeling"
+          ],
+          "answer": 2,
+          "why": "A belief about them. The feeling underneath might be hurt or angry."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each line is weak. Say a better version out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I feel like this client is a nightmare.\"",
+          "model": "\"I'm frustrated, and a bit scared of losing them.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Ugh, I feel terrible.\"",
+          "model": "\"I'm embarrassed I missed the deadline.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I feel you never listen.\"",
+          "model": "\"I feel ignored when my points get skipped.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Whatever, it doesn't matter.\"",
+          "model": "\"I'm disappointed, and I'd like to talk about it tomorrow.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I feel like giving up.\"",
+          "model": "\"I'm exhausted, and discouraged by this week's numbers.\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "After three meetings, an investor emails: \"We're going to pass.\" You feel a punch in your stomach. What do you do first?",
+          "options": [
+            {
+              "text": "Reply at once: \"Could you reconsider? Our numbers have improved.\"",
+              "reaction": "The investor doesn't reply. You've used your one chance to ask something useful.",
+              "why": "You acted on the sting before you knew what you felt.",
+              "best": false
+            },
+            {
+              "text": "Name it: \"I'm disappointed, and a bit rejected.\" Reply tomorrow, thanking them and asking what would have changed their mind.",
+              "reaction": "Investor: \"Honestly, we wanted more paying customers. Come back at ten.\"",
+              "why": "Naming it bought you a calm day. The calm reply got you real information.",
+              "best": true
+            },
+            {
+              "text": "Tell yourself it doesn't matter and post a cheerful update online.",
+              "reaction": "The feeling is still there at midnight. You've learned nothing from the no.",
+              "why": "Pushing it away isn't the same as letting it settle.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Anita runs an online store in Delhi. On a video call, she criticises your chatbot in front of her team. Your face goes hot.",
+          "options": [
+            {
+              "text": "\"That's not our fault. Your product data was incomplete.\"",
+              "reaction": "Anita's team goes quiet. She says: \"Let's discuss this offline.\" Her tone is cold.",
+              "why": "Defensiveness in front of her team made her look wrong. She'll remember.",
+              "best": false
+            },
+            {
+              "text": "Silently: \"I'm embarrassed and defensive.\" Then: \"Let me make sure I understand. Which answers were wrong?\"",
+              "reaction": "Anita: \"Mostly refund questions. Here are three examples.\" Her shoulders drop.",
+              "why": "Naming it silently let you ask instead of argue.",
+              "best": true
+            },
+            {
+              "text": "\"I'm so sorry, this is terrible, we'll refund everything.\"",
+              "reaction": "Anita, surprised: \"I didn't ask for a refund.\" You've promised money you didn't need to.",
+              "why": "Panic made the decision. The feeling went unnamed and drove the reply.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your co-founder shipped a pricing change without telling you. You find out from a customer.",
+          "options": [
+            {
+              "text": "Message on Slack: \"What were you thinking??\"",
+              "reaction": "Co-founder: \"Seriously? I thought we agreed last week.\" Now you're both angry.",
+              "why": "Anger went straight into the message. It started a fight about tone, not pricing.",
+              "best": false
+            },
+            {
+              "text": "Name it: \"I'm angry, and underneath, worried we're not in sync.\" Then: \"Can we talk today about how we decide pricing?\"",
+              "reaction": "Co-founder: \"Yes. I thought we'd agreed. Let's sort it out.\"",
+              "why": "Naming the worry under the anger pointed you at the real problem.",
+              "best": true
+            },
+            {
+              "text": "Say nothing and quietly change it back.",
+              "reaction": "Next week the customer sees a third price. Your co-founder finds out and is furious.",
+              "why": "The feeling didn't go away. It just acted in secret.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "The night before a big pitch, you can't sleep. Your mind keeps running through the Q&A.",
+          "options": [
+            {
+              "text": "Tell yourself: \"Stop being anxious. It's fine.\"",
+              "reaction": "An hour later you're still awake, and now annoyed with yourself.",
+              "why": "Ordering a feeling away rarely works. It adds a second one.",
+              "best": false
+            },
+            {
+              "text": "Name it: \"I'm anxious about the questions on churn.\" Write down the three questions you fear, with one line each.",
+              "reaction": "Twenty minutes later you feel steadier. You have answers ready.",
+              "why": "The name pointed at the real worry, and the worry pointed at a task.",
+              "best": true
+            },
+            {
+              "text": "Scroll your phone until you're tired.",
+              "reaction": "You sleep at 2am. The worry is still there at breakfast.",
+              "why": "Distraction can help a little, but the feeling wasn't faced.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "James, a prospect in Manchester, went quiet two weeks ago after a good call. You keep checking your inbox.",
+          "options": [
+            {
+              "text": "Decide: \"He's rude and wasting my time.\"",
+              "reaction": "You send a sharp follow-up. He replies: \"Sorry, I was on leave.\"",
+              "why": "A judgement about him, not a feeling. It led to a reply you regret.",
+              "best": false
+            },
+            {
+              "text": "Name it: \"I'm anxious, and a bit rejected.\" Then send one friendly follow-up with one clear question.",
+              "reaction": "James: \"Back from leave. Can we speak Thursday?\"",
+              "why": "Naming it kept the feeling out of the message.",
+              "best": true
+            },
+            {
+              "text": "Send three follow-ups in one day.",
+              "reaction": "James replies: \"Please give me a few days.\" He sounds irritated.",
+              "why": "Anxiety was writing the emails.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: the spider clinic",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Five years later, Lieberman worked with psychologists Katharina Kircanski and Michelle Craske. They tested labelling outside the scanner, on people facing something they truly feared."
+        },
+        {
+          "kind": "text",
+          "body": "They recruited people afraid of spiders. Each person was brought close to a live spider, again and again. This is exposure therapy, a standard treatment for phobias."
+        },
+        {
+          "kind": "text",
+          "body": "There were four groups. One named their feelings out loud. One reappraised, describing the spider in less threatening terms. One distracted themselves. One just faced the spider.",
+          "heading": "Four groups"
+        },
+        {
+          "kind": "text",
+          "body": "A week later, everyone faced a different spider, in a different place. The labelling group showed less skin conductance than the other groups. That's a body measure of arousal.",
+          "heading": "A week later"
+        },
+        {
+          "kind": "text",
+          "body": "They also came slightly closer to the spider than the distraction group. The paper calls that difference marginal."
+        },
+        {
+          "kind": "text",
+          "body": "Here's the surprise. The labelling group didn't report feeling less afraid. Their bodies reacted less. Their own sense of fear was the same.",
+          "heading": "The surprise"
+        },
+        {
+          "kind": "text",
+          "body": "And the more fear and anxiety words people used during exposure, the bigger the drop in their fear responses."
+        },
+        {
+          "kind": "text",
+          "body": "Naming a feeling may calm your body even when it doesn't feel like it's working. That's a reason to keep doing it.",
+          "heading": "What it suggests"
+        },
+        {
+          "kind": "text",
+          "body": "A phobia clinic and a tense sales call are different. The move is the same: face the thing, and say what you feel.",
+          "heading": "Different world, same move"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Kircanski, Lieberman and Craske, \"Feelings into words: contributions of language to exposure therapy\", Psychological Science, 2012. Abstract opened via Europe PMC."
+        },
+        {
+          "kind": "text",
+          "body": "The abstract doesn't give the number of people, and I didn't open the full paper. Treat it as one study, not settled science.",
+          "heading": "One study"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "\"You're being emotional\" names someone's feeling to dismiss them. That's not this skill. Name your own feelings. Ask about theirs.",
+          "heading": "1. Labelling as a put-down"
+        },
+        {
+          "kind": "text",
+          "body": "Naming it once helps. Replaying the story of the feeling again and again is rumination, which tends to keep the feeling going. Name it, then choose a next step.",
+          "heading": "2. Going round in circles"
+        },
+        {
+          "kind": "text",
+          "body": "You don't have to announce every feeling. \"I'm furious\" in a client meeting can cost you. Name it silently. Share it later, with the right person.",
+          "heading": "3. Oversharing at work"
+        },
+        {
+          "kind": "text",
+          "body": "If you say \"angry\" when you're really scared, you may act on the wrong thing. Check: what am I afraid might happen?",
+          "heading": "4. The wrong word"
+        },
+        {
+          "kind": "text",
+          "body": "Telling someone \"You seem angry\" can feel like being diagnosed. Tomorrow's lesson covers how to name someone else's worry well.",
+          "heading": "5. Naming other people's feelings"
+        },
+        {
+          "kind": "text",
+          "body": "Both studies here are small lab or clinic studies, with modest effects. The spider group didn't feel less afraid. Other research supports the idea, but I opened only these two.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the 9pm message",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Anita, your biggest client, runs an online store in Delhi. At 9pm she messages: \"Your bot told a customer the wrong refund policy. This is unacceptable.\" You feel a jolt. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "You read it twice. Your pulse is up. What do you do?",
+              "choices": [
+                {
+                  "text": "Reply now: \"That's not possible. Our bot follows your policy.\"",
+                  "next": "n2a",
+                  "why": "You replied from the jolt, before checking anything."
+                },
+                {
+                  "text": "Pause. \"I'm alarmed, and defensive.\" Check the logs before replying.",
+                  "next": "n2b",
+                  "why": "You named it, then went to the facts."
+                },
+                {
+                  "text": "Close the app. Deal with it in the morning.",
+                  "next": "n2c",
+                  "why": "Avoiding the feeling also avoided Anita."
+                }
+              ]
+            },
+            {
+              "id": "n2a",
+              "line": "Anita: \"It IS possible. Here's the screenshot.\"",
+              "choices": [
+                {
+                  "text": "\"I'm sorry. I was defensive. I'm checking the logs now.\"",
+                  "next": "n3",
+                  "why": "You caught yourself and owned it. It helps, but the first reply cost you."
+                },
+                {
+                  "text": "\"Maybe the customer misread it.\"",
+                  "next": "end_bad",
+                  "why": "Blaming her customer, after denying the problem."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Ten minutes later: the logs show the bot quoted her old refund policy.",
+              "choices": [
+                {
+                  "text": "\"You're right. It gave your old policy. I'm sorry. I'm fixing it tonight and will confirm by 10pm.\"",
+                  "next": "end_good",
+                  "why": "Calm, specific, owned, with a time."
+                },
+                {
+                  "text": "\"Checked it. It's an edge case, nothing major.\"",
+                  "next": "n3b",
+                  "why": "The feeling is gone, but you've played it down."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "8am. Anita: \"No reply? I've told my team we may cancel.\"",
+              "choices": [
+                {
+                  "text": "\"I saw it late and wanted to check first. You're right: it gave your old policy. The fix goes in this morning.\"",
+                  "next": "end_mid",
+                  "why": "Honest, but the silence has already cost you."
+                },
+                {
+                  "text": "\"Sorry, I was offline.\"",
+                  "next": "end_bad",
+                  "why": "Vague, and no fix."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Anita: \"OK. When will it be fixed?\"",
+              "choices": [
+                {
+                  "text": "\"Tonight. I'll confirm by 10pm.\"",
+                  "next": "end_mid",
+                  "why": "Good recovery. The first reply still stings."
+                }
+              ]
+            },
+            {
+              "id": "n3b",
+              "line": "Anita: \"Nothing major? A customer was told the wrong refund.\"",
+              "choices": [
+                {
+                  "text": "\"You're right, that's serious. I'm fixing it tonight.\"",
+                  "next": "end_mid",
+                  "why": "You got there after she pushed."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "She trusts you more",
+              "body": "Anita: \"Thanks for the fast, straight answer.\" You confirmed the fix at 9:50pm. A bad night became proof you handle problems well.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "Fixed, but it cost trust",
+              "body": "The bot is fixed. Anita is calmer, but she's watching you more closely now.",
+              "good": false
+            },
+            {
+              "id": "end_bad",
+              "title": "She starts looking elsewhere",
+              "body": "Anita asks two other vendors for quotes. Your reply, not the bug, did the damage.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. You just lost a deal you worked on for two months. Say out loud, in under 30 seconds, what you feel, as precisely as you can, and what you'll do next.",
+          "modelAnswer": "\"I'm disappointed, and honestly a bit embarrassed, because I told the team it was likely. I'm not chasing them today. Tomorrow I'll ask one question: what made them choose the other option?\"",
+          "checklist": [
+            "I used at least one precise feeling word, not \"bad\" or \"stressed\".",
+            "I didn't judge myself for feeling it.",
+            "I named one next step."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Difficult Conversations",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Difficult Conversations (25 min)",
+          "body": "Read the part about the feelings in a hard conversation: why they leak out if you ignore them, and how to find the ones underneath. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write down, in notes/books, one feeling you usually hide at work.",
+            "Note one sentence from the book's advice, in your own words."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a feeling-word helper",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a feeling-word helper (30 min)",
+          "body": "A small prompt that takes a vague sentence like \"I feel bad about the client\" and suggests three precise feeling words, with a question to check each. You'll test it before trusting it.",
+          "steps": [
+            "Write 20 vague sentences from your own week.",
+            "For each, write the precise word you'd choose.",
+            "Write a prompt that suggests three words and one checking question.",
+            "Run all 20. Count how often your word is among its three.",
+            "Note any suggestions that are judgements, not feelings. Fix the prompt once and re-run."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Three named moments (15 min)",
+          "body": "Today, catch three moments that give you a jolt: an email, a call, a comment. Name the feeling precisely before you respond.",
+          "steps": [
+            "Write the word down, with the time.",
+            "Notice whether your reply changed.",
+            "If it feels right, share one feeling with someone you trust: \"I was anxious before that call.\""
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "Which three moments did I catch?",
+            "Which words did I use?",
+            "Did naming it change what I did?",
+            "Which feeling was hardest to name?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lieberman-2007",
+      "title": "Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli",
+      "author": "Lieberman, Eisenberger, Crockett, Tom, Pfeifer and Way; Psychological Science 18, 421-428",
+      "url": "https://doi.org/10.1111/j.1467-9280.2007.01916.x",
+      "location": "Abstract (via Europe PMC, PMID 17576282)",
+      "checkedOn": "2027-01-01"
+    },
+    {
+      "id": "ucla-2007",
+      "title": "Putting Feelings Into Words Produces Therapeutic Effects in the Brain",
+      "author": "Stuart Wolpert, UCLA Newsroom",
+      "url": "https://newsroom.ucla.edu/releases/Putting-Feelings-Into-Words-Produces-8047",
+      "location": "Full press release, 21 June 2007",
+      "checkedOn": "2027-01-01",
+      "note": "Source of the participant details, the Harry and Sally task, and Lieberman's quotes."
+    },
+    {
+      "id": "kircanski-2012",
+      "title": "Feelings into words: contributions of language to exposure therapy",
+      "author": "Kircanski, Lieberman and Craske; Psychological Science 23, 1086-1091",
+      "url": "https://doi.org/10.1177/0956797612443830",
+      "location": "Abstract (via Europe PMC, PMID 22902568)",
+      "checkedOn": "2027-01-01",
+      "note": "Full paper not opened."
+    }
+  ],
+  "cards": [
+    {
+      "front": "What did the 2007 UCLA study find?",
+      "back": "Picking a word for a face's emotion reduced the amygdala's response. Picking a name didn't."
+    },
+    {
+      "front": "Why choose a precise word over \"bad\"?",
+      "back": "Precise words point to different causes and different next steps."
+    },
+    {
+      "front": "In the spider study, what changed and what didn't?",
+      "back": "Body arousal dropped in the labelling group. Self-reported fear didn't."
+    },
+    {
+      "front": "Is \"I feel that he's wrong\" a feeling?",
+      "back": "No, it's a judgement. A feeling is angry, hurt, worried…"
+    },
+    {
+      "front": "Whose feeling do you name first?",
+      "back": "Your own. Then you can notice theirs."
+    }
+  ],
+  "unverified": [
+    "Sample size of the 2012 spider study. The abstract doesn't state it, and the full paper wasn't opened.",
+    "How large or lasting these effects are outside the lab.",
+    "Which chapters of Difficult Conversations to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

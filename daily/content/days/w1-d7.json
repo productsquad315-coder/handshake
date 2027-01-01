@@ -1,0 +1,379 @@
+{
+  "id": "w1-d7",
+  "week": 1,
+  "day": 7,
+  "kind": "review",
+  "track": "mixed",
+  "skill": "Review: weak spots and real conversations",
+  "hook": "Sunday review. Five skills this week. Today you find the one that's weakest, then plan three real conversations to practise it. No new ideas. Just making this week's ones stick.",
+  "useIt": "Put the three planned conversations in your calendar now, each with the skill you'll practise.",
+  "sections": [
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "The week in five screens",
+      "minutes": 2,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Sunday review. Five skills this week. Today you find the one that's weakest, then plan three real conversations to practise it. No new ideas. Just making this week's ones stick."
+        },
+        {
+          "kind": "text",
+          "body": "The milkshake: honest answers about the future misled the researchers. Ask about the last time it happened. \"When did this last happen?\"",
+          "heading": "1. Ask about the past"
+        },
+        {
+          "kind": "text",
+          "body": "The Army and the pyramid: put the main point first, then the reasons. Could they stop after your first sentence and still know what you think?",
+          "heading": "2. Answer first"
+        },
+        {
+          "kind": "text",
+          "body": "The angry faces: naming a feeling in words quietened the brain's alarm. Name your own, precisely, before you reply.",
+          "heading": "3. Name the feeling"
+        },
+        {
+          "kind": "text",
+          "body": "The door in Harlem: label their fear, tentatively, then stop talking. \"It sounds like you're worried about…\"",
+          "heading": "4. Label their worry"
+        },
+        {
+          "kind": "text",
+          "body": "Air Canada: a company owns what its chatbot says. Test on 20 real customer questions, with an answer key, before shipping.",
+          "heading": "5. Test with real questions"
+        },
+        {
+          "kind": "text",
+          "body": "Go to the Review tab after this. Your memory cards from the week are waiting. Rate them honestly; the app schedules the weak ones sooner.",
+          "heading": "Then do your cards"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: which skill fits?",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. For each moment, which of this week's skills fits best?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A prospect says: \"Sounds great, we'd definitely use it.\"",
+          "categories": [
+            "Ask about the past",
+            "Answer first",
+            "Name the feeling",
+            "Label their worry",
+            "Test with real questions"
+          ],
+          "answer": 0,
+          "why": "A future promise. Ask about the last time the problem happened."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Your investor asks for an update and you start with \"So, a lot has happened…\"",
+          "categories": [
+            "Ask about the past",
+            "Answer first",
+            "Name the feeling",
+            "Label their worry",
+            "Test with real questions"
+          ],
+          "answer": 1,
+          "why": "Lead with the headline."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A client's message makes your face go hot.",
+          "categories": [
+            "Ask about the past",
+            "Answer first",
+            "Name the feeling",
+            "Label their worry",
+            "Test with real questions"
+          ],
+          "answer": 2,
+          "why": "Name your feeling before you reply."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A buyer keeps asking about security in different words.",
+          "categories": [
+            "Ask about the past",
+            "Answer first",
+            "Name the feeling",
+            "Label their worry",
+            "Test with real questions"
+          ],
+          "answer": 3,
+          "why": "There's a worry under the question. Label it."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Your chatbot aced your demo and the client wants to launch.",
+          "categories": [
+            "Ask about the past",
+            "Answer first",
+            "Name the feeling",
+            "Label their worry",
+            "Test with real questions"
+          ],
+          "answer": 4,
+          "why": "Test on their real questions first."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A supplier emails a long explanation and you can't find the point.",
+          "categories": [
+            "Ask about the past",
+            "Answer first",
+            "Name the feeling",
+            "Label their worry",
+            "Test with real questions"
+          ],
+          "answer": 1,
+          "why": "When you reply, model it: answer first, and ask for their bottom line."
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills: mixed recall",
+      "minutes": 6,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A physio clinic owner in Glasgow says: \"We've been meaning to sort out our bookings for ages.\" Best next line?",
+          "options": [
+            {
+              "text": "\"We can sort that out for you!\"",
+              "reaction": "\"Maybe. Send me something.\" Nothing happens.",
+              "why": "A pitch too early. You don't know what \"sort out\" means to her.",
+              "best": false
+            },
+            {
+              "text": "\"What happened the last time bookings went wrong?\"",
+              "reaction": "\"Last Tuesday we double-booked three patients. One left a one-star review.\"",
+              "why": "Past, specific, with a cost.",
+              "best": true
+            },
+            {
+              "text": "\"How much time would an AI save you?\"",
+              "reaction": "\"No idea. Some?\"",
+              "why": "A guess about the future.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your team asks in Slack: \"Are we doing the Nairobi trip or not?\"",
+          "options": [
+            {
+              "text": "\"Let's weigh it up. On one hand…\"",
+              "reaction": "Three people reply with their own pros and cons. No decision.",
+              "why": "No answer, so everyone fills the gap.",
+              "best": false
+            },
+            {
+              "text": "\"No. It costs more than the two deals it might bring. We'll revisit in March.\"",
+              "reaction": "\"OK, clear.\"",
+              "why": "Answer, reason, when it might change.",
+              "best": true
+            },
+            {
+              "text": "\"Probably?\"",
+              "reaction": "Two people start booking flights.",
+              "why": "A vague answer causes real actions.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A long-time client says on a call: \"Honestly, I'm starting to wonder what we're paying you for.\" You feel a sting.",
+          "options": [
+            {
+              "text": "\"We've delivered everything we promised!\"",
+              "reaction": "\"That's not really the point.\" The call gets colder.",
+              "why": "The sting answered, not you.",
+              "best": false
+            },
+            {
+              "text": "Silently: \"Stung, and worried.\" Then: \"It sounds like you're not seeing the value you expected. What's changed?\"",
+              "reaction": "\"Our volumes dropped, so the fixed fee feels high.\"",
+              "why": "Name yours, label theirs, then learn the real issue.",
+              "best": true
+            },
+            {
+              "text": "Say nothing and email a discount afterwards.",
+              "reaction": "The client takes the discount and still leaves in three months.",
+              "why": "You fixed the wrong problem.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A head teacher in Mumbai says: \"Parents might complain if a machine replies to them.\"",
+          "options": [
+            {
+              "text": "\"Parents will love it.\"",
+              "reaction": "\"You don't know our parents.\"",
+              "why": "You argued with her knowledge of her own school.",
+              "best": false
+            },
+            {
+              "text": "\"It sounds like you're worried it would look like the school doesn't care.\"",
+              "reaction": "\"Yes. Our whole reputation is personal attention.\"",
+              "why": "Now you can design around what she values.",
+              "best": true
+            },
+            {
+              "text": "\"Most schools use AI now.\"",
+              "reaction": "\"We're not most schools.\"",
+              "why": "A trend isn't an answer to a worry.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your assistant gets 19 of 20 real questions right. The miss: it told someone a refund was possible when it isn't.",
+          "options": [
+            {
+              "text": "19 of 20 is 95%. Ship it.",
+              "reaction": "That one question type comes up weekly. Complaints follow.",
+              "why": "The one miss is the costly kind.",
+              "best": false
+            },
+            {
+              "text": "Send refund questions to a person, re-run all 20, then ship with a short report.",
+              "reaction": "20 of 20 handled safely. The client sees exactly what's covered.",
+              "why": "The risky case handled, and proven.",
+              "best": true
+            },
+            {
+              "text": "Remove that question from the test set.",
+              "reaction": "The score is 19 of 19. The bug is still live.",
+              "why": "Deleting a failing test hides the problem.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "deep",
+      "title": "Find your weak spot",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "Which skill is weakest?",
+          "prompts": [
+            "Which skill did I use for real this week? Which did I avoid?",
+            "Which drill or simulation choice did I get wrong most often?",
+            "Which review card do I keep forgetting?",
+            "Pick one skill to focus on next week. Why that one?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "deep",
+      "title": "Plan three real conversations",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Plan three conversations (15 min)",
+          "body": "Choose three real people you'll speak to this coming week. For each, write the skill you'll practise and the exact first line you'll use.",
+          "steps": [
+            "One client or prospect. Skill: ask about the past or label their worry.",
+            "One teammate, supplier or partner. Skill: answer first.",
+            "One moment you expect to be tense. Skill: name your feeling first.",
+            "Put all three in your calendar, with the first line in the event note."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Pick your weakest skill. Record yourself using it in a 30-second reply to this: a prospect says, \"It sounds interesting, but we're really busy right now.\"",
+          "modelAnswer": "One good version, using a label: \"It sounds like taking on anything new right now feels risky. Is that it? When did being this busy last cost you something?\"",
+          "checklist": [
+            "I used the skill I picked, on purpose.",
+            "I didn't pitch or push.",
+            "I ended with a question."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Redo your weakest day",
+      "minutes": 45,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Redo your weakest day's Master work (45 min)",
+          "body": "Go back to the day whose skill is weakest. Redo its real-person task, or the part of it you skipped.",
+          "steps": [
+            "Open it from the Library tab.",
+            "Reread its technique screens first (five minutes).",
+            "Do the real-person task, even in a small form.",
+            "If you have time, run its Build task on 20 real examples."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What did I redo, and how did it go this time?",
+            "What is still hard?",
+            "What do I want to change about how I use this app next week?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "cards": [],
+  "unverified": [],
+  "status": "source-checked"
+}

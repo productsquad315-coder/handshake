@@ -82,7 +82,7 @@ describe("feed", () => {
     expect(posts.some((p) => ["task", "reflect", "branch", "record"].includes(p.screen.kind))).toBe(false);
   });
   it("has nothing for tracks with no lessons", () => {
-    expect(feedPosts(days, "ai")).toEqual([]);
+    expect(feedPosts(days.filter((d) => d.track !== "ai"), "ai")).toEqual([]);
   });
   it("gives a fixed batch, unseen first, then the ones seen longest ago", () => {
     const b1 = pickBatch(posts, {});

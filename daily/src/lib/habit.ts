@@ -1,6 +1,6 @@
 import { addDays, daysBetween, localDay } from "./dates";
 import type { DayState } from "./storage";
-import type { Track } from "./schema";
+import type { DayTrack, Track } from "./schema";
 
 /** The follow-up shows on a later calendar day than the "Use it" tap, until answered or dropped. */
 export function followUpDue(s: DayState, now: Date): boolean {
@@ -23,7 +23,7 @@ export type UseRecord = {
   id: string;
   dayId: string;
   skill: string;
-  track: Track;
+  track: DayTrack;
   at: string;
   outcome: Outcome;
   whatHappened: string;
