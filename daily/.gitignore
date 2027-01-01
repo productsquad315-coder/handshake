@@ -1,0 +1,11 @@
+# This repository is public. Note files stay on your machine unless you decide otherwise.
+notes/books/*
+notes/courses/*
+notes/conversations/*
+notes/ideas/*
+!notes/*/.gitkeep
+node_modules/
+.next/
+out/
+test-results/
+playwright-report/
