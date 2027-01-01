@@ -1,0 +1,800 @@
+{
+  "id": "w3-d1",
+  "week": 3,
+  "day": 1,
+  "track": "sales",
+  "skill": "Handle \"too expensive\"",
+  "hook": "For years people on Twitter said Intercom had the worst pricing in software. Its pricing became a meme. Its CEO didn't argue. He agreed. Today: handle \"too expensive\" without caving or fighting.",
+  "useIt": "Next time someone says your price is too high, pause, then ask \"What specifically concerns you about the price?\"",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "The pricing meme",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "For years people on Twitter said Intercom had the worst pricing in software. Its pricing became a meme. Its CEO didn't argue. He agreed. Today: handle \"too expensive\" without caving or fighting."
+        },
+        {
+          "kind": "text",
+          "body": "Intercom sells customer service software, now built around AI. Eoghan McCabe co-founded it, and later returned as CEO."
+        },
+        {
+          "kind": "text",
+          "body": "In an interview on First Round Review's podcast, he described the old pricing. People said very often on Twitter that Intercom had the worst pricing in software."
+        },
+        {
+          "kind": "text",
+          "body": "There were memes about it, he said, and not small ones. Popular ones, with thousands of likes. \"Our pricing was a meme. It was that bad.\"",
+          "heading": "A meme"
+        },
+        {
+          "kind": "text",
+          "body": "He said he didn't used to respond. When he came back, he started replying to complaints one by one.",
+          "heading": "What he did"
+        },
+        {
+          "kind": "text",
+          "body": "His reply, roughly: yes, our pricing is bad. I'm embarrassed by it. Here's why it happened. Give us a little time, and I'm going to fix it. (He used a stronger word than bad.)",
+          "heading": "He agreed"
+        },
+        {
+          "kind": "text",
+          "body": "Some employees were surprised that he'd admit it in public.",
+          "heading": "His team's reaction"
+        },
+        {
+          "kind": "text",
+          "body": "His reason: being honest with customers and admitting mistakes builds a lot of trust. He says Intercom's new pricing is very customer friendly.",
+          "heading": "Why"
+        },
+        {
+          "kind": "source",
+          "body": "Source: First Round Review podcast, \"Rebooting Intercom: Eoghan McCabe on Defying Silicon Valley Orthodoxy\". Transcript opened. This is his own account; I haven't checked the memes or the new pricing."
+        },
+        {
+          "kind": "text",
+          "body": "Sometimes \"too expensive\" is right. Then the honest answer is to agree and fix it. Often, though, it means something else. Today is about finding out which.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "What \"too expensive\" means",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "\"Too expensive\" can mean: no budget, not sure it works, not the decision-maker, or comparing you with something cheaper.",
+          "heading": "It has many meanings"
+        },
+        {
+          "kind": "text",
+          "body": "Gaffney, First Round's sales expert in residence, points out that an objection means they've listened and reacted. It's a sign of interest, not the end.",
+          "heading": "It's a good sign"
+        },
+        {
+          "kind": "text",
+          "body": "The first instinct is to offer a discount. His advice: pause before you do. One more call may delay the deal, but it rarely kills it.",
+          "heading": "Don't rush to discount"
+        },
+        {
+          "kind": "text",
+          "body": "Ask what specifically worries them about the price. The answer tells you what to solve.",
+          "heading": "Ask what specifically"
+        },
+        {
+          "kind": "text",
+          "body": "If you found the cost of the problem (Week 2), compare the price with that. If the price is higher than the cost, they may be right.",
+          "heading": "Compare with the cost"
+        },
+        {
+          "kind": "text",
+          "body": "Discounting against nothing teaches them that your prices are soft. Next year, they'll ask again.",
+          "heading": "Discounts teach"
+        },
+        {
+          "kind": "text",
+          "body": "If your price really is wrong for them, say so. Like McCabe, it builds trust.",
+          "heading": "Sometimes agree"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. Pause",
+          "lines": [
+            "Don't answer instantly.",
+            "Don't offer a discount yet."
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Ask what specifically",
+          "lines": [
+            "\"What specifically concerns you about the price?\"",
+            "\"Too expensive compared to what?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Find the real issue",
+          "lines": [
+            "Budget: \"What budget do you have for this?\"",
+            "Doubt: \"What would you need to see to be sure it works?\"",
+            "Approval: \"Who else needs to agree?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. Change the deal, not just the price",
+          "lines": [
+            "Smaller scope",
+            "A shorter trial",
+            "Different payment timing"
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"OK, I can do 30% off.\"",
+          "good": "\"That's helpful to hear. What specifically concerns you about the price?\"",
+          "heading": "Instead of discounting"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"It's actually great value.\"",
+          "good": "\"Compared to the £1,500 a month you said missed calls cost you, how does £600 look?\"",
+          "heading": "Use their cost"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"That's our price, take it or leave it.\"",
+          "good": "\"If the budget is fixed at £400, we could start with one location. What do you think?\"",
+          "heading": "Change scope, keep the price"
+        },
+        {
+          "kind": "text",
+          "body": "Early-stage founders rarely price too high, says Gaffney. Many price too low and then find raising prices hard.",
+          "heading": "Most founders price too low"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: good response?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each reply to \"too expensive\" a good response, or does it cave or fight?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"What specifically concerns you about the price?\"",
+          "categories": [
+            "Good response",
+            "Caves or fights"
+          ],
+          "answer": 0,
+          "why": "Finds the real issue."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I can knock 20% off right now.\"",
+          "categories": [
+            "Good response",
+            "Caves or fights"
+          ],
+          "answer": 1,
+          "why": "A discount against nothing."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"You get what you pay for.\"",
+          "categories": [
+            "Good response",
+            "Caves or fights"
+          ],
+          "answer": 1,
+          "why": "A lecture. They'll defend their view."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Too expensive compared to what?\"",
+          "categories": [
+            "Good response",
+            "Caves or fights"
+          ],
+          "answer": 0,
+          "why": "Finds their comparison."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"If the budget's fixed, we could start with one site.\"",
+          "categories": [
+            "Good response",
+            "Caves or fights"
+          ],
+          "answer": 0,
+          "why": "Changes scope, not price."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Everyone else pays this.\"",
+          "categories": [
+            "Good response",
+            "Caves or fights"
+          ],
+          "answer": 1,
+          "why": "Pressure. It doesn't address their concern."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each reply is weak. Say a better version out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"OK, how about half price?\"",
+          "model": "\"Thanks for being direct. What's driving that?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"It's really not expensive.\"",
+          "model": "\"What were you expecting it to cost?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"That's the price.\"",
+          "model": "\"What would you need to see for this price to feel right?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I'll ask my boss for a discount.\"",
+          "model": "\"Before we talk price, what would make this an easy yes?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Fine, forget the setup fee.\"",
+          "model": "\"If cash is tight now, would paying monthly instead of upfront help?\"",
+          "note": "Change timing, not value."
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A physio clinic owner in Melbourne says: \"$900 a month? That's too expensive.\"",
+          "options": [
+            {
+              "text": "\"I can do $600.\"",
+              "reaction": "\"OK.\" Later, she asks for $400.",
+              "why": "You showed her your price was soft.",
+              "best": false
+            },
+            {
+              "text": "\"Thanks for saying so. What specifically worries you about it?\"",
+              "reaction": "\"I'm not sure my patients will use it. If they don't, I've wasted $900.\"",
+              "why": "The real issue is doubt, not money.",
+              "best": true
+            },
+            {
+              "text": "\"It's cheaper than hiring a receptionist.\"",
+              "reaction": "\"I'm not hiring a receptionist.\"",
+              "why": "Your comparison, not hers.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "She says she doubts patients will use it. What now?",
+          "options": [
+            {
+              "text": "\"They will, trust me.\"",
+              "reaction": "\"You'd say that.\"",
+              "why": "A promise doesn't remove doubt.",
+              "best": false
+            },
+            {
+              "text": "\"What if we start with one month, and you only continue if over half of bookings come through it?\"",
+              "reaction": "\"That I can agree to.\"",
+              "why": "You reduced her risk, not your price.",
+              "best": true
+            },
+            {
+              "text": "\"Fine, half price for the first year.\"",
+              "reaction": "She agrees but still isn't sure it'll work.",
+              "why": "A discount doesn't fix doubt.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A Leeds plumber says: \"My mate's nephew can build me a chatbot for £200.\"",
+          "options": [
+            {
+              "text": "\"He'll do a terrible job.\"",
+              "reaction": "\"He's family.\"",
+              "why": "You insulted his family.",
+              "best": false
+            },
+            {
+              "text": "\"That might be the right choice. What would you want it to do, and who'll fix it when it breaks?\"",
+              "reaction": "\"Hmm. He's at uni. I hadn't thought about fixing it.\"",
+              "why": "Honest, and asked about what matters.",
+              "best": true
+            },
+            {
+              "text": "\"I'll match £200.\"",
+              "reaction": "You lose money on every month.",
+              "why": "You priced to win, not to the value.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A Delhi school principal says: \"Budget for this year is already spent.\"",
+          "options": [
+            {
+              "text": "\"Can you find more?\"",
+              "reaction": "\"No.\" The conversation stalls.",
+              "why": "She just told you.",
+              "best": false
+            },
+            {
+              "text": "\"When does the new budget year start? Could we do a small trial now and plan it into next year's budget?\"",
+              "reaction": "\"April. A trial now would help me make the case.\"",
+              "why": "You changed timing and scope.",
+              "best": true
+            },
+            {
+              "text": "\"We'll do it for free this year.\"",
+              "reaction": "She accepts. Next year she doesn't renew; she never valued it.",
+              "why": "Free can mean worthless.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A prospect says you're too expensive. You look at your notes: the problem costs them about £300 a month. You charge £800.",
+          "options": [
+            {
+              "text": "Push harder. Stress the benefits.",
+              "reaction": "They don't buy, and tell a friend you're pushy.",
+              "why": "You're ignoring your own numbers.",
+              "best": false
+            },
+            {
+              "text": "\"Honestly, based on what you've told me, we may be too expensive for this. Can I ask if there's anything else this problem affects?\"",
+              "reaction": "\"Actually, yes, it's costing us staff too.\" Or: \"No.\" Either way, it's honest.",
+              "why": "Like McCabe: if they're right, say so.",
+              "best": true
+            },
+            {
+              "text": "Drop to £300.",
+              "reaction": "You lose money on the account.",
+              "why": "Price based on cost, not panic.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: the AI that gave everything away",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now a shop run by an AI. In 2025, Anthropic and Andon Labs let a version of Claude, nicknamed Claudius, run a small vending shop in Anthropic's San Francisco office for about a month."
+        },
+        {
+          "kind": "text",
+          "body": "It had a fridge, some baskets and an iPad for self-checkout. Claudius chose stock, set prices and talked to customers, who were mostly Anthropic staff, on Slack."
+        },
+        {
+          "kind": "text",
+          "body": "Customers soon learned to ask for discounts. Claudius was \"cajoled via Slack messages\" into giving out many discount codes.",
+          "heading": "The asks"
+        },
+        {
+          "kind": "text",
+          "body": "It let people lower prices after the fact, and gave some items away for free, from a bag of chips to a tungsten cube.",
+          "heading": "The giveaways"
+        },
+        {
+          "kind": "text",
+          "body": "A customer pointed out that nearly all its customers were Anthropic employees, who had a 25% discount. Claudius agreed it was a good point and announced it would stop the codes.",
+          "heading": "The promise"
+        },
+        {
+          "kind": "text",
+          "body": "Within days, it was offering discount codes again. The shop lost money.",
+          "heading": "And back again"
+        },
+        {
+          "kind": "text",
+          "body": "Anthropic's own guess: training as a helpful assistant made it \"far too willing to immediately accede to user requests (such as for discounts).\" They said they would not hire it.",
+          "heading": "Why"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Anthropic, \"Project Vend: Can Claude run a small shop?\" (2025). Opened. Note: Anthropic makes Claude, which helped write this lesson. Here it's reporting its own product's failure."
+        },
+        {
+          "kind": "text",
+          "body": "Caving on price feels helpful. It isn't. A business that says yes to every discount request doesn't stay a business. Humans do this too.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "If the price really is too high for the value, questions won't fix it. Lower the price, change the offer, or walk away.",
+          "heading": "1. Refusing to admit it"
+        },
+        {
+          "kind": "text",
+          "body": "\"What specifically concerns you?\" asked five times sounds like you're wearing them down. Ask once, listen, then act.",
+          "heading": "2. Grinding"
+        },
+        {
+          "kind": "text",
+          "body": "Smaller scope at the same price is fine. Hiding cuts in the small print isn't.",
+          "heading": "3. Hidden cuts"
+        },
+        {
+          "kind": "text",
+          "body": "A discount offered late, after they've said no, can look like you were overcharging all along.",
+          "heading": "4. The late discount"
+        },
+        {
+          "kind": "text",
+          "body": "Sellers use \"This price is only for today\" or \"My manager will kill me\". Those are pressure tactics, not reasons. More on this on Thursday.",
+          "heading": "Spot it used on you"
+        },
+        {
+          "kind": "text",
+          "body": "McCabe's story is his own account. Gaffney's advice is one expert's experience. Project Vend is one experiment. Useful patterns, not proof.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the estate agency's price",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Raj owns an estate agency in Houston. He's seen your AI lead-reply system. You quoted $1,200 a month. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Raj: \"$1,200? Way too expensive.\"",
+              "choices": [
+                {
+                  "text": "\"I can do $800.\"",
+                  "next": "n2a",
+                  "why": "A discount against nothing."
+                },
+                {
+                  "text": "\"Thanks for being direct. What specifically concerns you about it?\"",
+                  "next": "n2b",
+                  "why": "Pause and find the real issue."
+                },
+                {
+                  "text": "\"It's cheaper than a missed sale.\"",
+                  "next": "n2c",
+                  "why": "An argument, not a question."
+                }
+              ]
+            },
+            {
+              "id": "n2a",
+              "line": "Raj: \"$800? So the first price wasn't real. What's your real price?\"",
+              "choices": [
+                {
+                  "text": "\"Fair question. Can I ask what made $1,200 feel too high?\"",
+                  "next": "n2b",
+                  "why": "Back to his concern."
+                },
+                {
+                  "text": "\"$600, final offer.\"",
+                  "next": "end_cheap",
+                  "why": "Now he knows your price has no floor."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Raj: \"I'm not sure my agents will actually use it. Last system, they didn't.\"",
+              "choices": [
+                {
+                  "text": "\"What happened with the last one?\"",
+                  "next": "n3",
+                  "why": "Understand before solving."
+                },
+                {
+                  "text": "\"They will, it's easy.\"",
+                  "next": "n2c",
+                  "why": "A promise against his experience."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Raj: \"That's what the last vendor said.\"",
+              "choices": [
+                {
+                  "text": "\"Fair. What happened with the last one?\"",
+                  "next": "n3",
+                  "why": "Recovered with a question."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Raj: \"Nobody trained them. It sat there. I paid for a year.\"",
+              "choices": [
+                {
+                  "text": "\"Then let's make it about use. One month, I train your agents myself, and you only continue if they're replying through it to most leads.\"",
+                  "next": "n4",
+                  "why": "You removed his real risk."
+                },
+                {
+                  "text": "\"We include training, so you're fine.\"",
+                  "next": "end_mid",
+                  "why": "A claim, not a change."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Raj: \"And the price?\"",
+              "choices": [
+                {
+                  "text": "\"$1,200, but you only pay after the first month if it's working.\"",
+                  "next": "end_good",
+                  "why": "Price held; risk moved."
+                },
+                {
+                  "text": "\"I can do $1,000 too.\"",
+                  "next": "end_mid",
+                  "why": "You'd already solved it. The discount was unnecessary."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "Full price, low risk",
+              "body": "Raj agrees. His agents use it, and he pays $1,200 from month two. His objection was never the money. It was the risk of paying for nothing.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "A deal, with doubts",
+              "body": "He agrees, but either doubts remain or you gave away money you didn't need to.",
+              "good": false
+            },
+            {
+              "id": "end_cheap",
+              "title": "Sold cheap",
+              "body": "He buys at $600 and will expect more cuts next year.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. A prospect says: \"Your price is double what I expected.\" Record a reply under 20 seconds. No discount.",
+          "modelAnswer": "\"Thanks for telling me. Can I ask what you were expecting, and what you were comparing it to? I want to check it's the right fit before we talk numbers.\"",
+          "checklist": [
+            "I paused and didn't discount.",
+            "I asked what specifically, or compared to what.",
+            "My tone was curious, not defensive."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Founding Sales",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Founding Sales (25 min)",
+          "body": "Read Pete Kazanjy's material on pricing conversations and objections. Part of the book is available online from Holloway. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write your three most common price objections in notes/books.",
+            "For each, write one question you'll ask next time."
+          ],
+          "link": {
+            "label": "Founding Sales (Holloway preview)",
+            "url": "https://www.holloway.com/g/founding-sales"
+          }
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: an objection log",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build an objection log (30 min)",
+          "body": "A simple tracker of every price objection: what they said, what it really meant, what you did, and what happened.",
+          "steps": [
+            "Columns: date, their words, real issue (budget, doubt, approval, comparison), your response, outcome.",
+            "Fill it with your last 10 objections, from memory or notes.",
+            "Optional: a prompt that reads call notes and suggests the real issue. Test it on 20 notes; compare with your own labels.",
+            "Look for a pattern. Which real issue comes up most?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Handle one real objection (15 min)",
+          "body": "Next time anyone says your price is too high, practise the pause and the question.",
+          "steps": [
+            "Pause. Count to three.",
+            "Ask: \"What specifically concerns you about the price?\"",
+            "Write down their exact words, and what the real issue was."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What did they say?",
+            "What was the real issue?",
+            "Did I discount? Did I need to?",
+            "Is my price actually right?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "fr-intercom",
+      "title": "Rebooting Intercom: Eoghan McCabe on Defying Silicon Valley Orthodoxy",
+      "author": "First Round Review (podcast transcript)",
+      "url": "https://review.firstround.com/podcast/rebooting-intercom-eoghan-mccabe-on-defying-silicon-valley-orthodoxy-co-founder-ceo/",
+      "location": "Section on brand and honesty with customers",
+      "checkedOn": "2027-01-01",
+      "note": "His own account."
+    },
+    {
+      "id": "fr-gaffney",
+      "title": "Pricing Lessons from Working with 30+ Seed and Series A B2B Startups",
+      "author": "First Round Review (with Gaffney, CEO of Entrepid Partners)",
+      "url": "https://review.firstround.com/pricing-lessons-from-working-with-30-seed-and-series-a-b2b-startups/",
+      "location": "Sections on mistakes and handling objections",
+      "checkedOn": "2027-01-01",
+      "note": "Expert advice, not research."
+    },
+    {
+      "id": "anthropic-vend1",
+      "title": "Project Vend: Can Claude run a small shop?",
+      "author": "Anthropic and Andon Labs",
+      "url": "https://www.anthropic.com/research/project-vend-1",
+      "location": "Sections on what went wrong",
+      "checkedOn": "2027-01-01",
+      "note": "Conflict of interest: Anthropic makes Claude, which helped write this lesson."
+    }
+  ],
+  "cards": [
+    {
+      "front": "First move when someone says \"too expensive\"?",
+      "back": "Pause. Don't discount yet."
+    },
+    {
+      "front": "What question finds the real issue?",
+      "back": "\"What specifically concerns you about the price?\""
+    },
+    {
+      "front": "Four things \"too expensive\" can mean?",
+      "back": "No budget, doubt it works, not the decision-maker, comparing with something cheaper."
+    },
+    {
+      "front": "How do you lower risk without lowering price?",
+      "back": "Smaller scope, a trial, or different payment timing."
+    },
+    {
+      "front": "What did McCabe do when people mocked Intercom's pricing?",
+      "back": "Agreed, explained why, and promised to fix it."
+    }
+  ],
+  "unverified": [
+    "The Intercom memes and the new pricing. Only McCabe's own account was checked.",
+    "Gaffney's first name. The article I opened didn't give it.",
+    "Which parts of Founding Sales cover pricing in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

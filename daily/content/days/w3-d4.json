@@ -1,0 +1,789 @@
+{
+  "id": "w3-d4",
+  "week": 3,
+  "day": 4,
+  "track": "street",
+  "skill": "Spot false urgency and empty reasons",
+  "hook": "\"3 other people are looking at this hotel.\" A UK regulator found booking sites used lines like this without saying those people might want different dates. Today: spot false urgency and empty reasons.",
+  "useIt": "The next time someone says \"today only\" or \"because…\", ask yourself: what happens if I wait a week? What's the actual reason?",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "The hotel booking sites",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "\"3 other people are looking at this hotel.\" A UK regulator found booking sites used lines like this without saying those people might want different dates. Today: spot false urgency and empty reasons."
+        },
+        {
+          "kind": "text",
+          "body": "In 2018, the UK's Competition and Markets Authority, the CMA, took enforcement action against six of the biggest hotel booking sites: Expedia, Booking.com, Agoda, Hotels.com, ebookers and trivago."
+        },
+        {
+          "kind": "text",
+          "body": "Its concerns: pressure selling, misleading discount claims, rankings affected by commission, and hidden charges.",
+          "heading": "The concerns"
+        },
+        {
+          "kind": "text",
+          "body": "On pressure: sites gave a false impression of how popular or available a hotel was, rushing people into booking.",
+          "heading": "Pressure"
+        },
+        {
+          "kind": "text",
+          "body": "When a site said others were looking at the same hotel, it didn't make clear those people might be searching for different dates.",
+          "heading": "\"Others are looking\""
+        },
+        {
+          "kind": "text",
+          "body": "The CMA also saw some sites placing sold-out hotels in search results, to push people to book faster.",
+          "heading": "Sold-out hotels"
+        },
+        {
+          "kind": "text",
+          "body": "On discounts: some compared a weekend price with a weekday price, or a luxury suite with a standard room. The \"saving\" wasn't real.",
+          "heading": "Fake savings"
+        },
+        {
+          "kind": "text",
+          "body": "On 6 February 2019, the CMA announced that all six had agreed to change. Not every firm did every practice, but all signed up to the same principles.",
+          "heading": "The outcome"
+        },
+        {
+          "kind": "text",
+          "body": "The CMA's chairman, Andrew Tyrie, called the practices \"wholly unacceptable\"."
+        },
+        {
+          "kind": "source",
+          "body": "Source: CMA press release, \"Hotel booking sites to make major changes after CMA probe\", GOV.UK, 6 February 2019. Opened."
+        },
+        {
+          "kind": "text",
+          "body": "Urgency changes how you decide. You compare less and ask fewer questions. That's why it's used, and why you should notice it.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "How false urgency works",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Urgency can be real: a supplier really does close on Friday. False urgency is invented to stop you thinking.",
+          "heading": "Real or invented"
+        },
+        {
+          "kind": "text",
+          "body": "Common forms: countdown timers, \"only 2 left\", \"price goes up tomorrow\", \"another buyer is interested\".",
+          "heading": "Common forms"
+        },
+        {
+          "kind": "text",
+          "body": "Test: what happens if I wait a week? If the answer is \"nothing much\", the urgency is false.",
+          "heading": "The wait test"
+        },
+        {
+          "kind": "text",
+          "body": "Empty reasons work too. A request with a \"because\" can feel more reasonable, even if the reason adds nothing.",
+          "heading": "Empty reasons"
+        },
+        {
+          "kind": "text",
+          "body": "A 1978 study by Langer, Blank and Chanowitz is often cited for this. I couldn't open the paper, so I won't quote its numbers.",
+          "heading": "The evidence, honestly"
+        },
+        {
+          "kind": "text",
+          "body": "When you sell, don't use false urgency. If buyers discover it, they stop trusting every deadline you give.",
+          "heading": "Don't use it"
+        },
+        {
+          "kind": "text",
+          "body": "Real urgency, stated honestly, is fine: \"Our next onboarding slot is in March. After that it's May.\" If it's true.",
+          "heading": "Honest deadlines are fine"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. Notice the push",
+          "lines": [
+            "A deadline you didn't ask for",
+            "\"Others are interested\"",
+            "A discount that expires soon"
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Slow down on purpose",
+          "lines": [
+            "\"I don't decide on the same day. I'll come back to you Thursday.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Ask what happens if you wait",
+          "lines": [
+            "\"What happens if we sign next month instead?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. Ask for the real reason",
+          "lines": [
+            "\"What's driving the deadline?\"",
+            "\"Why this price, specifically?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "5. Check the comparison",
+          "lines": [
+            "\"Discount from what price? Who paid that price?\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"OK, I'll sign today so I don't lose the discount.\"",
+          "good": "\"What happens to the price if I sign next week?\"",
+          "heading": "When a seller pushes you"
+        },
+        {
+          "kind": "swap",
+          "bad": "(To a client) \"This offer ends Friday!\" (It doesn't.)",
+          "good": "\"We can start on the 1st if you confirm by the 20th. After that, the next slot is the 15th.\"",
+          "heading": "When you sell: real deadlines only"
+        },
+        {
+          "kind": "text",
+          "body": "If the reason for a deadline is good, it will survive a question. If it collapses, you've learned something.",
+          "heading": "Good reasons survive questions"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: real or pressure?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each line a real reason, or pressure or an empty reason?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Prices go up tomorrow!\" (They've said this every day for a month.)",
+          "categories": [
+            "Real reason",
+            "Pressure or empty"
+          ],
+          "answer": 1,
+          "why": "A deadline that never arrives."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Our developer starts a new project on the 1st, so we need a decision by the 25th to start this month.\"",
+          "categories": [
+            "Real reason",
+            "Pressure or empty"
+          ],
+          "answer": 0,
+          "why": "A specific, checkable reason."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Only 2 seats left at this price!\"",
+          "categories": [
+            "Real reason",
+            "Pressure or empty"
+          ],
+          "answer": 1,
+          "why": "Unless you can check it, treat it as pressure."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"We need it by Friday because the board meets Monday.\"",
+          "categories": [
+            "Real reason",
+            "Pressure or empty"
+          ],
+          "answer": 0,
+          "why": "A real constraint, with a reason."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"You should decide now because it's important.\"",
+          "categories": [
+            "Real reason",
+            "Pressure or empty"
+          ],
+          "answer": 1,
+          "why": "A \"because\" that adds nothing."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Another client is interested in this slot.\"",
+          "categories": [
+            "Real reason",
+            "Pressure or empty"
+          ],
+          "answer": 1,
+          "why": "Maybe. It's unverifiable, and designed to rush you."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each line is pressure. Say an honest version, or a good reply, out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "(You, selling) \"This price is only for today!\"",
+          "model": "\"This is our price. If you'd like time, that's fine.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "(You, selling) \"Lots of clinics are signing up this week.\"",
+          "model": "\"Three clinics signed this month. Happy to introduce you to one.\"",
+          "note": "Only if true."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "(You, buying) \"OK, I'll sign now.\"",
+          "model": "\"I'll decide by Thursday. What changes if I wait until then?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "(You, buying) \"Fine, if everyone's doing it.\"",
+          "model": "\"Which companies like mine? Can I speak to one?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "(You, selling) \"Act now before it's too late!\"",
+          "model": "\"Our next start date is 1 March. After that, it's May.\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A software vendor tells you: \"If you sign today, you get 40% off. Tomorrow it's full price.\"",
+          "options": [
+            {
+              "text": "Sign today.",
+              "reaction": "Next quarter, you see the same \"today only\" offer on their website.",
+              "why": "The deadline was fake.",
+              "best": false
+            },
+            {
+              "text": "\"What happens if I sign next week?\"",
+              "reaction": "\"Well… I could probably hold the price until Friday.\"",
+              "why": "The deadline bent as soon as you tested it.",
+              "best": true
+            },
+            {
+              "text": "\"You're manipulating me.\"",
+              "reaction": "\"I'm just telling you the offer.\" Awkward.",
+              "why": "Accusing doesn't help. Testing does.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A prospect asks why your AI setup has to start this month.",
+          "options": [
+            {
+              "text": "\"Prices are going up soon.\"",
+              "reaction": "\"When? By how much?\" You have no answer.",
+              "why": "An empty reason, exposed.",
+              "best": false
+            },
+            {
+              "text": "\"It doesn't have to. If you start this month, you'll be live before your busy season in April. Next month is fine too, but tighter.\"",
+              "reaction": "\"That's helpful. Let's go for this month.\"",
+              "why": "A real reason, and no false pressure.",
+              "best": true
+            },
+            {
+              "text": "\"Lots of people want our slots.\"",
+              "reaction": "\"OK, then I'll wait until you're less busy.\"",
+              "why": "The pressure backfired.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "An investor emails: \"We need your answer by 5pm today. Other companies are waiting for this money.\"",
+          "options": [
+            {
+              "text": "Sign the term sheet at 4pm.",
+              "reaction": "Later, a founder friend says this investor says it to everyone.",
+              "why": "You were rushed on your biggest decision.",
+              "best": false
+            },
+            {
+              "text": "\"I want to take this seriously, so I need until Monday to speak to my lawyer. If that doesn't work, I understand.\"",
+              "reaction": "\"Monday is fine.\"",
+              "why": "You named a real need. The deadline moved.",
+              "best": true
+            },
+            {
+              "text": "Ignore the email.",
+              "reaction": "They withdraw.",
+              "why": "Silence isn't a strategy.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A Mumbai client pressures you: \"Our competitor will launch first unless you deliver in two weeks.\"",
+          "options": [
+            {
+              "text": "Agree to two weeks.",
+              "reaction": "You rush, skip testing, and the launch fails.",
+              "why": "Their urgency became your mistake.",
+              "best": false
+            },
+            {
+              "text": "\"What's the competitor launching, and when? Is being first the real goal, or being good?\"",
+              "reaction": "\"Honestly, I don't know their date. I'm just nervous.\"",
+              "why": "The urgency was a feeling, not a fact.",
+              "best": true
+            },
+            {
+              "text": "\"That's not my problem.\"",
+              "reaction": "The client feels dismissed.",
+              "why": "True, but unhelpful.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A conference organiser says: \"We're offering you a speaking slot. You just need to pay £3,000 by tonight, because demand is huge.\"",
+          "options": [
+            {
+              "text": "Pay, so you don't miss it.",
+              "reaction": "You arrive to find a small room and 12 people.",
+              "why": "\"Because demand is huge\" was an empty reason.",
+              "best": false
+            },
+            {
+              "text": "\"Thanks. Can you send me last year's audience numbers and two past speakers I can contact?\"",
+              "reaction": "They stop replying.",
+              "why": "Asking for evidence revealed the pressure.",
+              "best": true
+            },
+            {
+              "text": "\"Can I pay half?\"",
+              "reaction": "\"Sure, by tonight.\"",
+              "why": "You negotiated the price and accepted the pressure.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: the mattress that was always on sale",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now a mattress company. In November 2022, the CMA opened an investigation into Emma Sleep's online sales practices."
+        },
+        {
+          "kind": "text",
+          "body": "Its website showed \"was/now\" prices: a higher old price and a lower sale price. It also used countdown clocks."
+        },
+        {
+          "kind": "text",
+          "body": "The CMA found that only a small fraction of Emma's products were actually sold at the \"full\" price. So the discount wasn't a real saving.",
+          "heading": "The discount"
+        },
+        {
+          "kind": "text",
+          "body": "And when an Emma \"sale\" ended, it was quickly replaced by another, sometimes within 24 hours. The clocks could make people think the discount would end soon.",
+          "heading": "The clock"
+        },
+        {
+          "kind": "text",
+          "body": "The case went to court. In May 2026, the High Court confirmed a settlement: Emma admitted breaking consumer law with misleading countdown timers, and false \"high demand\" and \"discount\" claims.",
+          "heading": "The outcome"
+        },
+        {
+          "kind": "text",
+          "body": "Emma gave binding undertakings to stop. It can't run \"limited time\" deals if similar deals continue after the deadline. A separate question about its was/now pricing was set for trial in June 2026.",
+          "heading": "What changed"
+        },
+        {
+          "kind": "text",
+          "body": "The CMA's Hayley Fletcher: \"using fake countdown clocks or misleading 'discounts' to push people into spending is illegal.\""
+        },
+        {
+          "kind": "source",
+          "body": "Source: CMA press releases, \"CMA calls on Emma Sleep to change its online sales practices\" (7 July 2023) and \"Court endorses CMA action as Emma Sleep agrees to change sales practices\" (28 May 2026). Both opened."
+        },
+        {
+          "kind": "text",
+          "body": "Hotels and mattresses, four years apart: the same tricks. Learn them once, and you'll see them in B2B deals too.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Some deadlines are real. Treating every deadline as fake means you'll miss genuine ones. Test, don't dismiss.",
+          "heading": "1. Cynicism"
+        },
+        {
+          "kind": "text",
+          "body": "Slowing down is good. Stalling forever is its own problem. Set your own date, and keep it.",
+          "heading": "2. Never deciding"
+        },
+        {
+          "kind": "text",
+          "body": "\"I think you're pressuring me\" can be fair, but it puts people on the defensive. \"What happens if I wait?\" usually works better.",
+          "heading": "3. Accusing"
+        },
+        {
+          "kind": "text",
+          "body": "Founders often use false urgency without meaning to: \"we're almost full\". If it's not true, stop.",
+          "heading": "4. Doing it yourself"
+        },
+        {
+          "kind": "text",
+          "body": "The most common B2B forms: end-of-quarter discounts, \"my manager only approved this today\", \"another buyer\". Ask for the reason, then test it.",
+          "heading": "Spot it used on you"
+        },
+        {
+          "kind": "text",
+          "body": "The CMA cases are official findings about specific firms. The Langer study is widely cited but I couldn't check it. Treat the \"empty reason\" effect as plausible, not proven.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the pushy vendor",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. You're buying a call-recording tool for your agency. The salesperson, Kevin, is pushing hard. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Kevin: \"Great news, I can give you 35% off, but only if you sign before the end of today.\"",
+              "choices": [
+                {
+                  "text": "\"Great, send it over.\"",
+                  "next": "end_rushed",
+                  "why": "You accepted the pressure without testing it."
+                },
+                {
+                  "text": "\"Thanks. What happens if I sign next Wednesday instead?\"",
+                  "next": "n2",
+                  "why": "The wait test."
+                },
+                {
+                  "text": "\"That's a pressure tactic.\"",
+                  "next": "n2c",
+                  "why": "True, maybe, but it starts a fight."
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "line": "Kevin: \"Well, it's end of quarter. My manager approved this today.\"",
+              "choices": [
+                {
+                  "text": "\"I understand. I don't make decisions the same day. If the price can be held until Wednesday, I'll decide by then.\"",
+                  "next": "n3",
+                  "why": "Your own clear deadline."
+                },
+                {
+                  "text": "\"Oh, OK, I don't want to get you in trouble.\"",
+                  "next": "end_rushed",
+                  "why": "An empty reason worked on you."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Kevin: \"I'm just trying to help you save money.\"",
+              "choices": [
+                {
+                  "text": "\"I appreciate it. What happens if I decide next Wednesday?\"",
+                  "next": "n2",
+                  "why": "Recovered with the wait test."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Kevin: \"Let me check… OK, I can hold it until Wednesday.\"",
+              "choices": [
+                {
+                  "text": "Use the time to compare two other tools and check the contract.",
+                  "next": "n4",
+                  "why": "You used the time."
+                },
+                {
+                  "text": "Forget about it until Wednesday afternoon.",
+                  "next": "end_mid",
+                  "why": "You won time, then wasted it."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "You find a cheaper tool that does what you need. Kevin calls: \"Ready to sign?\"",
+              "choices": [
+                {
+                  "text": "\"Thanks for holding the price. We've chosen another tool that fits better. I appreciate your help.\"",
+                  "next": "end_good",
+                  "why": "A clear, polite no."
+                },
+                {
+                  "text": "\"Can you match their price?\"",
+                  "next": "end_good2",
+                  "why": "Fair, now that you have a real comparison."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "The right tool",
+              "body": "You chose on facts, not pressure. You saved money and kept a good relationship with Kevin.",
+              "good": true
+            },
+            {
+              "id": "end_good2",
+              "title": "A real negotiation",
+              "body": "Kevin matches the price. Now you're negotiating with evidence, not deadlines.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "Rushed anyway",
+              "body": "You sign on Wednesday without comparing. The pressure just moved.",
+              "good": false
+            },
+            {
+              "id": "end_rushed",
+              "title": "Signed in a hurry",
+              "body": "You sign today. Next quarter, you get the same \"today only\" email.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. A supplier says: \"This price is only valid until midnight.\" Record a calm reply under 15 seconds.",
+          "modelAnswer": "\"Thanks. I don't make decisions on the same day. What happens to the price if I confirm by Friday?\"",
+          "checklist": [
+            "I didn't agree to the deadline.",
+            "I asked what happens if I wait.",
+            "I stayed polite."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Influence",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Influence (25 min)",
+          "body": "Read Robert Cialdini's part on scarcity: why things seem more valuable when they seem to be running out, and how to defend against it. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write in notes/books two times scarcity was used on you.",
+            "Note which claims in the book you'd want to check."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a pressure detector",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a pressure detector (30 min)",
+          "body": "A prompt that reads a sales email and flags false urgency and empty reasons, with a suggested question to ask back.",
+          "steps": [
+            "Collect 20 real sales emails you've received, names removed.",
+            "Label each yourself: pressure or not, and which kind.",
+            "Write a prompt that flags pressure and suggests one question.",
+            "Run all 20. Count where it agrees with you.",
+            "Check it doesn't flag honest deadlines as false."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Test one deadline (15 min)",
+          "body": "Next time you face a deadline, as buyer or seller, test it. Also check your own sales materials for false urgency.",
+          "steps": [
+            "Ask: \"What happens if we wait a week?\"",
+            "Note the answer.",
+            "Search your own emails and website for \"today only\", \"limited\", \"hurry\". Remove any that aren't true."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What deadline did I test?",
+            "Was it real?",
+            "Did I find false urgency in my own materials?",
+            "What will I say next time I'm rushed?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cma-hotels",
+      "title": "Hotel booking sites to make major changes after CMA probe",
+      "author": "Competition and Markets Authority",
+      "url": "https://www.gov.uk/government/news/hotel-booking-sites-to-make-major-changes-after-cma-probe",
+      "location": "Full press release",
+      "checkedOn": "2027-01-01",
+      "note": "6 February 2019."
+    },
+    {
+      "id": "cma-emma-2023",
+      "title": "CMA calls on Emma Sleep to change its online sales practices",
+      "author": "Competition and Markets Authority",
+      "url": "https://www.gov.uk/government/news/cma-calls-on-emma-sleep-to-change-its-online-sales-practices",
+      "location": "Full press release",
+      "checkedOn": "2027-01-01",
+      "note": "7 July 2023."
+    },
+    {
+      "id": "cma-emma-2026",
+      "title": "Court endorses CMA action as Emma Sleep agrees to change sales practices",
+      "author": "Competition and Markets Authority",
+      "url": "https://www.gov.uk/government/news/court-endorses-cma-action-as-emma-sleep-agrees-to-change-sales-practices",
+      "location": "Full press release",
+      "checkedOn": "2027-01-01",
+      "note": "28 May 2026."
+    }
+  ],
+  "cards": [
+    {
+      "front": "What did booking sites not say when claiming others were looking at a hotel?",
+      "back": "That those people might be searching different dates."
+    },
+    {
+      "front": "The wait test?",
+      "back": "\"What happens if I wait a week?\" If nothing much, the urgency is false."
+    },
+    {
+      "front": "What did the CMA find about Emma Sleep's sales?",
+      "back": "When a sale ended, another often replaced it, sometimes within 24 hours."
+    },
+    {
+      "front": "What's an empty reason?",
+      "back": "A \"because\" that adds no real information."
+    },
+    {
+      "front": "When is urgency OK to use when selling?",
+      "back": "Only when it's true and you can say why."
+    }
+  ],
+  "unverified": [
+    "Langer, Blank and Chanowitz (1978). I couldn't open the paper; I don't quote its results.",
+    "The outcome of Emma Sleep's June 2026 trial on was/now pricing.",
+    "Which chapters of Influence to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

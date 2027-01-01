@@ -1,0 +1,789 @@
+{
+  "id": "w3-d5",
+  "week": 3,
+  "day": 5,
+  "track": "ai",
+  "skill": "Deploy, monitor and control cost",
+  "hook": "In March 2016, Microsoft put a chatbot called Tay on Twitter. It had been filtered and stress-tested. Within 24 hours a coordinated group found a weakness, and Microsoft took it offline. Today: deploy, monitor and control cost.",
+  "useIt": "For one AI system you run or plan, write down: the daily spending limit, who gets alerted, and how to switch it off.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "Tay's first day",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "In March 2016, Microsoft put a chatbot called Tay on Twitter. It had been filtered and stress-tested. Within 24 hours a coordinated group found a weakness, and Microsoft took it offline. Today: deploy, monitor and control cost."
+        },
+        {
+          "kind": "text",
+          "body": "Microsoft already ran a chatbot in China, XiaoIce, used by about 40 million people. It wanted to know if something similar would work in a very different culture."
+        },
+        {
+          "kind": "text",
+          "body": "Tay was built for 18- to 24-year-olds in the US, for entertainment. It launched on a Wednesday in March 2016.",
+          "heading": "The launch"
+        },
+        {
+          "kind": "text",
+          "body": "Microsoft says it planned and built a lot of filtering, ran extensive user studies with diverse groups, and stress-tested Tay under many conditions.",
+          "heading": "Prepared, it thought"
+        },
+        {
+          "kind": "text",
+          "body": "Once comfortable, the team opened it to a much bigger audience: Twitter.",
+          "heading": "Going big"
+        },
+        {
+          "kind": "text",
+          "body": "Within the first 24 hours, \"a coordinated attack by a subset of people exploited a vulnerability in Tay.\" Microsoft admitted \"a critical oversight for this specific attack.\"",
+          "heading": "The attack"
+        },
+        {
+          "kind": "text",
+          "body": "Tay \"tweeted wildly inappropriate and reprehensible words and images.\" Microsoft took it offline.",
+          "heading": "The result"
+        },
+        {
+          "kind": "text",
+          "body": "Peter Lee wrote for Microsoft: \"We take full responsibility for not seeing this possibility ahead of time.\"",
+          "heading": "The apology"
+        },
+        {
+          "kind": "text",
+          "body": "He added that AI systems learn from both positive and negative interactions, and that the company couldn't fully predict every human misuse without learning from mistakes.",
+          "heading": "The lesson they drew"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Peter Lee, \"Learning from Tay's introduction\", The Official Microsoft Blog, 25 March 2016. Opened. The post doesn't describe the exact vulnerability."
+        },
+        {
+          "kind": "text",
+          "body": "Testing before launch matters (Week 1). It isn't enough. Once real people use it, you need to watch it, limit it, and be able to switch it off fast.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "After launch",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Real users do things your tests didn't imagine. Some by accident, some on purpose.",
+          "heading": "Users surprise you"
+        },
+        {
+          "kind": "text",
+          "body": "Monitoring means seeing what it says and does, every day, especially at first. Read a sample of real conversations.",
+          "heading": "Watch it"
+        },
+        {
+          "kind": "text",
+          "body": "AI costs money per use. A loop, a bug or an attacker can run up a huge bill overnight. Security people call this \"denial of wallet\".",
+          "heading": "Cost can run away"
+        },
+        {
+          "kind": "text",
+          "body": "Set limits before launch: per user, per day, and a total budget. When a limit is hit, it should stop, not keep spending.",
+          "heading": "Limits before launch"
+        },
+        {
+          "kind": "text",
+          "body": "Have an off switch that anyone on the team can use, and practise using it. Tay's was needed within a day.",
+          "heading": "An off switch"
+        },
+        {
+          "kind": "text",
+          "body": "Start small: one client site, a few users, a short time. Widen it only when the numbers look right.",
+          "heading": "Start small"
+        },
+        {
+          "kind": "text",
+          "body": "Tell the client what you'll monitor, how often, and what happens if something goes wrong. That's part of the product.",
+          "heading": "Tell the client"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "Before launch",
+          "lines": [
+            "Daily spending cap, with an alert at 50%",
+            "Limit on message length and messages per user",
+            "An off switch, and who can use it"
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "First week",
+          "lines": [
+            "Read 20 real conversations a day",
+            "Check daily cost against your estimate",
+            "Note every failure, and add it to your test set"
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "Every week after",
+          "lines": [
+            "Review a sample of conversations",
+            "Check cost per conversation",
+            "Re-run the test set after any change"
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "Alerts",
+          "lines": [
+            "Cost spike: more than twice the normal daily spend",
+            "Error spike: many failed responses",
+            "Complaint from a user or the client"
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"We'll keep an eye on it.\"",
+          "good": "\"For the first week I'll read 20 conversations a day and send you a short note each Friday.\"",
+          "heading": "What to tell a client"
+        },
+        {
+          "kind": "swap",
+          "bad": "No spending limit.",
+          "good": "\"Hard cap of $30 a day. I get a text at $15.\"",
+          "heading": "Cost control"
+        },
+        {
+          "kind": "text",
+          "body": "Write down the off switch steps. In a crisis, nobody remembers how.",
+          "heading": "Write it down"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: good control or risky?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each choice a good control, or risky?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Launching to all 5,000 customers on day one.",
+          "categories": [
+            "Good control",
+            "Risky"
+          ],
+          "answer": 1,
+          "why": "Start smaller. Problems spread fast."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A daily spending cap that stops the system when reached.",
+          "categories": [
+            "Good control",
+            "Risky"
+          ],
+          "answer": 0,
+          "why": "Limits runaway cost."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Checking conversations only when a customer complains.",
+          "categories": [
+            "Good control",
+            "Risky"
+          ],
+          "answer": 1,
+          "why": "Most problems never get reported."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Limiting each user to 50 messages a day.",
+          "categories": [
+            "Good control",
+            "Risky"
+          ],
+          "answer": 0,
+          "why": "Stops one user, or an attacker, running up costs."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Only the developer knows how to switch it off.",
+          "categories": [
+            "Good control",
+            "Risky"
+          ],
+          "answer": 1,
+          "why": "What if they're asleep?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Re-running the test set after every prompt change.",
+          "categories": [
+            "Good control",
+            "Risky"
+          ],
+          "answer": 0,
+          "why": "Catches new breakage."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each plan is weak. Say a better version out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Let's launch to everyone and see.\"",
+          "model": "\"Let's launch to one branch for two weeks, then decide.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"The API is cheap, we don't need a limit.\"",
+          "model": "\"Set a daily cap and an alert at half of it.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"If something goes wrong, call me.\"",
+          "model": "\"If it goes wrong, anyone can switch it off here. Then call me.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"We'll monitor it.\"",
+          "model": "\"I'll read 20 conversations a day for the first week.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Costs should be fine.\"",
+          "model": "\"We estimated $2 a day. If it's over $4, I'm alerted.\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "You're launching an AI assistant for a chain of 12 gyms in Texas.",
+          "options": [
+            {
+              "text": "Launch at all 12 gyms on Monday.",
+              "reaction": "By Wednesday, a bug has confused members at all 12.",
+              "why": "One bug, twelve times.",
+              "best": false
+            },
+            {
+              "text": "Launch at one gym for two weeks. Read conversations daily. Then expand.",
+              "reaction": "You find two problems in week one and fix them before the other 11.",
+              "why": "Start small, watch closely.",
+              "best": true
+            },
+            {
+              "text": "Launch at all 12, with a disclaimer.",
+              "reaction": "Same bug, with a disclaimer.",
+              "why": "A disclaimer isn't monitoring.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your daily AI bill is usually $5. This morning it's $180.",
+          "options": [
+            {
+              "text": "Wait to see if it settles.",
+              "reaction": "By tonight it's $900.",
+              "why": "Waiting costs money.",
+              "best": false
+            },
+            {
+              "text": "Switch off or throttle the system, then find the cause.",
+              "reaction": "One user's script was sending thousands of messages. You add a per-user limit.",
+              "why": "Stop the bleeding first.",
+              "best": true
+            },
+            {
+              "text": "Upgrade to a bigger plan.",
+              "reaction": "Now you pay for the attack at a discount.",
+              "why": "More capacity isn't control.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A client in Delhi asks: \"How will we know if the bot is saying something wrong?\"",
+          "options": [
+            {
+              "text": "\"It won't.\"",
+              "reaction": "It does, in week two.",
+              "why": "An overclaim.",
+              "best": false
+            },
+            {
+              "text": "\"For the first month I'll review a sample of conversations every day, and send you a weekly report. You or your staff can flag any answer with one click.\"",
+              "reaction": "\"Good. I want to see the first report.\"",
+              "why": "A concrete monitoring plan.",
+              "best": true
+            },
+            {
+              "text": "\"Customers will tell you.\"",
+              "reaction": "Most customers just leave.",
+              "why": "Complaints are a small sample.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A user on your client's chatbot keeps trying to make it say rude things.",
+          "options": [
+            {
+              "text": "Ignore it. It's one user.",
+              "reaction": "They post screenshots online.",
+              "why": "Tay started with a group of users.",
+              "best": false
+            },
+            {
+              "text": "Check the logs for how they're trying. Add those messages to your test set, and tighten the rules.",
+              "reaction": "You block the approach and test it doesn't break normal answers.",
+              "why": "Learn from attacks, then test.",
+              "best": true
+            },
+            {
+              "text": "Shut the whole bot down permanently.",
+              "reaction": "The client loses a useful tool because of one user.",
+              "why": "Proportion matters. Block the user or the pattern first.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "You changed the prompt to make replies friendlier. Costs rose 40%.",
+          "options": [
+            {
+              "text": "Ignore it. Friendlier is better.",
+              "reaction": "Month-end bill shocks the client.",
+              "why": "You didn't check the trade-off.",
+              "best": false
+            },
+            {
+              "text": "Check why. Longer replies? Set a maximum reply length and compare quality.",
+              "reaction": "Replies stay friendly but shorter. Costs drop back.",
+              "why": "Every change has a cost. Measure it.",
+              "best": true
+            },
+            {
+              "text": "Switch to the cheapest model.",
+              "reaction": "Quality drops. Complaints rise.",
+              "why": "Cutting cost without checking quality.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: denial of wallet",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now the security view. OWASP, a non-profit that publishes security guidance, keeps a list of the top risks for applications built on large language models."
+        },
+        {
+          "kind": "text",
+          "body": "Number 10 in its 2025 list is \"Unbounded Consumption\": when an application lets users run excessive, uncontrolled requests.",
+          "heading": "The risk"
+        },
+        {
+          "kind": "text",
+          "body": "The results it lists: service outages, financial losses, theft of the model's behaviour, and slower service for everyone.",
+          "heading": "What can happen"
+        },
+        {
+          "kind": "text",
+          "body": "One example it names is \"Denial of Wallet\": attackers send a high volume of requests to exploit pay-per-use pricing, creating costs the provider can't sustain.",
+          "heading": "Denial of wallet"
+        },
+        {
+          "kind": "text",
+          "body": "Another: flooding the system with very long inputs, or inputs longer than it can handle, to use up resources.",
+          "heading": "Input floods"
+        },
+        {
+          "kind": "text",
+          "body": "Its advice includes: validate input size, rate-limit users, set quotas and timeouts, and monitor usage for unusual patterns.",
+          "heading": "The defences"
+        },
+        {
+          "kind": "text",
+          "body": "It also recommends graceful degradation: when overloaded, keep partial service running rather than failing completely.",
+          "heading": "Fail gently"
+        },
+        {
+          "kind": "source",
+          "body": "Source: OWASP Gen AI Security Project, \"LLM10:2025 Unbounded Consumption\". Opened."
+        },
+        {
+          "kind": "text",
+          "body": "Tay showed what people can make AI say. OWASP shows what they can make it cost. Both need limits set before launch, and someone watching after.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Limits that are too tight block real customers. Watch how often limits are hit, and by whom.",
+          "heading": "1. Limits too tight"
+        },
+        {
+          "kind": "text",
+          "body": "Reading conversations means reading customers' words. Tell the client, follow their privacy rules, and remove personal details where you can.",
+          "heading": "2. Monitoring and privacy"
+        },
+        {
+          "kind": "text",
+          "body": "Alerts that fire every day get ignored. Set them for things that truly need action.",
+          "heading": "3. Too many alerts"
+        },
+        {
+          "kind": "text",
+          "body": "Watching daily for a week, then never again. Problems appear when usage grows or models change.",
+          "heading": "4. Monitoring that stops"
+        },
+        {
+          "kind": "text",
+          "body": "\"Unlimited usage, fixed price!\" from an AI vendor. Ask: what happens when someone abuses it? Who pays?",
+          "heading": "Spot it used on you"
+        },
+        {
+          "kind": "text",
+          "body": "Tay's story is Microsoft's own account. OWASP's list is expert guidance, not research. Both are widely referenced.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: launch week",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Your AI receptionist for Grace's dental practice in Cardiff went live on Monday. It's Wednesday. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "You check the dashboard. Costs are three times your estimate.",
+              "choices": [
+                {
+                  "text": "Look at the conversations to find out why.",
+                  "next": "n2",
+                  "why": "Investigate first."
+                },
+                {
+                  "text": "It's probably fine. Check again next week.",
+                  "next": "n2b",
+                  "why": "Hoping isn't monitoring."
+                },
+                {
+                  "text": "Switch to a cheaper model straight away.",
+                  "next": "n2c",
+                  "why": "A fix before a diagnosis."
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "line": "Some replies are very long: it's reading the whole price list out every time someone asks about anything.",
+              "choices": [
+                {
+                  "text": "Limit reply length, tell it to answer only the question, and re-run your test set.",
+                  "next": "n3",
+                  "why": "Fix the cause, then test."
+                },
+                {
+                  "text": "Remove the price list from its documents.",
+                  "next": "n3b",
+                  "why": "Now it can't answer price questions."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Friday: the monthly budget is nearly gone. Grace's manager asks why her card was charged.",
+              "choices": [
+                {
+                  "text": "\"I'm sorry, I should have caught this on Wednesday. Here's what happened and what I've changed.\"",
+                  "next": "n3",
+                  "why": "Late but honest."
+                },
+                {
+                  "text": "\"AI is just expensive.\"",
+                  "next": "end_bad",
+                  "why": "An excuse, not an answer."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Costs drop, but the cheaper model gets appointment times wrong.",
+              "choices": [
+                {
+                  "text": "Switch back. Investigate the real cause.",
+                  "next": "n2",
+                  "why": "Recovered."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Costs are back to normal. Grace asks: \"How do I know this won't happen again?\"",
+              "choices": [
+                {
+                  "text": "\"There's now a daily cap, and I'm alerted at half. I'll read 20 conversations a day this week and send you a summary Friday.\"",
+                  "next": "end_good",
+                  "why": "Concrete controls, and a report."
+                },
+                {
+                  "text": "\"It won't.\"",
+                  "next": "end_mid",
+                  "why": "A promise without controls."
+                }
+              ]
+            },
+            {
+              "id": "n3b",
+              "line": "Patients ask about prices and get \"I don't know\".",
+              "choices": [
+                {
+                  "text": "Put the price list back, with a rule to quote only the price asked about.",
+                  "next": "n3",
+                  "why": "Fixed properly."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "Under control",
+              "body": "Grace gets a short Friday report. Costs stay on budget. She trusts the system because she can see it being watched.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "Fine, for now",
+              "body": "It's fixed, but with no cap or alerts, the next surprise is only a matter of time.",
+              "good": false
+            },
+            {
+              "id": "end_bad",
+              "title": "Trust dented",
+              "body": "Grace pays the bill but starts looking at other providers.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. A client asks: \"What happens after you launch it?\" Record a reply under 30 seconds.",
+          "modelAnswer": "\"For the first two weeks I watch it closely: I read real conversations every day and check the cost. There's a daily spending cap, and you or I can switch it off in one click. Each Friday you get a short report.\"",
+          "checklist": [
+            "I said what I'll monitor and how often.",
+            "I mentioned a cost limit.",
+            "I said how to switch it off."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Designing Machine Learning Systems",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Designing Machine Learning Systems (25 min)",
+          "body": "Read Chip Huyen's part on monitoring systems after deployment: why performance changes over time, and what to watch. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write in notes/books three things you'd monitor for a client's AI receptionist.",
+            "Note one idea about gradual rollout."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a launch checklist",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a launch checklist and cost guard (30 min)",
+          "body": "A reusable checklist for every client launch, plus a working spending limit.",
+          "steps": [
+            "Checklist: test set passed, daily cap set, alert set, off switch documented, first-week monitoring plan, client informed.",
+            "Set a real spending limit and alert on an API account you use.",
+            "Write a tiny script or spreadsheet that totals cost per day from your usage logs.",
+            "Simulate a spike with 20 test requests and check the alert fires.",
+            "Read OWASP LLM10 and add one defence to your checklist."
+          ],
+          "link": {
+            "label": "OWASP LLM10:2025 Unbounded Consumption",
+            "url": "https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/"
+          }
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Agree a launch plan (15 min)",
+          "body": "With a client or partner, agree what will be monitored after launch, the cost limit, and who can switch it off.",
+          "steps": [
+            "Share your checklist.",
+            "Ask: \"What would you want to be told about, and how fast?\"",
+            "Write down what you agreed."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What did we agree to monitor?",
+            "What's the spending cap and alert?",
+            "Who can switch it off?",
+            "What surprised them about running AI after launch?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ms-tay",
+      "title": "Learning from Tay's introduction",
+      "author": "Peter Lee, The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/",
+      "location": "Full post",
+      "checkedOn": "2027-01-01",
+      "note": "25 March 2016. Microsoft's own account."
+    },
+    {
+      "id": "owasp-llm10",
+      "title": "LLM10:2025 Unbounded Consumption",
+      "author": "OWASP Gen AI Security Project",
+      "url": "https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/",
+      "location": "Description, examples and mitigations",
+      "checkedOn": "2027-01-01",
+      "note": "Expert guidance."
+    }
+  ],
+  "cards": [
+    {
+      "front": "How long did Tay last before Microsoft took it offline?",
+      "back": "Under a day. A coordinated group exploited a weakness within 24 hours."
+    },
+    {
+      "front": "What is \"denial of wallet\"?",
+      "back": "Flooding a pay-per-use AI service with requests to run up costs."
+    },
+    {
+      "front": "Three controls to set before launch?",
+      "back": "A daily spending cap, per-user limits, and an off switch anyone can use."
+    },
+    {
+      "front": "What do you do in the first week after launch?",
+      "back": "Read about 20 real conversations a day and check daily cost."
+    },
+    {
+      "front": "Your AI bill jumps 30x overnight. First move?",
+      "back": "Stop or throttle it. Then find the cause."
+    }
+  ],
+  "unverified": [
+    "The exact vulnerability in Tay. Microsoft's post doesn't describe it.",
+    "\"20 conversations a day\" is a practical starting point, not a research finding.",
+    "Which chapters of Designing Machine Learning Systems to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

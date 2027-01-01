@@ -1,0 +1,379 @@
+{
+  "id": "w3-d7",
+  "week": 3,
+  "day": 7,
+  "kind": "review",
+  "track": "mixed",
+  "skill": "Review: weak spots and real conversations",
+  "hook": "Sunday review. Five skills this week, all about pressure: on price, in hard conversations, in feedback, in deadlines, and after launch. Today you find the weakest one and plan to practise it.",
+  "useIt": "Put the three planned conversations in your calendar now, each with the skill you'll practise.",
+  "sections": [
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "The week in five screens",
+      "minutes": 2,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Sunday review. Five skills this week, all about pressure: on price, in hard conversations, in feedback, in deadlines, and after launch. Today you find the weakest one and plan to practise it."
+        },
+        {
+          "kind": "text",
+          "body": "Pause. Ask what specifically. Find the real issue: budget, doubt, approval or comparison. Change the deal, not just the price. If they're right, agree, like McCabe.",
+          "heading": "1. Handle \"too expensive\""
+        },
+        {
+          "kind": "text",
+          "body": "Flight 173: hints didn't get through. Concern, fact, ask, in the first sentence. CUS: concerned, uncomfortable, safety issue.",
+          "heading": "2. Start a hard conversation"
+        },
+        {
+          "kind": "text",
+          "body": "Pixar's Braintrust had no power, so directors could listen. Thank them, ask for specifics, summarise, decide later, close the loop.",
+          "heading": "3. Receive tough feedback"
+        },
+        {
+          "kind": "text",
+          "body": "The hotel sites and the mattress sale that never ended. Ask: what happens if I wait a week? What's the real reason?",
+          "heading": "4. Spot false urgency"
+        },
+        {
+          "kind": "text",
+          "body": "Tay lasted less than a day. Start small, set a spending cap, watch real conversations, and have an off switch anyone can use.",
+          "heading": "5. Control after launch"
+        },
+        {
+          "kind": "text",
+          "body": "Go to the Review tab after this. Your memory cards from the week are waiting. Rate them honestly; the app brings the weak ones back sooner.",
+          "heading": "Then do your cards"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: which skill fits?",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. For each moment, which of this week's skills fits best?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A prospect says: \"Your competitor is half the price.\"",
+          "categories": [
+            "Handle \"too expensive\"",
+            "Start a hard conversation",
+            "Receive feedback",
+            "Spot false urgency",
+            "Control after launch"
+          ],
+          "answer": 0,
+          "why": "Find out what they're comparing, and what matters to them."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "You need to tell a client their project is a month late.",
+          "categories": [
+            "Handle \"too expensive\"",
+            "Start a hard conversation",
+            "Receive feedback",
+            "Spot false urgency",
+            "Control after launch"
+          ],
+          "answer": 1,
+          "why": "Concern, fact, ask. In the first sentence."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Your co-founder says your last pitch was \"a mess\".",
+          "categories": [
+            "Handle \"too expensive\"",
+            "Start a hard conversation",
+            "Receive feedback",
+            "Spot false urgency",
+            "Control after launch"
+          ],
+          "answer": 2,
+          "why": "Thank, ask for specifics, decide later."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "An investor says the offer closes at 5pm today.",
+          "categories": [
+            "Handle \"too expensive\"",
+            "Start a hard conversation",
+            "Receive feedback",
+            "Spot false urgency",
+            "Control after launch"
+          ],
+          "answer": 3,
+          "why": "Test the deadline."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Your client's chatbot bill doubled this week.",
+          "categories": [
+            "Handle \"too expensive\"",
+            "Start a hard conversation",
+            "Receive feedback",
+            "Spot false urgency",
+            "Control after launch"
+          ],
+          "answer": 4,
+          "why": "Check logs and limits."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A supplier says: \"I need the money today because it's important.\"",
+          "categories": [
+            "Handle \"too expensive\"",
+            "Start a hard conversation",
+            "Receive feedback",
+            "Spot false urgency",
+            "Control after launch"
+          ],
+          "answer": 3,
+          "why": "An empty reason. Ask what's really driving it."
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills: mixed recall",
+      "minutes": 6,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A Dubai client says: \"Your rate is too high for what we get.\"",
+          "options": [
+            {
+              "text": "\"OK, 25% off.\"",
+              "reaction": "They accept. Next month: \"Can you do 40%?\"",
+              "why": "A discount against nothing.",
+              "best": false
+            },
+            {
+              "text": "\"Thanks for being direct. What do you feel you're not getting?\"",
+              "reaction": "\"Faster replies when something breaks.\"",
+              "why": "The issue was service, not price.",
+              "best": true
+            },
+            {
+              "text": "\"Our rate is industry standard.\"",
+              "reaction": "\"Not in our industry.\"",
+              "why": "A defence, not a question.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A junior team member sees a bug the night before launch.",
+          "options": [
+            {
+              "text": "They message: \"Hmm, something looks a bit odd maybe?\"",
+              "reaction": "Nobody reacts. Launch goes ahead.",
+              "why": "A hint.",
+              "best": false
+            },
+            {
+              "text": "They message: \"I'm concerned: checkout charges twice in test. I think we should delay launch until it's fixed.\"",
+              "reaction": "You delay by a day.",
+              "why": "Concern, fact, ask. Teach your team this.",
+              "best": true
+            },
+            {
+              "text": "They say nothing.",
+              "reaction": "Customers are charged twice.",
+              "why": "Silence.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A customer review says your onboarding is \"confusing and slow\".",
+          "options": [
+            {
+              "text": "Reply: \"Other customers find it easy.\"",
+              "reaction": "Other readers see a defensive company.",
+              "why": "Defending in public.",
+              "best": false
+            },
+            {
+              "text": "Reply: \"Thank you. Which step was confusing? We'd like to fix it.\"",
+              "reaction": "They reply with the exact step. You fix it.",
+              "why": "Received, specific, fixed.",
+              "best": true
+            },
+            {
+              "text": "Ignore it.",
+              "reaction": "More people read it.",
+              "why": "Silence looks like you don't care.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A software vendor says the discount is only available if you sign before their quarter ends on Friday.",
+          "options": [
+            {
+              "text": "Sign Thursday, without comparing.",
+              "reaction": "You overpay for features you don't need.",
+              "why": "Pressure chose for you.",
+              "best": false
+            },
+            {
+              "text": "\"If the price changes after Friday, what would it be?\"",
+              "reaction": "\"Honestly, about the same.\"",
+              "why": "The deadline was soft.",
+              "best": true
+            },
+            {
+              "text": "\"Forget it, you're manipulating me.\"",
+              "reaction": "You lose a good tool over a sales habit.",
+              "why": "Cynicism, not testing.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "You launch a chatbot for a Manchester estate agency. On day two, a user tries to make it insult people.",
+          "options": [
+            {
+              "text": "Ignore it. One user.",
+              "reaction": "Screenshots appear online.",
+              "why": "Tay started the same way.",
+              "best": false
+            },
+            {
+              "text": "Check the logs, block that pattern, add those messages to your test set, and tell the client what happened.",
+              "reaction": "The client thanks you for telling them first.",
+              "why": "Monitor, learn, report.",
+              "best": true
+            },
+            {
+              "text": "Shut everything down permanently.",
+              "reaction": "The client loses a useful tool.",
+              "why": "Proportion matters.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "deep",
+      "title": "Find your weak spot",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "Which skill is weakest?",
+          "prompts": [
+            "Which skill did I use for real this week? Which did I avoid?",
+            "Which drill or simulation choice did I get wrong most often?",
+            "Which review card do I keep forgetting?",
+            "Pick one skill to focus on next week. Why that one?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "deep",
+      "title": "Plan three real conversations",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Plan three conversations (15 min)",
+          "body": "Choose three real people you'll speak to this coming week. For each, write the skill you'll practise and the exact first line you'll use.",
+          "steps": [
+            "One client or prospect.",
+            "One teammate, supplier or partner.",
+            "One moment you expect to be tense.",
+            "Put all three in your calendar, with the first line in the event note."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Pick your weakest skill. Record a 30-second reply using it: a client says, \"This isn't working and I want a refund by tomorrow.\"",
+          "modelAnswer": "One good version: \"Thank you for telling me. I want to fix this. What's not working, specifically? I'll come back to you tomorrow with a proper answer, including on the refund.\"",
+          "checklist": [
+            "I used the skill I picked, on purpose.",
+            "I didn't pitch or push.",
+            "I ended with a question."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Redo your weakest day",
+      "minutes": 45,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Redo your weakest day's Master work (45 min)",
+          "body": "Go back to the day whose skill is weakest. Redo its real-person task, or the part you skipped.",
+          "steps": [
+            "Open it from the Library tab.",
+            "Reread its technique screens first (five minutes).",
+            "Do the real-person task, even in a small form.",
+            "If there's time, run its Build task on 20 real examples."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What did I redo, and how did it go this time?",
+            "What is still hard?",
+            "What do I want to change about how I use this app next week?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "cards": [],
+  "unverified": [],
+  "status": "source-checked"
+}

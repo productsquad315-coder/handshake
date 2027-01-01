@@ -1,0 +1,781 @@
+{
+  "id": "w3-d2",
+  "week": 3,
+  "day": 2,
+  "track": "communication",
+  "skill": "Start a difficult conversation",
+  "hook": "December 1978. A United airliner circled Portland for an hour while the captain dealt with a landing gear problem. Two crew members knew fuel was running low. Neither said it clearly enough. Today: start a difficult conversation.",
+  "useIt": "Pick one conversation you've been avoiding. Write the first sentence: \"I'm concerned about…\", followed by the fact and what you're asking for.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "Flight 173",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "December 1978. A United airliner circled Portland for an hour while the captain dealt with a landing gear problem. Two crew members knew fuel was running low. Neither said it clearly enough. Today: start a difficult conversation."
+        },
+        {
+          "kind": "text",
+          "body": "On 28 December 1978, United Airlines Flight 173, a DC-8, was approaching Portland, Oregon. On board were 181 passengers and 8 crew."
+        },
+        {
+          "kind": "text",
+          "body": "When the landing gear was lowered, something seemed wrong. The captain decided to hold near the airport, at low altitude, to deal with it and prepare the passengers for a possible emergency landing.",
+          "heading": "A problem"
+        },
+        {
+          "kind": "text",
+          "body": "They circled for about an hour. The captain was focused on the gear and the cabin preparations."
+        },
+        {
+          "kind": "text",
+          "body": "The cockpit voice recorder captured the warnings. The first officer asked how much fuel they had. The flight engineer said five thousand pounds.",
+          "heading": "The warnings"
+        },
+        {
+          "kind": "text",
+          "body": "The captain said they'd need about another fifteen minutes. \"Fifteen minutes?\" asked the first officer. The engineer: \"Not enough. Fifteen minutes is gonna really run us low on fuel here.\""
+        },
+        {
+          "kind": "text",
+          "body": "Later, the engineer reported 3,000 pounds left. The investigators noted he didn't say how much time that meant, or that they needed to land now.",
+          "heading": "Not quite said"
+        },
+        {
+          "kind": "text",
+          "body": "The engines ran out of fuel. The plane crashed into a wooded suburb about six nautical miles from the airport. Eight passengers, the flight engineer and a flight attendant died.",
+          "heading": "The crash"
+        },
+        {
+          "kind": "text",
+          "body": "The National Transportation Safety Board found the probable cause: the captain failed to monitor the fuel and to respond to the crew's warnings.",
+          "heading": "The finding"
+        },
+        {
+          "kind": "text",
+          "body": "A contributing factor: the other two crew members failed to fully grasp how critical the fuel was, \"or to successfully communicate their concern to the captain.\""
+        },
+        {
+          "kind": "source",
+          "body": "Source: NTSB Aircraft Accident Report AAR-79-07, United Airlines Flight 173, adopted 7 June 1979. Full report opened."
+        },
+        {
+          "kind": "text",
+          "body": "The Board recommended assertiveness training for crew, and participative management for captains.",
+          "heading": "What they recommended"
+        },
+        {
+          "kind": "text",
+          "body": "They weren't silent. They hinted. Hints feel polite. Under pressure, they don't get through.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "Why hints fail",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "\"Fifteen minutes is gonna really run us low\" is a worry. \"We must land now\" is a request. Only one tells the listener what to do.",
+          "heading": "Worry isn't a request"
+        },
+        {
+          "kind": "text",
+          "body": "When someone is focused on one problem, they filter out hints about another. A busy client or boss is the same.",
+          "heading": "Busy people filter"
+        },
+        {
+          "kind": "text",
+          "body": "We soften hard messages to protect the relationship. Too soft, and the message never arrives.",
+          "heading": "Softening hides it"
+        },
+        {
+          "kind": "text",
+          "body": "A clear opener has three parts: my concern, the fact, and what I'm asking for.",
+          "heading": "Three parts"
+        },
+        {
+          "kind": "text",
+          "body": "Start with the concern in the first sentence. Don't warm up for five minutes first; they'll sense something is coming and brace.",
+          "heading": "First sentence"
+        },
+        {
+          "kind": "text",
+          "body": "Say the fact, not your story about them. \"The invoice is 45 days late\" is a fact. \"You don't respect us\" is a story (Week 2).",
+          "heading": "The fact, not the story"
+        },
+        {
+          "kind": "text",
+          "body": "Finish with a clear ask. Then stop and listen.",
+          "heading": "Then ask, and stop"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. Name your concern",
+          "lines": [
+            "\"I'm concerned about…\"",
+            "\"I need to raise something uncomfortable.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Give the fact",
+          "lines": [
+            "\"The invoice from March is 45 days overdue.\"",
+            "\"We've missed the last two deadlines.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Make a clear ask",
+          "lines": [
+            "\"Can we agree a payment date today?\"",
+            "\"I need us to decide this week.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. Listen",
+          "lines": [
+            "\"How do you see it?\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Just wondering if you'd had a chance to look at the invoice?\"",
+          "good": "\"I'm concerned about the March invoice. It's 45 days overdue. Can we agree a date today?\"",
+          "heading": "A hint, then a clear opener"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"You never meet deadlines.\"",
+          "good": "\"I'm concerned we've missed the last two deadlines. I'd like to understand what's getting in the way.\"",
+          "heading": "An attack, then a clear opener"
+        },
+        {
+          "kind": "swap",
+          "bad": "(Five minutes of small talk, then the issue.)",
+          "good": "\"Before anything else, I need to raise something uncomfortable.\"",
+          "heading": "Don't bury it"
+        },
+        {
+          "kind": "text",
+          "body": "If it's serious and they don't respond, say it again, stronger. In healthcare this has a formal version. You'll see it in today's second case.",
+          "heading": "If they don't hear it"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: clear opener?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each line a clear opener, or a hint or attack?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I'm concerned the launch date isn't realistic. We're three weeks behind. Can we review it today?\"",
+          "categories": [
+            "Clear opener",
+            "Hint or attack"
+          ],
+          "answer": 0,
+          "why": "Concern, fact, ask."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Things seem a bit busy lately, huh?\"",
+          "categories": [
+            "Clear opener",
+            "Hint or attack"
+          ],
+          "answer": 1,
+          "why": "A hint. Easy to agree with and ignore."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"You've completely messed up this project.\"",
+          "categories": [
+            "Clear opener",
+            "Hint or attack"
+          ],
+          "answer": 1,
+          "why": "An attack. They'll defend, not listen."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I need to raise something uncomfortable about the contract terms.\"",
+          "categories": [
+            "Clear opener",
+            "Hint or attack"
+          ],
+          "answer": 0,
+          "why": "Signals clearly, without blame."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Not sure if this matters, but maybe the numbers are slightly off?\"",
+          "categories": [
+            "Clear opener",
+            "Hint or attack"
+          ],
+          "answer": 1,
+          "why": "So softened it sounds unimportant."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"I'm worried about cash. We have eight weeks left. I think we need to cut costs this month.\"",
+          "categories": [
+            "Clear opener",
+            "Hint or attack"
+          ],
+          "answer": 0,
+          "why": "Concern, fact, ask."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each opener is weak. Say a clear version out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Hey, no worries if not, but any news on payment?\"",
+          "model": "\"I'm concerned about the overdue payment. Can you confirm a date this week?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"You're always late to our calls.\"",
+          "model": "\"I'm concerned we've started late three times this week. Can we fix the time?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Is the AI answering things OK, do you think?\"",
+          "model": "\"I'm concerned the bot gave two wrong prices yesterday. I'd like to pause it until it's fixed.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Just a thought, maybe we could revisit the price at some point?\"",
+          "model": "\"I need to raise our price. From next quarter it will be £900. Can we talk it through?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Whatever you think is best.\"",
+          "model": "\"I disagree, and I'm worried about the risk. Can I explain why?\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A client in Pune is 60 days late paying a ₹2 lakh invoice. You need the money.",
+          "options": [
+            {
+              "text": "\"Hope all is well! Just a gentle reminder about the invoice when you get a moment.\"",
+              "reaction": "No reply. Another two weeks pass.",
+              "why": "A hint, easy to ignore.",
+              "best": false
+            },
+            {
+              "text": "\"I'm concerned about the ₹2 lakh invoice. It's 60 days overdue and it's affecting our cash flow. Can you confirm a payment date this week?\"",
+              "reaction": "\"Sorry, it got stuck in approvals. I'll chase it today.\"",
+              "why": "Concern, fact, ask.",
+              "best": true
+            },
+            {
+              "text": "\"This is unacceptable. Pay now or we stop work.\"",
+              "reaction": "The client gets defensive. They pay, but don't renew.",
+              "why": "An attack as your first move.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your co-founder wants to launch Friday. You've seen a serious bug.",
+          "options": [
+            {
+              "text": "\"Are we sure about Friday?\"",
+              "reaction": "\"Yes!\" Launch goes ahead. The bug hits users.",
+              "why": "A question that invited yes.",
+              "best": false
+            },
+            {
+              "text": "\"I'm concerned about Friday. The payment bug charges some users twice. I think we should delay until it's fixed.\"",
+              "reaction": "\"Show me.\" You delay two days.",
+              "why": "Clear concern, fact and ask.",
+              "best": true
+            },
+            {
+              "text": "Say nothing. It's their call.",
+              "reaction": "Users are charged twice. Your co-founder asks why you didn't say.",
+              "why": "Silence is a choice too.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your developer in Glasgow has been missing standups and the work is slipping.",
+          "options": [
+            {
+              "text": "\"Everything OK with you? You seem busy.\"",
+              "reaction": "\"Yeah, all good!\" Nothing changes.",
+              "why": "A hint. It gives them an easy exit.",
+              "best": false
+            },
+            {
+              "text": "\"I want to talk about something that's worrying me. You've missed four standups and the sprint is a week behind. What's going on?\"",
+              "reaction": "\"My mum's been ill. I should have said.\" You agree a plan.",
+              "why": "Direct, factual, then a question.",
+              "best": true
+            },
+            {
+              "text": "\"You're clearly not committed.\"",
+              "reaction": "\"That's not fair.\" The real reason never comes out.",
+              "why": "A story, said as a fact.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "You need to tell a client that your price is going up 20% next year.",
+          "options": [
+            {
+              "text": "Bury it on page 4 of the renewal contract.",
+              "reaction": "They notice when they sign. \"Why didn't you tell us?\"",
+              "why": "Hidden bad news becomes a trust problem.",
+              "best": false
+            },
+            {
+              "text": "\"I want to be upfront about something. Our price will go up 20% next year. Here's why, and here's what stays the same.\"",
+              "reaction": "\"OK, thanks for telling us early. Let's talk.\"",
+              "why": "Early, direct and explained.",
+              "best": true
+            },
+            {
+              "text": "\"Sorry, sorry, I hate to say this, I know times are hard…\"",
+              "reaction": "The client thinks it's much worse than it is.",
+              "why": "Over-apologising makes small news sound big.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "In a meeting, your investor suggests hiring a sales team now. You think it's too early.",
+          "options": [
+            {
+              "text": "\"Great idea.\"",
+              "reaction": "You hire, burn cash, and regret it.",
+              "why": "Agreeing to avoid discomfort.",
+              "best": false
+            },
+            {
+              "text": "\"I disagree, and I want to explain why. We have four months of cash. Can I show you the numbers?\"",
+              "reaction": "\"Go on.\" The discussion changes.",
+              "why": "Clear disagreement, a fact, an ask.",
+              "best": true
+            },
+            {
+              "text": "\"I suppose we could, maybe, but…\"",
+              "reaction": "The investor assumes you agree.",
+              "why": "Too soft to register.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: CUS in hospitals",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now healthcare, where the same problem costs lives: junior staff who see something wrong but don't say it clearly."
+        },
+        {
+          "kind": "text",
+          "body": "The US Agency for Healthcare Research and Quality publishes a teamwork training programme called TeamSTEPPS. One of its tools is called CUS."
+        },
+        {
+          "kind": "text",
+          "body": "CUS stands for three phrases, used in order, each stronger than the last: \"I am Concerned.\" \"I am Uncomfortable.\" \"This is a Safety issue.\"",
+          "heading": "Three steps"
+        },
+        {
+          "kind": "text",
+          "body": "If the conflict isn't resolved, you say it's a safety issue, and discuss why. If that still isn't acknowledged, you go to a supervisor.",
+          "heading": "If it's not heard"
+        },
+        {
+          "kind": "text",
+          "body": "The agency's example video is set in a labour and delivery unit. A nurse begins: \"I am concerned.\" Then she gives the patient's vital signs.",
+          "heading": "The example"
+        },
+        {
+          "kind": "text",
+          "body": "She says she's uncomfortable with a worrying pattern on the baby's heart monitor. Then she says she's concerned the patient's safety is at risk."
+        },
+        {
+          "kind": "text",
+          "body": "Because the words are agreed in advance, everyone knows what \"I am uncomfortable\" means. It isn't a mood. It's a signal.",
+          "heading": "Agreed words"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Agency for Healthcare Research and Quality, \"Tool: CUS\" (TeamSTEPPS). Opened; page last reviewed May 2023. I didn't find a study measuring CUS on its own."
+        },
+        {
+          "kind": "text",
+          "body": "Your team can agree its own words. \"I'm concerned\" at your startup could mean: stop and listen, now.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "If every small issue starts with \"I'm concerned\", people stop hearing it. Save it for things that matter.",
+          "heading": "1. Crying wolf"
+        },
+        {
+          "kind": "text",
+          "body": "Clear isn't the same as cold. Say it with care. \"I want to raise this because the relationship matters to me.\"",
+          "heading": "2. Blunt without care"
+        },
+        {
+          "kind": "text",
+          "body": "Raising it in front of others can humiliate them. Start in private unless it's urgent.",
+          "heading": "3. The wrong room"
+        },
+        {
+          "kind": "text",
+          "body": "Some cultures and hierarchies punish directness. You may need a private word first, or a respectful frame. Clear is still the goal.",
+          "heading": "4. Culture and hierarchy"
+        },
+        {
+          "kind": "text",
+          "body": "\"I'm concerned\" used to guilt you into something, with no real issue behind it, is manipulation. Ask: what's the fact? What's the ask?",
+          "heading": "Spot it used on you"
+        },
+        {
+          "kind": "text",
+          "body": "The NTSB report is a detailed, official investigation. It found a communication failure contributed, not that better phrasing alone would have prevented the crash.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the client's bad idea",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Anita runs a chain of clinics in Birmingham. She wants your AI assistant to give patients medication advice. You think that's unsafe. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Anita: \"So next week, let's have it answer medication questions too. Patients keep asking.\"",
+              "choices": [
+                {
+                  "text": "\"Sure, we can look at that.\"",
+                  "next": "n2a",
+                  "why": "Agreeing to avoid discomfort."
+                },
+                {
+                  "text": "\"I'm concerned about that. Medication advice from a bot can hurt patients if it's wrong. Can we talk about safer options?\"",
+                  "next": "n2b",
+                  "why": "Concern, fact, ask."
+                },
+                {
+                  "text": "\"That's a terrible idea.\"",
+                  "next": "n2c",
+                  "why": "An attack."
+                }
+              ]
+            },
+            {
+              "id": "n2a",
+              "line": "A week later, Anita: \"So, is medication ready?\" You still think it's unsafe.",
+              "choices": [
+                {
+                  "text": "\"I should have said this last week. I'm concerned it's unsafe. Can we talk before we build it?\"",
+                  "next": "n2b",
+                  "why": "Late, but clear."
+                },
+                {
+                  "text": "Build it anyway.",
+                  "next": "end_bad",
+                  "why": "You went along with something you believed was unsafe."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Anita: \"But other clinics do it. Patients want answers.\"",
+              "choices": [
+                {
+                  "text": "\"I'm uncomfortable with it. If it gives a wrong dose, a patient could be harmed, and the clinic would be responsible. What if it books a pharmacist call instead?\"",
+                  "next": "n3",
+                  "why": "Stepped up, with a fact and an alternative."
+                },
+                {
+                  "text": "\"Well, I suppose, if others do it…\"",
+                  "next": "n2a",
+                  "why": "You softened until the message disappeared."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Anita, stiffly: \"I didn't ask for your opinion.\"",
+              "choices": [
+                {
+                  "text": "\"Sorry, that came out badly. I'm concerned about patient safety. Can I explain?\"",
+                  "next": "n2b",
+                  "why": "A repair, then a clear opener."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Anita: \"A pharmacist call… that could work. But I still want something for simple questions.\"",
+              "choices": [
+                {
+                  "text": "\"It could answer from your approved leaflets only, and hand anything else to a pharmacist. We'd test it on 20 real questions with your pharmacist first.\"",
+                  "next": "end_good",
+                  "why": "Safe scope, tested, with a human."
+                },
+                {
+                  "text": "\"OK, let's let it answer simple questions freely.\"",
+                  "next": "end_mid",
+                  "why": "You let the concern slip."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "A safe version",
+              "body": "Anita agrees. Her pharmacist reviews the 20 test questions. Patients get quick answers from approved material, and the risky ones go to a person.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "A risk, half-managed",
+              "body": "It goes live with vague limits. You'll be nervous every day it runs.",
+              "good": false
+            },
+            {
+              "id": "end_bad",
+              "title": "An incident",
+              "body": "The bot gives a wrong dosing answer. No one is hurt, but the clinic pulls the bot and asks why you didn't warn them.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Your biggest client wants to launch an AI feature that you think will embarrass them. Record your opener under 20 seconds.",
+          "modelAnswer": "\"I'm concerned about launching this next week. In testing, it got 6 of 20 real questions wrong. I'd like two more weeks to fix it. Can we talk about that today?\"",
+          "checklist": [
+            "My first sentence named my concern.",
+            "I gave a fact, not a feeling about them.",
+            "I made a clear ask."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Crucial Conversations",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Crucial Conversations (25 min)",
+          "body": "Read the part on how to start a high-stakes conversation: sharing your facts first, then your view, tentatively. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write one conversation you've been avoiding in notes/books, with your opening three sentences.",
+            "Note one idea you disagree with."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: an escalation rule",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build an escalation rule (30 min)",
+          "body": "For an AI system you've built or plan to, write when it must stop and hand over to a person, in clear words, like CUS for software.",
+          "steps": [
+            "List 20 real situations where the AI might be unsure or wrong.",
+            "For each, decide: answer, warn, or hand over.",
+            "Write the hand-over message the user sees.",
+            "Write it as a rule in the system prompt, and test it on all 20.",
+            "Count how many it handled correctly."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Start one difficult conversation (15 min)",
+          "body": "Start the conversation you've been avoiding, or a smaller one, with a clear opener.",
+          "steps": [
+            "Say: \"I'm concerned about…\"",
+            "Give the fact.",
+            "Make one clear ask.",
+            "Then stop and listen. Write down what they said."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What did I say first?",
+            "How did they react?",
+            "Did I soften it too much, or was it too sharp?",
+            "What will I say differently next time?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ntsb-173",
+      "title": "Aircraft Accident Report AAR-79-07: United Airlines Flight 173, Portland, Oregon, 28 December 1978",
+      "author": "National Transportation Safety Board",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR7907.pdf",
+      "location": "Synopsis, cockpit voice recorder transcript, probable cause and recommendations",
+      "checkedOn": "2027-01-01",
+      "note": "AAR-79-07, adopted 7 June 1979."
+    },
+    {
+      "id": "ahrq-cus",
+      "title": "Tool: CUS",
+      "author": "Agency for Healthcare Research and Quality (TeamSTEPPS)",
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/cus.html",
+      "location": "Full page",
+      "checkedOn": "2027-01-01",
+      "note": "Page last reviewed May 2023."
+    }
+  ],
+  "cards": [
+    {
+      "front": "What did the NTSB say the Flight 173 crew failed to do?",
+      "back": "Successfully communicate their concern about fuel to the captain."
+    },
+    {
+      "front": "Three parts of a clear opener?",
+      "back": "My concern, the fact, and what I'm asking for."
+    },
+    {
+      "front": "What does CUS stand for?",
+      "back": "I am Concerned. I am Uncomfortable. This is a Safety issue."
+    },
+    {
+      "front": "Why put the concern in the first sentence?",
+      "back": "Long warm-ups make people brace, and busy people filter hints."
+    },
+    {
+      "front": "Fix: \"Just wondering if you'd had a chance to pay?\"",
+      "back": "\"I'm concerned the invoice is 45 days overdue. Can we agree a date today?\""
+    }
+  ],
+  "unverified": [
+    "How much later airline training changed because of this report. The report makes recommendations; I haven't checked what followed.",
+    "Evidence that CUS on its own improves safety. I found the tool, not a study of it.",
+    "Which chapters of Crucial Conversations to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

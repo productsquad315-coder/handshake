@@ -1,0 +1,497 @@
+{
+  "id": "w3-d6",
+  "week": 3,
+  "day": 6,
+  "kind": "simulation",
+  "track": "mixed",
+  "skill": "Simulation: the unhappy big client",
+  "hook": "Saturday simulation. Your biggest client calls, unhappy, and wants a discount, fast. You'll need all five of this week's skills, sometimes in one sentence. Every line here is practice.",
+  "useIt": "In one real conversation this weekend, test one deadline or handle one objection. Note what you said.",
+  "sections": [
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "How today works",
+      "minutes": 1,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Saturday simulation. Your biggest client calls, unhappy, and wants a discount, fast. You'll need all five of this week's skills, sometimes in one sentence. Every line here is practice."
+        },
+        {
+          "kind": "text",
+          "body": "This week: handle \"too expensive\", start a difficult conversation, receive tough feedback, spot false urgency, and control an AI system after launch. Today they meet in one call.",
+          "heading": "The week in one call"
+        },
+        {
+          "kind": "text",
+          "body": "Vikram runs a chain of 20 diagnostic centres in Hyderabad. Your AI assistant has been live there for two months. He's annoyed. Everything he says is invented, for practice.",
+          "heading": "The setup"
+        },
+        {
+          "kind": "text",
+          "body": "After each choice you'll see his reaction and which skill it used or missed. Play it more than once.",
+          "heading": "How to play"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "core",
+      "title": "Simulation: Vikram's centres",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Vikram, who runs 20 diagnostic centres in Hyderabad, calls you. Your AI assistant has been live for two months. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Vikram: \"Your bot told three patients their reports were ready when they weren't. My staff are furious.\"",
+              "choices": [
+                {
+                  "text": "\"That's rare. It's right 98% of the time.\"",
+                  "next": "n1b",
+                  "why": "Missed: receive feedback. You defended with a number."
+                },
+                {
+                  "text": "\"Thank you for telling me straight away. What exactly happened with those three?\"",
+                  "next": "n2",
+                  "why": "Used: receive feedback, ask for specifics."
+                },
+                {
+                  "text": "\"Your report system must have sent wrong data.\"",
+                  "next": "n1b",
+                  "why": "Missed: blame before facts."
+                }
+              ]
+            },
+            {
+              "id": "n1b",
+              "line": "Vikram: \"I don't care about percentages. I care about angry patients.\"",
+              "choices": [
+                {
+                  "text": "\"You're right. Tell me what happened.\"",
+                  "next": "n2",
+                  "why": "Recovered."
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "line": "Vikram: \"It said 'ready' based on the booking time, not the lab system. It happened Tuesday.\"",
+              "choices": [
+                {
+                  "text": "\"Then I'll pause the 'report ready' answers today, until it reads the lab system directly. It'll tell patients to call instead.\"",
+                  "next": "n3",
+                  "why": "Used: control after launch. Switch off the risky part fast."
+                },
+                {
+                  "text": "\"I'll look into it next week.\"",
+                  "next": "end_out",
+                  "why": "Missed: the problem keeps happening until then."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Vikram: \"Fine. But I want 50% off this month. And I need an answer in the next ten minutes, or I'm cancelling.\"",
+              "choices": [
+                {
+                  "text": "\"OK, 50% off.\"",
+                  "next": "n4a",
+                  "why": "Missed: too expensive. You caved to pressure."
+                },
+                {
+                  "text": "\"I want to make this right. What would a fair fix look like to you? And I'll need until tomorrow to give you a proper answer.\"",
+                  "next": "n4",
+                  "why": "Used: calibrated question, and you tested the false deadline."
+                },
+                {
+                  "text": "\"That's unreasonable.\"",
+                  "next": "n4b",
+                  "why": "Missed: an attack, not a response."
+                }
+              ]
+            },
+            {
+              "id": "n4a",
+              "line": "Vikram: \"Good. And next month?\"",
+              "choices": [
+                {
+                  "text": "\"Let's talk about what's fair, and why, before we agree anything more.\"",
+                  "next": "n4",
+                  "why": "Recovered."
+                },
+                {
+                  "text": "\"Also 50%.\"",
+                  "next": "end_cheap",
+                  "why": "Caving taught him to ask again."
+                }
+              ]
+            },
+            {
+              "id": "n4b",
+              "line": "Vikram: \"Unreasonable? Your bot lied to my patients.\"",
+              "choices": [
+                {
+                  "text": "\"You're right, I'm sorry. What would a fair fix look like to you?\"",
+                  "next": "n4",
+                  "why": "Recovered."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Vikram: \"Tomorrow is fine. Honestly, I want to know it won't happen again, and something for the trouble.\"",
+              "choices": [
+                {
+                  "text": "\"I'm concerned about one more thing, and want to say it now. If the bot reads the lab system, I need your IT team's help. Can we get that agreed this week?\"",
+                  "next": "n5",
+                  "why": "Used: start the difficult conversation, clearly."
+                },
+                {
+                  "text": "\"It definitely won't happen again.\"",
+                  "next": "end_mid",
+                  "why": "Missed: a promise without a plan."
+                }
+              ]
+            },
+            {
+              "id": "n5",
+              "line": "Vikram: \"I'll get my IT head on a call Thursday. And the credit?\"",
+              "choices": [
+                {
+                  "text": "\"This month's fee for the report feature, credited. The rest stays the same, because the rest is working. I'll show you a weekly check of every answer type.\"",
+                  "next": "end_good",
+                  "why": "Used: a fair, specific fix, not a panic discount."
+                },
+                {
+                  "text": "\"Whatever you think is fair.\"",
+                  "next": "end_cheap",
+                  "why": "Missed: you handed the price to him."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "Kept, and stronger",
+              "body": "Vikram agrees. IT connects the lab system. The weekly check catches a small issue before patients do. Six months later, he adds two more centres.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "Kept, nervously",
+              "body": "He stays, but without a clear plan he's watching for the next mistake.",
+              "good": false
+            },
+            {
+              "id": "end_cheap",
+              "title": "Kept, at a loss",
+              "body": "He stays, at a price that doesn't cover your costs. The discount becomes the new normal.",
+              "good": false
+            },
+            {
+              "id": "end_out",
+              "title": "Cancelled",
+              "body": "The bot keeps telling patients reports are ready. Vikram cancels on Friday.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills, one per skill",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Sales: a Leeds accountant says your AI bookkeeping helper is \"too pricey\".",
+          "options": [
+            {
+              "text": "\"I'll knock 30% off.\"",
+              "reaction": "\"Great.\" You've lost 30% for no reason.",
+              "why": "A discount against nothing.",
+              "best": false
+            },
+            {
+              "text": "\"What specifically makes it feel pricey?\"",
+              "reaction": "\"I'm not sure my clients will upload their receipts.\"",
+              "why": "The real issue is doubt about adoption.",
+              "best": true
+            },
+            {
+              "text": "\"It's cheaper than an assistant.\"",
+              "reaction": "\"I don't have an assistant.\"",
+              "why": "Your comparison, not theirs.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Communication: your co-founder's new hire isn't working out. You need to say so.",
+          "options": [
+            {
+              "text": "\"How's the new person getting on, do you think?\"",
+              "reaction": "\"Great!\" You say nothing more.",
+              "why": "A hint.",
+              "best": false
+            },
+            {
+              "text": "\"I'm concerned about the new hire. Three tasks missed the deadline, and one client complained. Can we talk about it today?\"",
+              "reaction": "\"I've noticed too. Let's talk at 4.\"",
+              "why": "Concern, fact, ask.",
+              "best": true
+            },
+            {
+              "text": "\"Your hire is useless.\"",
+              "reaction": "\"That's not fair.\" An argument.",
+              "why": "An attack.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "EQ: a mentor says your product demo is \"boring\".",
+          "options": [
+            {
+              "text": "\"It's a technical product.\"",
+              "reaction": "\"OK.\" They stop giving advice.",
+              "why": "Defending.",
+              "best": false
+            },
+            {
+              "text": "\"Thanks. When did you lose interest?\"",
+              "reaction": "\"The first five minutes. Show the result first.\"",
+              "why": "Specifics you can use.",
+              "best": true
+            },
+            {
+              "text": "\"Everyone else liked it.\"",
+              "reaction": "They shrug.",
+              "why": "Comparing doesn't help.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Street smarts: a vendor says: \"This price expires at midnight.\"",
+          "options": [
+            {
+              "text": "Sign now.",
+              "reaction": "Next week, same offer.",
+              "why": "False urgency worked.",
+              "best": false
+            },
+            {
+              "text": "\"What happens if I decide on Friday?\"",
+              "reaction": "\"I can hold it until Friday.\"",
+              "why": "The wait test.",
+              "best": true
+            },
+            {
+              "text": "\"You're lying.\"",
+              "reaction": "They get defensive.",
+              "why": "Accusing isn't testing.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "AI: your bot's costs jump 10x overnight.",
+          "options": [
+            {
+              "text": "Wait and see.",
+              "reaction": "The bill grows all day.",
+              "why": "Waiting costs money.",
+              "best": false
+            },
+            {
+              "text": "Throttle or switch it off, then check the logs.",
+              "reaction": "A loop in a new feature. Fixed in an hour.",
+              "why": "Stop first, diagnose second.",
+              "best": true
+            },
+            {
+              "text": "Upgrade the plan.",
+              "reaction": "You pay for the bug.",
+              "why": "More capacity isn't control.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud: three moments",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Vikram says: \"Your bot lied to my patients.\" Record a reply under 20 seconds that receives it well.",
+          "modelAnswer": "\"Thank you for telling me straight away. That's serious. What exactly did it say, and to how many patients?\"",
+          "checklist": [
+            "I thanked him.",
+            "I didn't defend or blame.",
+            "I asked for specifics."
+          ]
+        },
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Vikram says: \"50% off, or I cancel in ten minutes.\" Record a reply under 20 seconds.",
+          "modelAnswer": "\"I want to make this right, and I want to get it right, so I'd like until tomorrow. What would a fair fix look like to you?\"",
+          "checklist": [
+            "I didn't accept the discount or the deadline.",
+            "I asked a calibrated question.",
+            "I stayed calm and warm."
+          ]
+        },
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. You need Vikram's IT team to help fix it. Record your opener under 15 seconds.",
+          "modelAnswer": "\"I'm concerned we can't fix this properly without your IT team. I need an hour with them this week. Can you set that up?\"",
+          "checklist": [
+            "I named my concern first.",
+            "I gave the reason.",
+            "I made a clear ask."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "deep",
+      "title": "Rewrite: fix the week's mistakes",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Fine, 40% off.\"",
+          "model": "\"What specifically concerns you about the price?\"",
+          "note": "Sales: too expensive."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"No worries if not, but any update?\"",
+          "model": "\"I'm concerned the invoice is 30 days late. Can you confirm a date?\"",
+          "note": "Communication: clear opener."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"That's not fair.\"",
+          "model": "\"Thanks for telling me. Can you give me an example?\"",
+          "note": "EQ: receive feedback."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"OK, I'll sign today.\"",
+          "model": "\"What happens if I sign next week?\"",
+          "note": "Street smarts: test the deadline."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"We'll keep an eye on it.\"",
+          "model": "\"Daily cap of $20, alert at $10, and I read 20 conversations a day.\"",
+          "note": "AI: control after launch."
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Role-play with a friend",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Run the simulation for real (30 min)",
+          "body": "Ask a friend to play Vikram: angry, demanding, with a fake deadline. Run it three times.",
+          "steps": [
+            "Round 1: just play it.",
+            "Round 2: your friend watches for one skill and tells you when you miss it.",
+            "Round 3: swap roles. Notice what would calm you down as Vikram.",
+            "Record round 2 if they agree."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "One test, one objection (15 min)",
+          "body": "In a real conversation this weekend, test one deadline or handle one objection.",
+          "steps": [
+            "Write down exactly what you said.",
+            "Write down what happened."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "In the simulation, which skill did I miss most?",
+            "What did my friend notice?",
+            "What did I do for real?",
+            "What do I want to work on in tomorrow's review?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "cards": [
+    {
+      "front": "An angry client demands a discount within ten minutes. What do you do?",
+      "back": "Receive the complaint, fix the urgent part, ask what's fair, and take until tomorrow."
+    },
+    {
+      "front": "Your AI feature is giving wrong answers to patients. First move?",
+      "back": "Switch off that part today, then fix it properly."
+    },
+    {
+      "front": "What's a fair credit after a mistake?",
+      "back": "Specific to what went wrong, not a panic discount on everything."
+    }
+  ],
+  "unverified": [],
+  "status": "source-checked"
+}

@@ -1,0 +1,794 @@
+{
+  "id": "w3-d3",
+  "week": 3,
+  "day": 3,
+  "track": "eq",
+  "skill": "Receive tough feedback",
+  "hook": "At Pixar, directors show unfinished films to a group of trusted colleagues, who tell them what's broken. It works for one odd reason: the group has no power to make them change anything. Today: receive tough feedback.",
+  "useIt": "Ask one client or colleague: \"What's one thing I could do better?\" Then only say \"Thank you. Tell me more.\"",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "The Braintrust",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "At Pixar, directors show unfinished films to a group of trusted colleagues, who tell them what's broken. It works for one odd reason: the group has no power to make them change anything. Today: receive tough feedback."
+        },
+        {
+          "kind": "text",
+          "body": "Ed Catmull co-founded Pixar and was its president. He described how its \"Braintrust\" began in an interview with First Round Review."
+        },
+        {
+          "kind": "text",
+          "body": "It started while John Lasseter was directing Toy Story. He noticed how often he relied on four close colleagues: Andrew Stanton, Pete Docter, Lee Unkrich and Joe Ranft."
+        },
+        {
+          "kind": "text",
+          "body": "Catmull: \"They would have these intense discussions, but it never got personal.\"",
+          "heading": "Intense, not personal"
+        },
+        {
+          "kind": "text",
+          "body": "The group produced so many good ideas that more people joined over time, including Catmull. The unwritten rule: everyone could be very candid without anyone feeling attacked.",
+          "heading": "The rule"
+        },
+        {
+          "kind": "text",
+          "body": "Pixar's leaders tried to copy it for other teams, including technical ones. \"It didn't take.\" Fewer ideas, less useful notes.",
+          "heading": "The copy failed"
+        },
+        {
+          "kind": "text",
+          "body": "It took some work to understand why. Their conclusion: \"the Braintrust should have no authority.\" It couldn't tell the director what to do.",
+          "heading": "No authority"
+        },
+        {
+          "kind": "text",
+          "body": "So the director never had to walk in defensive, worried the group could overrule him. He could hear the notes, and decide.",
+          "heading": "Why it worked"
+        },
+        {
+          "kind": "text",
+          "body": "Catmull on why people hold back: \"People don't want to embarrass themselves. They don't want to embarrass other people. They want to look good.\""
+        },
+        {
+          "kind": "source",
+          "body": "Source: First Round Review, \"Spark Creativity with These Tips from Pixar's President\" (interview with Ed Catmull). Opened. His own account of his company."
+        },
+        {
+          "kind": "text",
+          "body": "When feedback feels like a threat, you defend. When you know the decision is still yours, you can listen. You can choose to hear it that way.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "Why feedback hurts",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Tough feedback can feel like an attack on who you are, not on what you did. Your body reacts before you think.",
+          "heading": "It feels personal"
+        },
+        {
+          "kind": "text",
+          "body": "Defending yourself feels right in the moment. It also teaches the other person not to tell you next time.",
+          "heading": "Defending stops the flow"
+        },
+        {
+          "kind": "text",
+          "body": "Like the Pixar directors: hearing feedback doesn't mean you have to act on it. You can listen fully, then decide later.",
+          "heading": "Listening isn't agreeing"
+        },
+        {
+          "kind": "text",
+          "body": "Name the feeling first (Week 1): \"I feel stung.\" Then you're less likely to act on it.",
+          "heading": "Name it"
+        },
+        {
+          "kind": "text",
+          "body": "Split fact from story (Week 2). \"The demo confused them\" is useful. \"I'm useless\" is a story.",
+          "heading": "Fact and story"
+        },
+        {
+          "kind": "text",
+          "body": "Ask for specifics: \"What did you see?\" Vague feedback can't be used. Specific feedback can.",
+          "heading": "Ask for the example"
+        },
+        {
+          "kind": "text",
+          "body": "Then thank them, and tell them later what you changed. They'll give you more next time.",
+          "heading": "Close the loop"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. Breathe, and name it silently",
+          "lines": [
+            "\"I feel defensive.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Say thank you",
+          "lines": [
+            "\"Thanks for telling me.\"",
+            "Even if you disagree."
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Ask for specifics",
+          "lines": [
+            "\"What did you see that made you think that?\"",
+            "\"Can you give me an example?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. Summarise",
+          "lines": [
+            "\"So the onboarding felt confusing, especially the first screen. Is that right?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "5. Decide later",
+          "lines": [
+            "\"Let me think about it. I'll come back to you on Friday.\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"That's not fair, I worked all weekend on that.\"",
+          "good": "\"Thanks for telling me. What part didn't work for you?\"",
+          "heading": "Defending, then receiving"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Yeah, but the client changed the brief.\"",
+          "good": "\"That's helpful. What would you have done differently?\"",
+          "heading": "Explaining, then asking"
+        },
+        {
+          "kind": "text",
+          "body": "If the feedback is wrong, you can still say so, later, calmly. Receiving it well first earns you the right to disagree.",
+          "heading": "Wrong feedback"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: receiving or defending?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each reply receiving feedback well, or defending?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Thanks. Can you show me where it confused you?\"",
+          "categories": [
+            "Receiving well",
+            "Defending"
+          ],
+          "answer": 0,
+          "why": "Thanks, then specifics."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Well, nobody else complained.\"",
+          "categories": [
+            "Receiving well",
+            "Defending"
+          ],
+          "answer": 1,
+          "why": "A defence. It closes the door."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"So the main issue is the price page. Did I get that right?\"",
+          "categories": [
+            "Receiving well",
+            "Defending"
+          ],
+          "answer": 0,
+          "why": "Summarises to check understanding."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"You don't understand our market.\"",
+          "categories": [
+            "Receiving well",
+            "Defending"
+          ],
+          "answer": 1,
+          "why": "Attacks the giver."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Let me think about that and come back to you Friday.\"",
+          "categories": [
+            "Receiving well",
+            "Defending"
+          ],
+          "answer": 0,
+          "why": "Listens now, decides later."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Yes, but…\"",
+          "categories": [
+            "Receiving well",
+            "Defending"
+          ],
+          "answer": 1,
+          "why": "The \"but\" cancels the \"yes\"."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each reply is defensive. Say a better version out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"That's not what I meant.\"",
+          "model": "\"I can see how it came across that way. What did you hear?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I had no time.\"",
+          "model": "\"Thanks. What's the one thing you'd fix first?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Everyone else liked it.\"",
+          "model": "\"That's useful. What didn't work for you?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"OK.\" (and silence)",
+          "model": "\"Thanks for being straight with me. Can you give me an example?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"You're wrong.\"",
+          "model": "\"I see it differently, but I want to understand. What makes you think that?\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A client in Chennai says on a call: \"Honestly, the bot you built feels robotic. Our patients don't like it.\"",
+          "options": [
+            {
+              "text": "\"It's an AI, it's supposed to be robotic.\"",
+              "reaction": "Client: \"Then maybe we don't want it.\"",
+              "why": "You defended instead of learning.",
+              "best": false
+            },
+            {
+              "text": "\"Thanks for telling me. What did a patient say, exactly?\"",
+              "reaction": "\"One said it felt like talking to a form. They want it to use their name and be warmer.\"",
+              "why": "Specifics you can act on.",
+              "best": true
+            },
+            {
+              "text": "\"Other clients love it.\"",
+              "reaction": "Client: \"Good for them.\"",
+              "why": "Comparing doesn't help this client.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "An investor says your pitch was \"unfocused\". You feel your face get hot.",
+          "options": [
+            {
+              "text": "\"I covered everything you need to know.\"",
+              "reaction": "Investor: \"Maybe too much.\" The meeting ends.",
+              "why": "Defending proves their point.",
+              "best": false
+            },
+            {
+              "text": "Silently: \"I feel embarrassed.\" Out loud: \"Thanks. Where did you lose the thread?\"",
+              "reaction": "\"The middle. Three markets at once. Pick one.\"",
+              "why": "You named the feeling, then got something useful.",
+              "best": true
+            },
+            {
+              "text": "Say nothing and leave.",
+              "reaction": "You never learn what \"unfocused\" meant.",
+              "why": "No defence, but no learning.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your developer says in a retro: \"Your last-minute changes are killing us.\"",
+          "options": [
+            {
+              "text": "\"That's the job. Clients change their minds.\"",
+              "reaction": "The team goes quiet. The problem continues.",
+              "why": "You closed the topic.",
+              "best": false
+            },
+            {
+              "text": "\"Thanks for raising it. How many times did it happen last sprint?\"",
+              "reaction": "\"Four. Two on Friday night.\" You agree a cut-off.",
+              "why": "You asked for facts and changed something.",
+              "best": true
+            },
+            {
+              "text": "\"Fine, no more changes ever.\"",
+              "reaction": "Over-correction. Next week a client needs a real change.",
+              "why": "Receiving isn't the same as giving in on everything.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A former client in Manchester writes a long email listing everything you did wrong. Some of it is unfair.",
+          "options": [
+            {
+              "text": "Reply point by point, correcting every error.",
+              "reaction": "A long back-and-forth. They tell others you're defensive.",
+              "why": "Winning the argument, losing the reputation.",
+              "best": false
+            },
+            {
+              "text": "\"Thanks for taking the time. Points 2 and 4 are fair, and here's what we've changed. On the others, I see it differently, and I'm happy to talk.\"",
+              "reaction": "\"I appreciate that.\" They later refer a friend.",
+              "why": "Received, acted on, and disagreed calmly.",
+              "best": true
+            },
+            {
+              "text": "Ignore it.",
+              "reaction": "They assume you didn't care.",
+              "why": "Silence reads as dismissal.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A friend who runs a bigger AI agency reviews your proposal: \"Your pricing page is confusing.\"",
+          "options": [
+            {
+              "text": "\"Which part?\"",
+              "reaction": "\"Three tiers with overlapping features. I couldn't tell which to pick.\"",
+              "why": "A short, specific question.",
+              "best": true
+            },
+            {
+              "text": "\"It's designed like that on purpose.\"",
+              "reaction": "\"OK.\" They don't offer more help.",
+              "why": "You defended a choice instead of testing it.",
+              "best": false
+            },
+            {
+              "text": "\"You'd say that, you're a competitor.\"",
+              "reaction": "The friendship cools.",
+              "why": "Questioning motives closes the door.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: wise feedback",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now schools. David Yeager and colleagues ran three randomised experiments with 7th-grade students in the United States, published in 2014."
+        },
+        {
+          "kind": "text",
+          "body": "Students wrote essays. Teachers gave critical feedback. Then each student got a note with the feedback, at random, one of two kinds."
+        },
+        {
+          "kind": "text",
+          "body": "One was a neutral note. The other, called \"wise feedback\", said the teacher had high standards and believed the student could meet them.",
+          "heading": "The difference"
+        },
+        {
+          "kind": "text",
+          "body": "Neither students nor teachers knew which note each student got. This is called double-blind.",
+          "heading": "Fair test"
+        },
+        {
+          "kind": "text",
+          "body": "In the first study, students who got wise feedback were more likely to revise their essay. In the second, their final drafts were better.",
+          "heading": "The result"
+        },
+        {
+          "kind": "text",
+          "body": "The effect was stronger for African American students, especially those who mistrusted school.",
+          "heading": "Who it helped most"
+        },
+        {
+          "kind": "text",
+          "body": "A third study, in a low-income high school, taught students to read critical feedback as a sign of high standards and belief in them. African American students' grades rose.",
+          "heading": "Study 3: the receiver"
+        },
+        {
+          "kind": "text",
+          "body": "The feedback was the same. What changed was what it meant: \"I'm criticising because I believe in you,\" not \"because you're not good enough.\"",
+          "heading": "What changed"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Yeager and others, \"Breaking the cycle of mistrust: Wise interventions to provide critical feedback across the racial divide\", Journal of Experimental Psychology: General, 2014. Abstract opened via Europe PMC."
+        },
+        {
+          "kind": "text",
+          "body": "You can't control how feedback is given to you. You can choose to ask: what standard is this person holding me to? Often it's a compliment.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Nodding and saying \"great feedback\", then changing nothing, is worse than arguing. People notice.",
+          "heading": "1. Fake receiving"
+        },
+        {
+          "kind": "text",
+          "body": "Receiving well doesn't mean accepting everything. Some feedback is wrong, or about someone else's taste. Decide afterwards.",
+          "heading": "2. Accepting it all"
+        },
+        {
+          "kind": "text",
+          "body": "Feedback that's really abuse, or personal attacks, isn't something to receive gracefully. Set a boundary.",
+          "heading": "3. Abuse isn't feedback"
+        },
+        {
+          "kind": "text",
+          "body": "Asking everyone for feedback on everything can become a way to avoid deciding. Ask the right people, about the right things.",
+          "heading": "4. Endless asking"
+        },
+        {
+          "kind": "text",
+          "body": "\"I'm only telling you this for your own good\" can disguise control. Ask: is it specific? Does it help me, or them?",
+          "heading": "Spot it used on you"
+        },
+        {
+          "kind": "text",
+          "body": "Pixar's story is Catmull's own account. Yeager's study is about teachers and students, not founders. Both point the same way; neither proves it for you.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the angry client",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Michael runs a chain of car washes in Phoenix. Your AI booking system went live last week. He calls you, annoyed. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Michael: \"Your system is a mess. Customers are confused and my staff hate it.\"",
+              "choices": [
+                {
+                  "text": "\"It's working fine on our end.\"",
+                  "next": "n2a",
+                  "why": "Defending. He'll push harder."
+                },
+                {
+                  "text": "\"Thanks for calling me directly. I want to fix it. What's happened?\"",
+                  "next": "n2b",
+                  "why": "Thanks, then ask."
+                },
+                {
+                  "text": "\"Your staff probably haven't been trained properly.\"",
+                  "next": "n2c",
+                  "why": "Blaming his team."
+                }
+              ]
+            },
+            {
+              "id": "n2a",
+              "line": "Michael: \"Fine on your end? Come and stand in my car wash.\"",
+              "choices": [
+                {
+                  "text": "\"You're right, sorry. Tell me what you're seeing.\"",
+                  "next": "n2b",
+                  "why": "A quick repair."
+                },
+                {
+                  "text": "\"The data shows bookings are up.\"",
+                  "next": "end_bad",
+                  "why": "Arguing with data he didn't ask about."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Michael: \"It books people into the premium wash when they want basic. Then they argue at the till.\"",
+              "choices": [
+                {
+                  "text": "\"How often has that happened? Can you send me a couple of examples?\"",
+                  "next": "n3",
+                  "why": "Specifics."
+                },
+                {
+                  "text": "\"That shouldn't be possible.\"",
+                  "next": "n2a",
+                  "why": "Denial."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Michael: \"Don't blame my people.\"",
+              "choices": [
+                {
+                  "text": "\"Fair, sorry. What's happening?\"",
+                  "next": "n2b",
+                  "why": "Recovered."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Michael: \"At least ten times this week. I'll send screenshots.\" You feel a sting: \"I should have caught this.\"",
+              "choices": [
+                {
+                  "text": "Silently name it. Then: \"So the main problem is wrong wash types. Anything else?\"",
+                  "next": "n4",
+                  "why": "Named the feeling, summarised, asked for more."
+                },
+                {
+                  "text": "\"I'm so sorry, I'm terrible at this.\"",
+                  "next": "end_mid",
+                  "why": "Self-blame makes him manage your feelings."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Michael: \"Just that. The rest is fine, actually.\"",
+              "choices": [
+                {
+                  "text": "\"Thanks. I'll fix it by Thursday, test it on your screenshots, and call you to confirm.\"",
+                  "next": "end_good",
+                  "why": "Clear action and a promise to close the loop."
+                },
+                {
+                  "text": "\"OK, I'll look into it.\"",
+                  "next": "end_mid",
+                  "why": "Vague. He won't know if anything changes."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "Fixed, and trusted more",
+              "body": "You fix it by Thursday. Michael says: \"Thanks for not arguing.\" He tells you about two other small issues, because he knows you'll listen.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "Fixed, but awkward",
+              "body": "The bug gets fixed, but the call left him unsure whether you took it seriously.",
+              "good": false
+            },
+            {
+              "id": "end_bad",
+              "title": "Lost",
+              "body": "Michael cancels. The real problem was small. The argument wasn't.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. A client says: \"Your work this month was disappointing.\" Record a reply under 20 seconds.",
+          "modelAnswer": "\"Thank you for telling me directly. I want to understand. What disappointed you most, and can you give me an example?\"",
+          "checklist": [
+            "I said thank you.",
+            "I asked for specifics or an example.",
+            "I didn't defend or explain."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Thanks for the Feedback",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Thanks for the Feedback (25 min)",
+          "body": "Read Stone and Heen's part on what sets off our reactions to feedback: whether it seems wrong, who it comes from, or how it makes us feel about ourselves. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write in notes/books one piece of feedback you rejected, and which trigger it set off.",
+            "Note one idea you'll try this week."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a feedback digest",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a feedback digest (30 min)",
+          "body": "A prompt that reads raw customer feedback and groups it into specific, fixable issues, with example quotes.",
+          "steps": [
+            "Collect 20 real pieces of feedback: reviews, emails, support messages, names removed.",
+            "Group them yourself into issues.",
+            "Write a prompt that groups them and quotes an example for each.",
+            "Compare its groups to yours.",
+            "Check: did it soften or drop any harsh feedback? Fix the prompt so it doesn't."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Ask for tough feedback (15 min)",
+          "body": "Ask one client or colleague for one thing you could do better. Receive it well.",
+          "steps": [
+            "Ask: \"What's one thing I could do better?\"",
+            "Say only: \"Thank you. Tell me more.\"",
+            "Ask for an example.",
+            "Tell them within a week what you changed."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What did they say?",
+            "What did I feel, and did I show it?",
+            "What did I learn that I didn't know?",
+            "What will I change, and when will I tell them?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "fr-pixar",
+      "title": "Spark Creativity with These Tips from Pixar's President",
+      "author": "First Round Review (Ed Catmull interview)",
+      "url": "https://review.firstround.com/spark-creativity-with-these-tips-from-pixars-president/",
+      "location": "Section \"Build and Empower Your Brain Trust\"",
+      "checkedOn": "2027-01-01",
+      "note": "Catmull's own account."
+    },
+    {
+      "id": "yeager-2014",
+      "title": "Breaking the cycle of mistrust: Wise interventions to provide critical feedback across the racial divide",
+      "author": "Yeager and others, Journal of Experimental Psychology: General",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23937186/",
+      "location": "Abstract",
+      "checkedOn": "2027-01-01",
+      "note": "2014. Full paper not opened."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Why did Pixar's Braintrust work?",
+      "back": "It had no authority. Directors could listen without feeling threatened."
+    },
+    {
+      "front": "Five steps to receive tough feedback?",
+      "back": "Breathe and name it, thank them, ask for specifics, summarise, decide later."
+    },
+    {
+      "front": "What was \"wise feedback\" in Yeager's study?",
+      "back": "Feedback plus a note: high standards, and belief you can meet them."
+    },
+    {
+      "front": "Does receiving feedback well mean agreeing?",
+      "back": "No. Listen fully now, decide later."
+    },
+    {
+      "front": "What do you do a week later?",
+      "back": "Tell them what you changed. Close the loop."
+    }
+  ],
+  "unverified": [
+    "The full Yeager paper. I read the abstract only.",
+    "Whether Pixar still runs the Braintrust this way.",
+    "Which chapters of Thanks for the Feedback to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}
