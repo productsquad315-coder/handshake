@@ -1,0 +1,379 @@
+{
+  "id": "w2-d7",
+  "week": 2,
+  "day": 7,
+  "kind": "review",
+  "track": "mixed",
+  "skill": "Review: weak spots and real conversations",
+  "hook": "Sunday review. Five skills this week. Today you find the weakest one, then plan three real conversations to practise it. No new ideas. Just making this week's ones stick.",
+  "useIt": "Put the three planned conversations in your calendar now, each with the skill you'll practise.",
+  "sections": [
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "The week in five screens",
+      "minutes": 2,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Sunday review. Five skills this week. Today you find the weakest one, then plan three real conversations to practise it. No new ideas. Just making this week's ones stick."
+        },
+        {
+          "kind": "text",
+          "body": "The NHS text: stating the specific cost of a missed appointment worked better than saying it costs money. Find the cost in their numbers, and do the maths together.",
+          "heading": "1. Find the cost"
+        },
+        {
+          "kind": "text",
+          "body": "A man on the moon and back, this decade. $4,000 on the mirror. A person, a number, a finish line. Only if it's true.",
+          "heading": "2. Make it concrete"
+        },
+        {
+          "kind": "text",
+          "body": "Beck: the thought about a situation shapes the reaction more than the situation. Write the fact. Write the story. Find two other explanations, then check.",
+          "heading": "3. Fact vs story"
+        },
+        {
+          "kind": "text",
+          "body": "Follow-up questions made people more liked. \"How\" and \"what\" make them think about your problem. Avoid \"why\". Mean it.",
+          "heading": "4. Calibrated questions"
+        },
+        {
+          "kind": "text",
+          "body": "Find the right passage, then answer only from it. Cite it. Say \"I don't know\". Most failures are search failures, or old documents.",
+          "heading": "5. Answer from documents"
+        },
+        {
+          "kind": "text",
+          "body": "Go to the Review tab after this. Your memory cards from the week are waiting. Rate them honestly; the app brings the weak ones back sooner.",
+          "heading": "Then do your cards"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: which skill fits?",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. For each moment, which of this week's skills fits best?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A prospect says slow invoicing is \"a real headache\".",
+          "categories": [
+            "Find the cost",
+            "Make it concrete",
+            "Fact vs story",
+            "Calibrated question",
+            "Answer from documents"
+          ],
+          "answer": 0,
+          "why": "A headache isn't a number. Find what it cost."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Your pitch deck says \"AI-powered efficiency for modern businesses\".",
+          "categories": [
+            "Find the cost",
+            "Make it concrete",
+            "Fact vs story",
+            "Calibrated question",
+            "Answer from documents"
+          ],
+          "answer": 1,
+          "why": "Nothing to picture."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A client's one-word reply, \"Fine.\", ruins your afternoon.",
+          "categories": [
+            "Find the cost",
+            "Make it concrete",
+            "Fact vs story",
+            "Calibrated question",
+            "Answer from documents"
+          ],
+          "answer": 2,
+          "why": "Separate the fact from the story you're adding."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A buyer demands 50% off, today.",
+          "categories": [
+            "Find the cost",
+            "Make it concrete",
+            "Fact vs story",
+            "Calibrated question",
+            "Answer from documents"
+          ],
+          "answer": 3,
+          "why": "\"How did you land on 50%?\""
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Your bot quotes last year's opening hours.",
+          "categories": [
+            "Find the cost",
+            "Make it concrete",
+            "Fact vs story",
+            "Calibrated question",
+            "Answer from documents"
+          ],
+          "answer": 4,
+          "why": "Old documents. Fix the source."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "An investor asks what you do, and your answer takes a minute.",
+          "categories": [
+            "Find the cost",
+            "Make it concrete",
+            "Fact vs story",
+            "Calibrated question",
+            "Answer from documents"
+          ],
+          "answer": 1,
+          "why": "One picture they can repeat."
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills: mixed recall",
+      "minutes": 6,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "An optician in Leicester says missed appointments are \"annoying\".",
+          "options": [
+            {
+              "text": "\"Our AI reminders fix that!\"",
+              "reaction": "\"Maybe. Send me the price.\"",
+              "why": "No cost to compare against.",
+              "best": false
+            },
+            {
+              "text": "\"How many were missed last week? What's one appointment worth to you?\"",
+              "reaction": "\"About twelve. An eye test and frames, maybe £150.\"",
+              "why": "Now you both know what it costs.",
+              "best": true
+            },
+            {
+              "text": "\"It must be really frustrating.\"",
+              "reaction": "\"It is.\" Then silence.",
+              "why": "Sympathy without a question.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A prospect asks what your product does.",
+          "options": [
+            {
+              "text": "\"We provide AI-driven customer engagement.\"",
+              "reaction": "\"Meaning?\"",
+              "why": "Abstract.",
+              "best": false
+            },
+            {
+              "text": "\"When a customer messages your shop at 11pm, they get an answer in a minute, from your own price list.\"",
+              "reaction": "\"We get loads of those.\"",
+              "why": "A moment they recognise.",
+              "best": true
+            },
+            {
+              "text": "\"It's a platform.\"",
+              "reaction": "\"For what?\"",
+              "why": "Still nothing to picture.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your developer says in Slack: \"We need to talk about the roadmap.\" You feel a jolt.",
+          "options": [
+            {
+              "text": "Reply: \"Is something wrong??\"",
+              "reaction": "\"No, I just have ideas.\" Now you both feel awkward.",
+              "why": "The story leaked into the reply.",
+              "best": false
+            },
+            {
+              "text": "Fact: he wants to talk. Reply: \"Sure, 3pm?\"",
+              "reaction": "At 3pm he suggests a faster way to build the next feature.",
+              "why": "The fact was neutral. So was your reply.",
+              "best": true
+            },
+            {
+              "text": "Assume he's leaving. Start drafting a job ad.",
+              "reaction": "He wasn't leaving.",
+              "why": "You acted on a story.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A supplier says they need payment upfront.",
+          "options": [
+            {
+              "text": "\"Why? Don't you trust us?\"",
+              "reaction": "A defensive reply.",
+              "why": "A loaded \"why\".",
+              "best": false
+            },
+            {
+              "text": "\"How do you usually work with new clients? What would make you comfortable with 30 days?\"",
+              "reaction": "\"Half upfront, half on delivery?\"",
+              "why": "They designed a middle ground.",
+              "best": true
+            },
+            {
+              "text": "\"Fine.\"",
+              "reaction": "You pay, with cash flow you needed.",
+              "why": "You didn't explore options.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A client asks: \"Why does the bot sometimes say 'I don't know'?\"",
+          "options": [
+            {
+              "text": "\"We'll remove that so it always answers.\"",
+              "reaction": "It starts making things up.",
+              "why": "\"I don't know\" is the safe fail.",
+              "best": false
+            },
+            {
+              "text": "\"It says that when the answer isn't in your documents. Here are the questions it couldn't answer. Shall we add those topics?\"",
+              "reaction": "\"Yes, those are real gaps.\"",
+              "why": "You turned a limit into a to-do list.",
+              "best": true
+            },
+            {
+              "text": "\"That's just AI.\"",
+              "reaction": "The client loses confidence.",
+              "why": "It isn't just AI. It's missing documents.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "deep",
+      "title": "Find your weak spot",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "Which skill is weakest?",
+          "prompts": [
+            "Which skill did I use for real this week? Which did I avoid?",
+            "Which drill or simulation choice did I get wrong most often?",
+            "Which review card do I keep forgetting?",
+            "Pick one skill to focus on next week. Why that one?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "deep",
+      "title": "Plan three real conversations",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Plan three conversations (15 min)",
+          "body": "Choose three real people you'll speak to this coming week. For each, write the skill you'll practise and the exact first line you'll use.",
+          "steps": [
+            "One client or prospect.",
+            "One teammate, supplier or partner.",
+            "One moment you expect to be tense.",
+            "Put all three in your calendar, with the first line in the event note."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Pick your weakest skill. Record a 30-second reply using it: a prospect says, \"We tried AI before and it got things wrong.\"",
+          "modelAnswer": "One good version, using fact versus story and a calibrated question: \"That's useful to know. What did it get wrong, and what did that cost you? That tells us what we'd need to test first.\"",
+          "checklist": [
+            "I used the skill I picked, on purpose.",
+            "I didn't pitch or push.",
+            "I ended with a question."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Redo your weakest day",
+      "minutes": 45,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Redo your weakest day's Master work (45 min)",
+          "body": "Go back to the day whose skill is weakest. Redo its real-person task, or the part you skipped.",
+          "steps": [
+            "Open it from the Library tab.",
+            "Reread its technique screens first (five minutes).",
+            "Do the real-person task, even in a small form.",
+            "If there's time, run its Build task on 20 real examples."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What did I redo, and how did it go this time?",
+            "What is still hard?",
+            "What do I want to change about how I use this app next week?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "cards": [],
+  "unverified": [],
+  "status": "source-checked"
+}

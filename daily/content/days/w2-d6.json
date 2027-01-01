@@ -1,0 +1,508 @@
+{
+  "id": "w2-d6",
+  "week": 2,
+  "day": 6,
+  "kind": "simulation",
+  "track": "mixed",
+  "skill": "Simulation: the accounting firm",
+  "hook": "Saturday simulation. A partner at an accounting firm wants an AI that answers staff questions from their manuals. She's doubtful, and in a hurry. You'll need all five of this week's skills. Every line here is practice.",
+  "useIt": "In one real conversation this weekend, find one cost and ask one calibrated question. Note both.",
+  "sections": [
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "How today works",
+      "minutes": 1,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Saturday simulation. A partner at an accounting firm wants an AI that answers staff questions from their manuals. She's doubtful, and in a hurry. You'll need all five of this week's skills. Every line here is practice."
+        },
+        {
+          "kind": "text",
+          "body": "This week: find the cost, make it concrete, separate facts from stories, ask calibrated questions, and answer from documents. Today they meet in one call.",
+          "heading": "The week in one call"
+        },
+        {
+          "kind": "text",
+          "body": "Claire is a partner at a 40-person accounting firm in Leeds. Her juniors keep interrupting seniors with questions the firm's manuals already answer. Everything she says is invented, for practice.",
+          "heading": "The setup"
+        },
+        {
+          "kind": "text",
+          "body": "After each choice you'll see her reaction and which skill it used or missed. Play it more than once.",
+          "heading": "How to play"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "core",
+      "title": "Simulation: Claire's firm",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Claire, a partner at a 40-person accounting firm in Leeds, gave you 15 minutes. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Claire: \"My juniors ask seniors the same questions all day. Can AI fix that?\"",
+              "choices": [
+                {
+                  "text": "\"Yes! Our AI knowledge assistant transforms team productivity.\"",
+                  "next": "n1b",
+                  "why": "Missed: concrete. She can't picture it."
+                },
+                {
+                  "text": "\"Maybe. When did a senior last get pulled away for one of those questions?\"",
+                  "next": "n2",
+                  "why": "Used: past, then cost."
+                },
+                {
+                  "text": "\"Why haven't you fixed it already?\"",
+                  "next": "n1c",
+                  "why": "Missed: a loaded \"why\"."
+                }
+              ]
+            },
+            {
+              "id": "n1b",
+              "line": "Claire: \"What does that mean, in practice?\"",
+              "choices": [
+                {
+                  "text": "\"A junior types 'How do we treat a director's loan?' and gets the answer from your manual, with the page.\"",
+                  "next": "n2",
+                  "why": "Recovered: concrete."
+                }
+              ]
+            },
+            {
+              "id": "n1c",
+              "line": "Claire, coolly: \"We've been busy.\"",
+              "choices": [
+                {
+                  "text": "\"Of course. What happened the last time a question pulled a senior away?\"",
+                  "next": "n2",
+                  "why": "Recovered with a calibrated question."
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "line": "Claire: \"This morning. Twice. Tax season is worse, maybe twenty a day across the team.\"",
+              "choices": [
+                {
+                  "text": "\"How long does each one take, roughly? And what's a senior's hour worth to the firm?\"",
+                  "next": "n3",
+                  "why": "Used: find the cost."
+                },
+                {
+                  "text": "\"That must be costing you a fortune.\"",
+                  "next": "n2b",
+                  "why": "Missed: a guess, not her numbers."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Claire: \"I wouldn't say a fortune.\"",
+              "choices": [
+                {
+                  "text": "\"Fair. How long does each question take, and what's a senior's hour worth?\"",
+                  "next": "n3",
+                  "why": "Recovered: her numbers."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Claire: \"Ten minutes each, with getting back into the work. We bill seniors at about £120 an hour.\"",
+              "choices": [
+                {
+                  "text": "\"So twenty a day, ten minutes each, is over three hours. Around £400 a day of senior time in tax season. Does that sound right?\"",
+                  "next": "n4",
+                  "why": "Used: do the maths together."
+                },
+                {
+                  "text": "\"So you're losing £100,000 a year!\"",
+                  "next": "n4b",
+                  "why": "Missed: stretched numbers."
+                }
+              ]
+            },
+            {
+              "id": "n4b",
+              "line": "Claire frowns: \"That seems high.\"",
+              "choices": [
+                {
+                  "text": "\"You're right, let me redo it with you. Twenty a day, ten minutes, £120 an hour?\"",
+                  "next": "n4",
+                  "why": "Recovered, out loud."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Claire: \"Roughly. But our manuals are a mess. Some are from 2019.\" You feel a flash of panic: \"This project is doomed.\"",
+              "choices": [
+                {
+                  "text": "Silently: fact, \"Some manuals are old.\" Story, \"It's doomed.\" Then: \"How would we know which ones are current?\"",
+                  "next": "n5",
+                  "why": "Used: fact versus story, then a calibrated question."
+                },
+                {
+                  "text": "\"That's fine, the AI will figure it out.\"",
+                  "next": "end_out",
+                  "why": "Missed: old documents mean confident wrong answers."
+                }
+              ]
+            },
+            {
+              "id": "n5",
+              "line": "Claire: \"Our head of tax, Priya, would know. She could mark the current ones.\"",
+              "choices": [
+                {
+                  "text": "\"Then let's start small: Priya's current tax manual only. We test it on 20 real junior questions. If it finds the right page for most of them, we expand.\"",
+                  "next": "n6",
+                  "why": "Used: retrieval, tested on real questions, with a concrete start."
+                },
+                {
+                  "text": "\"Let's load everything and see.\"",
+                  "next": "end_mid",
+                  "why": "Missed: old and new manuals will conflict."
+                }
+              ]
+            },
+            {
+              "id": "n6",
+              "line": "Claire: \"And if it gets them wrong?\"",
+              "choices": [
+                {
+                  "text": "\"Then it shows the page it used, so the junior can check, and it says 'I don't know' when the answer isn't there. We'd know from the test before anyone relies on it.\"",
+                  "next": "end_good",
+                  "why": "Used: answer only from the source, honestly."
+                },
+                {
+                  "text": "\"It won't.\"",
+                  "next": "end_mid",
+                  "why": "Missed: an overclaim."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "A pilot with Priya",
+              "body": "Claire: \"Send me a one-page plan. Twenty questions, one manual, a month.\" You won with her numbers, a concrete plan and an honest answer about mistakes.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "\"Let me think about it\"",
+              "body": "She's interested, but the plan sounds risky. It will probably drift.",
+              "good": false
+            },
+            {
+              "id": "end_out",
+              "title": "Call ends",
+              "body": "Claire: \"I don't think you understand how messy this is.\" Play again.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills, one per skill",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Sales: a Florida roofing company owner says leads \"slip through the cracks\".",
+          "options": [
+            {
+              "text": "\"We can fix that!\"",
+              "reaction": "Owner: \"How much?\"",
+              "why": "A pitch with no cost to compare it against.",
+              "best": false
+            },
+            {
+              "text": "\"When did a lead last slip through? What was that job worth?\"",
+              "reaction": "\"Last week. A full roof, maybe $15,000. They went with someone who called back faster.\"",
+              "why": "A real, costed event.",
+              "best": true
+            },
+            {
+              "text": "\"How many leads do you think you lose?\"",
+              "reaction": "\"No idea. Some.\"",
+              "why": "A guess.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Communication: your website says \"We empower businesses with intelligent automation.\"",
+          "options": [
+            {
+              "text": "Add \"cutting-edge\" and \"seamless\".",
+              "reaction": "Still forgettable.",
+              "why": "More adjectives, no picture.",
+              "best": false
+            },
+            {
+              "text": "\"When your clinic's phone rings at 9pm, our AI answers and books the patient.\"",
+              "reaction": "A visitor: \"Does it work for vets too?\"",
+              "why": "People could see themselves in it.",
+              "best": true
+            },
+            {
+              "text": "Leave it. It sounds professional.",
+              "reaction": "Nothing changes.",
+              "why": "Professional isn't clear.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Emotional intelligence: a prospect in Kochi hasn't replied to your proposal for ten days.",
+          "options": [
+            {
+              "text": "Decide they've chosen a competitor.",
+              "reaction": "You stop following up. They were at a family wedding.",
+              "why": "You acted on a story.",
+              "best": false
+            },
+            {
+              "text": "Fact: no reply for ten days. Send: \"Just checking this reached you. Happy to answer any questions.\"",
+              "reaction": "\"Sorry, I was away. Let's talk Monday.\"",
+              "why": "A neutral check replaced the story.",
+              "best": true
+            },
+            {
+              "text": "Send: \"Have you decided to go elsewhere?\"",
+              "reaction": "They feel pressured.",
+              "why": "Your story leaked into the message.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Street smarts: a client says, \"I need this done by next week.\" It's a six-week job.",
+          "options": [
+            {
+              "text": "\"That's impossible.\"",
+              "reaction": "Client: \"Then I'll find someone who can.\"",
+              "why": "A flat no.",
+              "best": false
+            },
+            {
+              "text": "\"What happens next week that makes it urgent?\"",
+              "reaction": "\"A board meeting. I just need to show it working for one branch.\"",
+              "why": "The calibrated question found a smaller, real goal.",
+              "best": true
+            },
+            {
+              "text": "\"OK, we'll try.\"",
+              "reaction": "You miss the date, and the client's trust.",
+              "why": "A yes you can't keep.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "AI: your document bot gives a wrong refund period. Search found the right policy.",
+          "options": [
+            {
+              "text": "Use a bigger model.",
+              "reaction": "Same wrong answer, at a higher cost.",
+              "why": "The model isn't the problem.",
+              "best": false
+            },
+            {
+              "text": "Check the document version it found.",
+              "reaction": "It found the 2022 policy. You remove old versions.",
+              "why": "Old documents cause confident wrong answers.",
+              "best": true
+            },
+            {
+              "text": "Add \"AI may be wrong\" to every answer.",
+              "reaction": "Customers ignore it.",
+              "why": "A disclaimer doesn't fix the cause.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud: three moments",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Claire says: \"My juniors interrupt seniors all day.\" Record two questions that find the cost. Under 20 seconds.",
+          "modelAnswer": "\"When did that last happen? How long did it take the senior, and what's their time worth to the firm?\"",
+          "checklist": [
+            "I asked about a recent example.",
+            "I asked about time or money.",
+            "I didn't pitch."
+          ]
+        },
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Claire asks: \"What would it actually do?\" Record a concrete answer under 15 seconds.",
+          "modelAnswer": "\"A junior types 'How do we treat a director's loan?' It finds the right page in your tax manual, answers from it, and shows the page.\"",
+          "checklist": [
+            "It names a person and a moment.",
+            "It says where the answer comes from.",
+            "No jargon."
+          ]
+        },
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. Claire says: \"Our manuals are a mess.\" Record a reply under 30 seconds that includes a calibrated question.",
+          "modelAnswer": "\"That's normal, and it's the most important thing to fix first. How would we find out which manuals are current? Could one person own them?\"",
+          "checklist": [
+            "I didn't say it didn't matter.",
+            "I asked a \"how\" or \"what\" question.",
+            "I suggested starting small."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "deep",
+      "title": "Rewrite: fix the week's mistakes",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Is that a big problem for you?\"",
+          "model": "\"What did that cost you last month?\"",
+          "note": "Sales: find the cost."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"We deliver value through AI.\"",
+          "model": "\"Your receptionist stops answering 'Is my report ready?' forty times a day.\"",
+          "note": "Communication: concrete."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"She's ignoring me.\"",
+          "model": "\"She hasn't replied since Tuesday.\"",
+          "note": "EQ: the fact only."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Why is this so late?\"",
+          "model": "\"What's holding it up?\"",
+          "note": "Street smarts: calibrated."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Just load all the documents.\"",
+          "model": "\"Which version is current, and who owns it?\"",
+          "note": "AI: retrieval starts with the documents."
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Role-play with a friend",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Run the simulation for real (30 min)",
+          "body": "Ask a friend to play Claire. Tell them to be busy and doubtful. Run the call three times.",
+          "steps": [
+            "Round 1: just play it.",
+            "Round 2: your friend watches for one skill and tells you when you miss it.",
+            "Round 3: swap roles. Notice what makes Claire want to end the call.",
+            "Record round 2 if they agree."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "One cost, one question (15 min)",
+          "body": "In a real conversation this weekend, find one cost and ask one calibrated question.",
+          "steps": [
+            "Write down the cost in their numbers.",
+            "Write down the question and their answer."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "In the simulation, which skill did I miss most?",
+            "What did my friend notice?",
+            "What cost did I find in real life?",
+            "What do I want to work on in tomorrow's review?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "cards": [
+    {
+      "front": "A prospect says a problem is \"costing a fortune\". What do you do?",
+      "back": "Ask for a recent example, then its cost in their numbers."
+    },
+    {
+      "front": "What's the first question on a document AI project?",
+      "back": "Which documents are current, and who owns them?"
+    },
+    {
+      "front": "A client demands an impossible deadline. What do you ask?",
+      "back": "\"What happens then that makes it urgent?\""
+    }
+  ],
+  "unverified": [],
+  "status": "source-checked"
+}

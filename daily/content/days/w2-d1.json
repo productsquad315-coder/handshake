@@ -1,0 +1,819 @@
+{
+  "id": "w2-d1",
+  "week": 2,
+  "day": 1,
+  "track": "sales",
+  "skill": "Find the cost of the problem",
+  "hook": "A London hospital trust changed one text message. It told patients what a missed appointment costs the NHS, as a number. Fewer people missed appointments. Today: find the cost of the problem, in their numbers.",
+  "useIt": "In your next discovery call, ask \"What did that cost you last month?\" and write down the number they give.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "The £160 text message",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "A London hospital trust changed one text message. It told patients what a missed appointment costs the NHS, as a number. Fewer people missed appointments. Today: find the cost of the problem, in their numbers."
+        },
+        {
+          "kind": "text",
+          "body": "Missed hospital appointments are expensive. One estimate cited in the study put the cost of missed first outpatient appointments at up to £225 million for the NHS in 2012–13."
+        },
+        {
+          "kind": "text",
+          "body": "Researchers worked with Barts Health, an NHS trust in London. Patients already got a text reminder five days before their appointment."
+        },
+        {
+          "kind": "text",
+          "body": "The team asked: what if the reminder said something different? They tested several new messages against the existing one."
+        },
+        {
+          "kind": "text",
+          "body": "The first trial ran from November 2013 to January 2014, with 10,111 patients. Each got one of the messages, at random.",
+          "heading": "The test"
+        },
+        {
+          "kind": "text",
+          "body": "One message stated the specific cost to the NHS of a missed appointment. The figure came from the trust's average, £161, shown as an approximation. Others mentioned that most people attend, or made it easier to call and cancel."
+        },
+        {
+          "kind": "text",
+          "body": "With the usual message, 11.1% of patients missed their appointment. With the specific-cost message, 8.4% did. That was the best of the messages tested.",
+          "heading": "The result"
+        },
+        {
+          "kind": "text",
+          "body": "A second trial, with 9,848 patients, repeated the test. The specific-cost message again did best, at 8.2%.",
+          "heading": "Tested twice"
+        },
+        {
+          "kind": "text",
+          "body": "It also tested the same idea in general terms, saying missed appointments cost the NHS money without a number. That version did worse: 9.9%. The specific number mattered.",
+          "heading": "The detail that matters"
+        },
+        {
+          "kind": "text",
+          "body": "The researchers estimated about 5,800 fewer missed appointments a year at that trust, at no extra cost. Limits: one trust in London, and accurate phone records for only 20% of eligible patients."
+        },
+        {
+          "kind": "source",
+          "body": "Source: Hallsworth and others, \"Stating Appointment Costs in SMS Reminders Reduces Missed Hospital Appointments\", PLOS ONE, 2015. Full paper opened."
+        },
+        {
+          "kind": "text",
+          "body": "A vague cost is easy to ignore. A specific one, in the listener's own world, is not. In sales, the cost that matters is theirs, not yours.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "Why cost changes decisions",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "\"Our booking process is a bit messy\" is a complaint. \"We lose about eight patients a week\" is a reason to act.",
+          "heading": "A problem isn't a cost"
+        },
+        {
+          "kind": "text",
+          "body": "If you tell them the cost, they'll doubt it. If they work it out themselves, from their own numbers, they'll believe it.",
+          "heading": "Let them find it"
+        },
+        {
+          "kind": "text",
+          "body": "Last week you learned to ask about the past. Cost questions are the next step: when it last happened, what it cost.",
+          "heading": "Builds on last week"
+        },
+        {
+          "kind": "text",
+          "body": "Costs come in money, time, lost customers, staff stress and reputation. Ask about each. The biggest one is often not money.",
+          "heading": "Not just money"
+        },
+        {
+          "kind": "text",
+          "body": "A problem costing £200 a month can't support a £2,000-a-month product. Knowing the cost tells you if there's a deal at all.",
+          "heading": "It sets your price ceiling"
+        },
+        {
+          "kind": "text",
+          "body": "If they can't say what it costs, it may not hurt enough to buy. That's useful to learn early.",
+          "heading": "No cost, no deal"
+        },
+        {
+          "kind": "text",
+          "body": "The NHS trial showed a specific number beat a general one. Rounded and honest is fine. Vague or invented is not.",
+          "heading": "Specific beats general"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. Find a recent example",
+          "lines": [
+            "\"When did this last happen?\"",
+            "\"Walk me through last Monday.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Ask what it cost",
+          "lines": [
+            "\"What happened because of that?\"",
+            "\"Roughly what did that cost you?\"",
+            "\"How many hours did that take?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Ask how often",
+          "lines": [
+            "\"How often does that happen?\"",
+            "\"Is that a normal week?\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. Do the maths together",
+          "lines": [
+            "\"So about eight a week, at around ₹1,500 each. Is that right?\"",
+            "Let them correct your numbers."
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "5. Ask who else feels it",
+          "lines": [
+            "\"Who else is affected when that happens?\"",
+            "\"What does your partner say about it?\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Would it be valuable to reduce no-shows?\"",
+          "good": "\"How many patients didn't show up last week? What's one appointment worth to you?\"",
+          "heading": "From hypothetical to specific"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Our product saves clinics thousands.\"",
+          "good": "\"You said about eight no-shows a week at ₹1,500. That's about ₹48,000 a month. Does that sound right?\"",
+          "heading": "Their numbers, not your claims"
+        },
+        {
+          "kind": "text",
+          "body": "Never inflate their number to make your price look small. If they catch it once, they'll doubt everything after.",
+          "heading": "Don't stretch it"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: does it find the cost?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Does each question find the cost of the problem?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"How many orders did you get wrong last month?\"",
+          "categories": [
+            "Finds the cost",
+            "Doesn't"
+          ],
+          "answer": 0,
+          "why": "A count from the recent past."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Is that a big problem for you?\"",
+          "categories": [
+            "Finds the cost",
+            "Doesn't"
+          ],
+          "answer": 1,
+          "why": "Yes or no, and a polite yes means nothing."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"What happened the last time a delivery was late?\"",
+          "categories": [
+            "Finds the cost",
+            "Doesn't"
+          ],
+          "answer": 0,
+          "why": "Starts with a real event. The cost will follow."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Would you pay to fix it?\"",
+          "categories": [
+            "Finds the cost",
+            "Doesn't"
+          ],
+          "answer": 1,
+          "why": "A future guess, not a cost."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"How many hours does your team spend on that each week?\"",
+          "categories": [
+            "Finds the cost",
+            "Doesn't"
+          ],
+          "answer": 0,
+          "why": "Time is a cost they can count."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Don't you hate it when that happens?\"",
+          "categories": [
+            "Finds the cost",
+            "Doesn't"
+          ],
+          "answer": 1,
+          "why": "A leading question. It gets agreement, not numbers."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each question is weak. Say a better version out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Is scheduling a pain point?\"",
+          "model": "\"How many appointments were rescheduled last week?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Would automation help you?\"",
+          "model": "\"How long did your team spend on invoices last month?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"Do customers complain?\"",
+          "model": "\"When did a customer last complain? What happened next?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"How much do you think you're losing?\"",
+          "model": "\"How many leads came in last week? How many got a reply the same day?\"",
+          "note": "Count what happened, not a guess."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"It must cost you a lot.\"",
+          "model": "\"What did that cost you?\"",
+          "note": "Ask. Don't tell."
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Karthik runs a car service centre in Chennai. \"Customers call all day asking if their car is ready.\" Next question?",
+          "options": [
+            {
+              "text": "\"Our AI can answer those calls automatically!\"",
+              "reaction": "Karthik: \"Maybe. How much?\" You have no idea what it's worth to him.",
+              "why": "You pitched before you knew the cost.",
+              "best": false
+            },
+            {
+              "text": "\"How many of those calls did you get yesterday, and who answered them?\"",
+              "reaction": "Karthik: \"Maybe sixty. My service advisor, instead of talking to customers in front of him.\"",
+              "why": "Now you have a count and a hidden cost.",
+              "best": true
+            },
+            {
+              "text": "\"That must be really annoying.\"",
+              "reaction": "Karthik: \"It is.\" Then silence.",
+              "why": "Sympathy without a question. Nothing learned.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Emma, office manager at an accounting firm in Manchester: \"Chasing clients for documents is a nightmare.\"",
+          "options": [
+            {
+              "text": "\"How much would you pay to never chase again?\"",
+              "reaction": "Emma: \"I don't know. Not much?\"",
+              "why": "A guess about the future, about money.",
+              "best": false
+            },
+            {
+              "text": "\"Who did the chasing last week, and for how long?\"",
+              "reaction": "Emma: \"Two juniors, most of Thursday and Friday. At year-end it's worse.\"",
+              "why": "Hours, people and a seasonal peak.",
+              "best": true
+            },
+            {
+              "text": "\"Lots of firms have that problem.\"",
+              "reaction": "Emma: \"I'm sure.\" She stops sharing.",
+              "why": "You made it about other people.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Karthik says: \"About sixty calls a day. Each takes two or three minutes.\" What now?",
+          "options": [
+            {
+              "text": "\"So that's two to three hours a day. Is that right?\"",
+              "reaction": "Karthik: \"Probably more. It's my best advisor, and he's distracted all day.\"",
+              "why": "Doing the maths with him. He added the real cost.",
+              "best": true
+            },
+            {
+              "text": "\"That's about £10,000 a year wasted!\"",
+              "reaction": "Karthik: \"Pounds? We're in Chennai.\" He trusts your numbers less now.",
+              "why": "You did the maths alone, and wrongly.",
+              "best": false
+            },
+            {
+              "text": "\"Great, let me send a proposal.\"",
+              "reaction": "The proposal arrives. He doesn't know what it's worth, so he compares it on price.",
+              "why": "You skipped the step that makes the price make sense.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A Texas HVAC company owner says their missed calls are \"costing us a fortune.\"",
+          "options": [
+            {
+              "text": "\"Great, then our product will pay for itself.\"",
+              "reaction": "Owner: \"Prove it.\" You can't.",
+              "why": "\"A fortune\" isn't a number.",
+              "best": false
+            },
+            {
+              "text": "\"When did you last miss a call you know was a job? What was that job worth?\"",
+              "reaction": "Owner: \"Saturday. A new AC install, maybe $6,000. They went to a competitor.\"",
+              "why": "A specific, recent, costed event.",
+              "best": true
+            },
+            {
+              "text": "\"How big a fortune?\"",
+              "reaction": "Owner: \"A big one.\" He laughs. No number.",
+              "why": "Nice try, but vague questions get vague answers.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "After working it out together, the real cost turns out to be about £300 a month. Your product costs £500 a month.",
+          "options": [
+            {
+              "text": "Round their numbers up so the product looks worth it.",
+              "reaction": "They spot it in the proposal. The deal dies and they tell a friend.",
+              "why": "Stretching their numbers breaks trust.",
+              "best": false
+            },
+            {
+              "text": "\"Honestly, at £300 a month, this may not be worth it for you yet. Can I ask what else this affects?\"",
+              "reaction": "They mention two staff hours a day they hadn't counted. Or they don't, and you both save time.",
+              "why": "Honest about the gap, and still curious.",
+              "best": true
+            },
+            {
+              "text": "Offer a 60% discount.",
+              "reaction": "They accept, but you're losing money on the account.",
+              "why": "You priced to close, not to the value.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: engines by the hour",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now a very different industry: jet engines. For an airline, an engine problem means a plane on the ground, earning nothing."
+        },
+        {
+          "kind": "text",
+          "body": "Rolls-Royce makes engines for airliners. It offers a service called TotalCare, which it describes in a 2017 article on its website."
+        },
+        {
+          "kind": "text",
+          "body": "The traditional model: airlines buy maintenance when engines need it. The more engines break, the more the engine maker earns from repairs.",
+          "heading": "The old model"
+        },
+        {
+          "kind": "text",
+          "body": "Under TotalCare, Rolls-Royce charges a fixed amount per flying hour. If the engine stays on the wing and the plane flies, Rolls-Royce is paid. If not, it isn't.",
+          "heading": "Paid by the hour"
+        },
+        {
+          "kind": "text",
+          "body": "In the company's words, it is \"only rewarded for engines that perform.\" It takes on the maintenance burden and risk."
+        },
+        {
+          "kind": "text",
+          "body": "The airline's real cost was never the repair bill. It was a plane that couldn't fly, and the uncertainty of not knowing when. TotalCare was built around that cost.",
+          "heading": "The real cost"
+        },
+        {
+          "kind": "text",
+          "body": "The company says it gives airlines a predictable cost of ownership. It says more and more airlines have moved to this kind of long-term agreement."
+        },
+        {
+          "kind": "source",
+          "body": "Source: Rolls-Royce, \"TotalCare: Power by the hour\" (Our Stories, 2017). This is the company describing its own service. I didn't find an independent source on results."
+        },
+        {
+          "kind": "text",
+          "body": "Find their real cost first. Then shape your offer around it. For an AI receptionist, the cost may be missed jobs, not staff wages.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Rapid-fire cost questions feel like an audit. Ask one, listen to the story, then the next.",
+          "heading": "1. Interrogating"
+        },
+        {
+          "kind": "text",
+          "body": "\"So that's a £50,000 problem!\" when it's £5,000. They notice. You lose their trust, and the deal.",
+          "heading": "2. Inflating the number"
+        },
+        {
+          "kind": "text",
+          "body": "If the cost is small, say so. A small deal closed honestly beats a big one built on stretched maths.",
+          "heading": "3. Forcing a cost that isn't there"
+        },
+        {
+          "kind": "text",
+          "body": "Making someone feel foolish about their losses gets defence, not a deal. Keep it about the problem, not their failure.",
+          "heading": "4. Rubbing it in"
+        },
+        {
+          "kind": "text",
+          "body": "If a seller inflates your costs, asks \"Can you afford NOT to buy?\", or pressures you with a big scary number, check their maths yourself.",
+          "heading": "Spot it used on you"
+        },
+        {
+          "kind": "text",
+          "body": "The NHS trial was one trust, in one city, with texts. It's strong evidence for that setting. Treat it as a good clue for sales, not proof.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the busy dental chain",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Dr. Mehta runs three dental clinics in Ahmedabad. She's interested in AI for appointment reminders. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Dr. Mehta: \"No-shows are a problem. What would your system cost?\"",
+              "choices": [
+                {
+                  "text": "\"₹25,000 a month for all three clinics.\"",
+                  "next": "n2a",
+                  "why": "Price before cost. She has nothing to compare it with."
+                },
+                {
+                  "text": "\"Happy to say. First, how many no-shows did you have last week, across the three?\"",
+                  "next": "n2b",
+                  "why": "You deferred the price to find the cost."
+                },
+                {
+                  "text": "\"It'll pay for itself, easily.\"",
+                  "next": "n2c",
+                  "why": "A claim with no numbers behind it."
+                }
+              ]
+            },
+            {
+              "id": "n2a",
+              "line": "Dr. Mehta: \"₹25,000? That seems a lot.\"",
+              "choices": [
+                {
+                  "text": "\"Fair. Can I ask how many no-shows you had last week?\"",
+                  "next": "n2b",
+                  "why": "Recovered: back to her numbers."
+                },
+                {
+                  "text": "\"I can do ₹15,000.\"",
+                  "next": "end_cheap",
+                  "why": "You discounted against nothing."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Dr. Mehta: \"Maybe fifteen? My manager would know exactly.\"",
+              "choices": [
+                {
+                  "text": "\"And roughly what's one appointment worth to you?\"",
+                  "next": "n3",
+                  "why": "Next: the value of each one."
+                },
+                {
+                  "text": "\"Fifteen! That's a huge loss.\"",
+                  "next": "n3c",
+                  "why": "You judged before you had the numbers."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Dr. Mehta: \"Everyone says that.\"",
+              "choices": [
+                {
+                  "text": "\"True. Let's check. How many no-shows last week?\"",
+                  "next": "n2b",
+                  "why": "Recovered with a real question."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Dr. Mehta: \"An average visit is about ₹2,000. But a missed root canal slot is more like ₹8,000.\"",
+              "choices": [
+                {
+                  "text": "\"So fifteen a week at about ₹2,000 is around ₹1.2 lakh a month. Does that sound right to you?\"",
+                  "next": "n4",
+                  "why": "Doing the maths with her, and checking."
+                },
+                {
+                  "text": "\"So it's costing you ₹5 lakh a month!\"",
+                  "next": "n3c",
+                  "why": "Rounding up her number to look impressive."
+                }
+              ]
+            },
+            {
+              "id": "n3c",
+              "line": "Dr. Mehta frowns. \"That seems exaggerated.\"",
+              "choices": [
+                {
+                  "text": "\"You're right, let me redo it with you. Fifteen a week, at about ₹2,000?\"",
+                  "next": "n4",
+                  "why": "Corrected yourself, out loud."
+                },
+                {
+                  "text": "\"Trust me, it adds up.\"",
+                  "next": "end_out",
+                  "why": "You defended the wrong number."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "Dr. Mehta: \"About right. Maybe more, with the root canals. So at ₹25,000 it would need to prevent, what, three a week?\"",
+              "choices": [
+                {
+                  "text": "\"Around that. Could your manager send last month's no-show list, so we can check before you decide?\"",
+                  "next": "end_good",
+                  "why": "She did the maths herself. You asked for evidence."
+                },
+                {
+                  "text": "\"Exactly! Sign today and I'll include setup free.\"",
+                  "next": "end_mid",
+                  "why": "Pressure at the moment she was convincing herself."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "A clear business case",
+              "body": "Her manager sends the list. The real number is 18 a week. She signs a three-month pilot. The numbers were hers, so she trusts them.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "\"Let me think\"",
+              "body": "The sudden offer felt like a sales trick. She wants to think about it. She was nearly there on her own.",
+              "good": false
+            },
+            {
+              "id": "end_cheap",
+              "title": "A cheap deal",
+              "body": "She agrees at ₹15,000, but doesn't value it. You'll struggle to raise the price later.",
+              "good": false
+            },
+            {
+              "id": "end_out",
+              "title": "Trust lost",
+              "body": "She politely ends the call. Your numbers weren't hers, and she could tell.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. A café owner in Bristol says: \"We get loads of phone orders wrong at lunch.\" Record three questions that find the cost. Keep it under 30 seconds.",
+          "modelAnswer": "\"When did that last happen? What did it cost you: the remade order, a refund, a lost regular? And how many times a week would you say it happens?\"",
+          "checklist": [
+            "I asked about a recent, real example.",
+            "I asked what it cost, in money, time or customers.",
+            "I asked how often, so the cost can be added up."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: SPIN Selling",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read SPIN Selling (25 min)",
+          "body": "Read Neil Rackham's part on questions that explore the consequences of a problem, and why they matter more in large sales. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write three consequence questions for your own clients in notes/books.",
+            "Note one claim in the book you'd want to check."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a cost calculator",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a cost calculator (30 min)",
+          "body": "A one-page spreadsheet you fill in during a call. It turns their answers into a monthly cost, and shows the working.",
+          "steps": [
+            "Inputs: how often it happens, the cost of each one (money or hours), the hourly cost of staff time.",
+            "Output: monthly and yearly cost, with the formula visible.",
+            "Add a column: \"Their words\", to note what they actually said.",
+            "Test it on 3 past conversations, yours or invented, with numbers labelled as practice.",
+            "Optional: a prompt that reads call notes and fills in the inputs. Check it against your own reading on 20 notes."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Find one real cost (15 min)",
+          "body": "In a real conversation with a prospect or client, find the cost of one problem, in their numbers.",
+          "steps": [
+            "Ask for a recent example.",
+            "Ask what it cost and how often.",
+            "Do the maths together, out loud, and let them correct it.",
+            "Write down the number and their exact words."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What problem did we cost?",
+            "What number did we reach, and did they agree?",
+            "Was it bigger or smaller than I expected?",
+            "Does my price make sense against it?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hallsworth-2015",
+      "title": "Stating Appointment Costs in SMS Reminders Reduces Missed Hospital Appointments",
+      "author": "Hallsworth and others, PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0137306",
+      "location": "Full paper: Trials 1 and 2",
+      "checkedOn": "2027-01-01",
+      "note": "2015. One NHS trust."
+    },
+    {
+      "id": "rr-totalcare",
+      "title": "TotalCare: Power by the hour",
+      "author": "Rolls-Royce",
+      "url": "https://www.rolls-royce.com/media/our-stories/discover/2017/totalcare.aspx",
+      "location": "Full article",
+      "checkedOn": "2027-01-01",
+      "note": "Company's own description of its service. The year the service began isn't on the page."
+    }
+  ],
+  "cards": [
+    {
+      "front": "In the NHS text trial, what worked better than saying missed appointments cost money?",
+      "back": "Stating the specific cost, as a number."
+    },
+    {
+      "front": "What's the first step to finding the cost?",
+      "back": "A recent, real example: \"When did this last happen?\""
+    },
+    {
+      "front": "Who should do the maths?",
+      "back": "You both, out loud, with their numbers. Let them correct it."
+    },
+    {
+      "front": "What does the cost of the problem tell you about price?",
+      "back": "It sets the ceiling. A £300 problem can't carry a £500 product."
+    },
+    {
+      "front": "Under TotalCare, what does Rolls-Royce charge for?",
+      "back": "A fixed amount per flying hour. Paid when engines perform."
+    }
+  ],
+  "unverified": [
+    "The exact wording of the text message. It's in a table I couldn't read on the page.",
+    "Whether the NHS result applies to sales conversations. The trial was about text reminders in one hospital.",
+    "Independent results for Rolls-Royce TotalCare. Only the company's own page was opened.",
+    "Which chapters of SPIN Selling to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

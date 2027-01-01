@@ -1,0 +1,792 @@
+{
+  "id": "w2-d3",
+  "week": 2,
+  "day": 3,
+  "track": "eq",
+  "skill": "Separate facts from the story I tell myself",
+  "hook": "A young psychiatrist set out to prove his field's big theory. His own patients proved it wrong. What he found instead: how we feel depends less on what happened than on the story we tell about it.",
+  "useIt": "Next time a message upsets you, write two lines before you reply: \"What happened\" and \"What I'm telling myself\".",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "The thoughts nobody noticed",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "A young psychiatrist set out to prove his field's big theory. His own patients proved it wrong. What he found instead: how we feel depends less on what happened than on the story we tell about it."
+        },
+        {
+          "kind": "text",
+          "body": "Aaron Beck was a psychiatrist at the University of Pennsylvania. As a young doctor, he practised psychoanalysis, the leading therapy of his time. He had even been through analysis himself."
+        },
+        {
+          "kind": "text",
+          "body": "He believed psychoanalysis had to be proven by research if medicine was going to take it seriously. So he started studying depression."
+        },
+        {
+          "kind": "text",
+          "body": "He expected his studies to confirm the theory. Instead, his first studies with depressed patients seemed to contradict it.",
+          "heading": "The surprise"
+        },
+        {
+          "kind": "text",
+          "body": "He noticed something else. His patients had quick, negative thoughts that came without effort. He called them \"automatic thoughts\".",
+          "heading": "Automatic thoughts"
+        },
+        {
+          "kind": "text",
+          "body": "Beck worked with patients, not on them. Together they checked each thought: is it true? Is it useful?",
+          "heading": "Checking the thought"
+        },
+        {
+          "kind": "text",
+          "body": "He found that patients' thoughts about a situation shaped how they reacted more than the situation itself did. He called this the \"cognitive model\".",
+          "heading": "The cognitive model"
+        },
+        {
+          "kind": "text",
+          "body": "He called his new approach Cognitive Therapy. It later became known as Cognitive Behavior Therapy, or CBT.",
+          "heading": "What it became"
+        },
+        {
+          "kind": "text",
+          "body": "He spent about 70 years at the University of Pennsylvania and wrote 25 books, according to the institute that carries his name."
+        },
+        {
+          "kind": "source",
+          "body": "Source: Beck Institute for Cognitive Behavior Therapy, \"Dr. Aaron T. Beck\" (biography page). Opened. This is the institute founded by his family, so it's a friendly source."
+        },
+        {
+          "kind": "text",
+          "body": "An investor doesn't reply for three days. The fact: no reply. The story: \"They think I'm a joke.\" The story is what hurts, and it might be wrong.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "Facts versus stories",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "A fact is what a camera would record. \"She didn't reply.\" \"He said 'too expensive'.\" \"The call ended at 4:12.\"",
+          "heading": "What a camera sees"
+        },
+        {
+          "kind": "text",
+          "body": "A story is what you add. \"She's ignoring me.\" \"He thinks I'm overcharging.\" \"They're not interested.\"",
+          "heading": "What you add"
+        },
+        {
+          "kind": "text",
+          "body": "Stories arrive instantly and feel like facts. That's why Beck called them automatic.",
+          "heading": "They feel true"
+        },
+        {
+          "kind": "text",
+          "body": "Writing the fact and the story on separate lines shows you how much you've added.",
+          "heading": "Split them"
+        },
+        {
+          "kind": "text",
+          "body": "Then ask: what else could explain this fact? If you can find two other stories, you don't know which is true.",
+          "heading": "Find other stories"
+        },
+        {
+          "kind": "text",
+          "body": "Then check. Send one short, neutral message. Let a new fact replace the story.",
+          "heading": "Check, don't guess"
+        },
+        {
+          "kind": "text",
+          "body": "Yesterday you learned to name a feeling. Today, name the thought that caused it.",
+          "heading": "Builds on naming"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. What happened?",
+          "lines": [
+            "Only what a camera would record.",
+            "\"No reply since Monday.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. What am I telling myself?",
+          "lines": [
+            "\"They've gone with someone else.\"",
+            "Write it down exactly."
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. What else could explain it?",
+          "lines": [
+            "\"They're busy.\"",
+            "\"It went to spam.\"",
+            "\"They're waiting on their partner.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. How do I find out?",
+          "lines": [
+            "A short, neutral check-in.",
+            "\"Just checking this reached you. No rush.\""
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"They clearly hated the proposal.\"",
+          "good": "Fact: \"They asked for a week.\" Story: \"They hated it.\"",
+          "heading": "Split a sentence"
+        },
+        {
+          "kind": "swap",
+          "bad": "\"My co-founder doesn't respect my work.\"",
+          "good": "Fact: \"She changed my slide without asking.\" Story: \"She doesn't respect me.\"",
+          "heading": "Split a sentence"
+        },
+        {
+          "kind": "swap",
+          "bad": "(Reply angrily to \"We need to talk about your invoice.\")",
+          "good": "Fact: \"They want to discuss the invoice.\" Other stories: a typo, a question, a budget change.",
+          "heading": "Before you reply"
+        },
+        {
+          "kind": "text",
+          "body": "This isn't about thinking positive thoughts. The goal is to stop treating a guess as a fact. Sometimes the bad story is true. Check it.",
+          "heading": "Not positive thinking"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: fact or story?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each line a fact, or a story?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"The client hasn't paid the invoice. It was due on the 1st.\"",
+          "categories": [
+            "Fact",
+            "Story"
+          ],
+          "answer": 0,
+          "why": "A camera could record it."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"The client is trying to get out of paying.\"",
+          "categories": [
+            "Fact",
+            "Story"
+          ],
+          "answer": 1,
+          "why": "A guess about their intentions."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"He looked at his phone twice during my pitch.\"",
+          "categories": [
+            "Fact",
+            "Story"
+          ],
+          "answer": 0,
+          "why": "Observable."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"He was bored by my pitch.\"",
+          "categories": [
+            "Fact",
+            "Story"
+          ],
+          "answer": 1,
+          "why": "One possible story. He might have a sick child."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"My investor update got two replies from twelve investors.\"",
+          "categories": [
+            "Fact",
+            "Story"
+          ],
+          "answer": 0,
+          "why": "A count."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "\"Nobody cares about my company.\"",
+          "categories": [
+            "Fact",
+            "Story"
+          ],
+          "answer": 1,
+          "why": "A big story from a small fact."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each line mixes fact and story. Say just the fact out loud, then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"She ignored my email because she's annoyed.\"",
+          "model": "\"She hasn't replied to my email from Tuesday.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"The demo was a disaster.\"",
+          "model": "\"The demo froze twice. They asked three questions afterwards.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"My developer is lazy.\"",
+          "model": "\"The feature is a week late. He hasn't said why.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"They're about to cancel.\"",
+          "model": "\"They logged in twice this month, down from twenty.\"",
+          "note": "Then ask them why."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"I'm terrible at sales.\"",
+          "model": "\"I had five calls this week. None led to a next step.\"",
+          "note": "Now it's a problem you can work on."
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your biggest client in Leeds, Jane, emails: \"Can we have a call tomorrow?\" No other words. You feel sick.",
+          "options": [
+            {
+              "text": "Spend the evening writing a defence of your work.",
+              "reaction": "The call is about adding a second location. You didn't sleep.",
+              "why": "You prepared for a story, not the fact.",
+              "best": false
+            },
+            {
+              "text": "Write: fact, \"Jane wants a call.\" Story, \"She's leaving.\" Other stories: more work, a question, a problem. Reply: \"Sure, 10am? Anything I should prepare?\"",
+              "reaction": "Jane: \"Just want to talk about expanding to our other site.\"",
+              "why": "You split it, then checked, calmly.",
+              "best": true
+            },
+            {
+              "text": "Reply: \"Is everything OK?? Have we done something wrong?\"",
+              "reaction": "Jane: \"No… why? Is something wrong?\" Now she's worried.",
+              "why": "Your story leaked into the message.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your co-founder, Arjun, skipped today's stand-up without a message.",
+          "options": [
+            {
+              "text": "Message: \"Thanks for letting us know you weren't coming.\"",
+              "reaction": "Arjun: \"My dad was in hospital. Sorry.\" You feel awful.",
+              "why": "Sarcasm built on a story.",
+              "best": false
+            },
+            {
+              "text": "Message: \"Missed you at stand-up. All OK?\"",
+              "reaction": "Arjun: \"Family emergency. Back tomorrow.\"",
+              "why": "A neutral check replaced the story with a fact.",
+              "best": true
+            },
+            {
+              "text": "Say nothing, but note it as a pattern.",
+              "reaction": "Resentment builds. You never learn the reason.",
+              "why": "An untested story, stored for later.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A prospect in Dallas read your proposal and said, \"Interesting. Let me think.\"",
+          "options": [
+            {
+              "text": "Tell yourself: \"Dead deal.\" Stop following up.",
+              "reaction": "A month later they sign with someone who followed up.",
+              "why": "You acted on a story.",
+              "best": false
+            },
+            {
+              "text": "Fact: \"They want time.\" Ask: \"What would help you decide?\"",
+              "reaction": "Prospect: \"I need to see how it connects to our booking system.\"",
+              "why": "You turned the fact into a question, and got a real answer.",
+              "best": true
+            },
+            {
+              "text": "Tell yourself: \"They love it.\" Start hiring.",
+              "reaction": "They don't sign. You've hired someone you can't pay.",
+              "why": "A positive story is still a story.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your investor update gets no replies for a week.",
+          "options": [
+            {
+              "text": "Decide they've lost faith. Stop sending updates.",
+              "reaction": "Three months later an investor asks why you went quiet.",
+              "why": "The story made you go quiet.",
+              "best": false
+            },
+            {
+              "text": "List what happened: no replies. Other stories: busy, updates are rarely answered, it went to spam. Send next month's as usual.",
+              "reaction": "One investor introduces you to a client after the next update.",
+              "why": "You kept going on the facts.",
+              "best": true
+            },
+            {
+              "text": "Send a follow-up: \"Did anyone read this?\"",
+              "reaction": "An investor replies: \"Yes. We don't always reply.\" Slightly awkward.",
+              "why": "Checking is good. The tone showed the story.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A teammate says in a meeting: \"I'm not sure that's the right approach.\" You feel your face get hot.",
+          "options": [
+            {
+              "text": "\"You always undermine me in meetings.\"",
+              "reaction": "The meeting goes quiet. Nobody talks about the approach again.",
+              "why": "A story, spoken as a fact, in public.",
+              "best": false
+            },
+            {
+              "text": "Silently: fact, \"He disagrees with the approach.\" Then ask: \"What would you do instead?\"",
+              "reaction": "He explains a risk you hadn't seen. You adjust.",
+              "why": "You heard a disagreement, not an attack.",
+              "best": true
+            },
+            {
+              "text": "Nod, and stay angry for the rest of the day.",
+              "reaction": "You don't hear his point, and he doesn't know why you're cold.",
+              "why": "An unspoken story, still doing damage.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: the essays about Castro",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now a psychology lab, in the 1960s. Edward Jones and Victor Harris studied how people explain other people's behaviour."
+        },
+        {
+          "kind": "text",
+          "body": "Participants read essays that either supported or opposed Fidel Castro, then Cuba's leader. They rated what each writer truly believed."
+        },
+        {
+          "kind": "text",
+          "body": "The twist: some participants were told the writers hadn't chosen their side. The position had been assigned at random, by a coin toss.",
+          "heading": "The twist"
+        },
+        {
+          "kind": "text",
+          "body": "You'd expect them to ignore the essay, then. The writer had no choice."
+        },
+        {
+          "kind": "text",
+          "body": "They didn't. Even when they knew the side was assigned, they still judged the pro-Castro writers as more pro-Castro.",
+          "heading": "The result"
+        },
+        {
+          "kind": "text",
+          "body": "They explained the behaviour by the person's character, not the situation. A psychologist named Ross later, in 1977, called this the \"fundamental attribution error\".",
+          "heading": "The name"
+        },
+        {
+          "kind": "text",
+          "body": "When a client is late paying, you think \"They're unreliable,\" not \"Their payment system is slow.\" You write a story about their character.",
+          "heading": "What carries over"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Jones and Harris (1967), Journal of Experimental Social Psychology, as described in Robert Körner, Frontiers in Psychology, 2025. I didn't open the original paper, only this description."
+        },
+        {
+          "kind": "text",
+          "body": "How large and universal this bias is has been debated since. The basic finding is widely cited; treat the strength as uncertain.",
+          "heading": "The evidence"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Some stories are true. If a client keeps missing payments, \"They may not pay\" is a reasonable story. Check it, then act.",
+          "heading": "1. Ignoring true stories"
+        },
+        {
+          "kind": "text",
+          "body": "Writing fact and story every time you feel something can become its own trap. Use it when the feeling is strong and you're about to act.",
+          "heading": "2. Overthinking"
+        },
+        {
+          "kind": "text",
+          "body": "\"You're just telling yourself a story\" said to someone else is dismissive. Use this on yourself, not on them.",
+          "heading": "3. Using it on others"
+        },
+        {
+          "kind": "text",
+          "body": "Replacing a bad story with a nice one isn't the skill. Stay with the fact until you have more facts.",
+          "heading": "4. Swapping stories"
+        },
+        {
+          "kind": "text",
+          "body": "Manipulators feed you stories: \"Your competitors are already doing this.\" Ask: what's the fact? Who, exactly?",
+          "heading": "Spot it used on you"
+        },
+        {
+          "kind": "text",
+          "body": "CBT has strong evidence for some conditions, such as depression and anxiety. This lesson is a self-help habit, not therapy. If low mood lasts, see a professional.",
+          "heading": "The evidence, and its limits"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the silent client",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Fatima runs a chain of beauty salons in London. Your AI booking assistant went live two weeks ago. She hasn't replied to your last two messages. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "You notice a story forming: \"She's unhappy and about to cancel.\"",
+              "choices": [
+                {
+                  "text": "Write it down: fact, \"Two messages, no reply.\" Other stories: busy, on holiday, messages buried.",
+                  "next": "n2",
+                  "why": "You split fact and story."
+                },
+                {
+                  "text": "Email her a discount \"to keep her happy\".",
+                  "next": "n2b",
+                  "why": "Acting on the story."
+                },
+                {
+                  "text": "Email: \"I'm sensing you're not happy. What's wrong?\"",
+                  "next": "n2c",
+                  "why": "Your story, said to her as a fact."
+                }
+              ]
+            },
+            {
+              "id": "n2",
+              "line": "You decide to check, neutrally.",
+              "choices": [
+                {
+                  "text": "\"Hi Fatima, just checking the booking assistant is behaving. Anything you want changed?\"",
+                  "next": "n3",
+                  "why": "Short, neutral, easy to answer."
+                },
+                {
+                  "text": "\"Hi Fatima, I've sent two messages and heard nothing.\"",
+                  "next": "n3b",
+                  "why": "A fact, but it sounds like a complaint."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Fatima: \"Thanks, but why the discount? Is something wrong with it?\"",
+              "choices": [
+                {
+                  "text": "\"No, nothing wrong. I just hadn't heard from you and assumed the worst. Is it working for you?\"",
+                  "next": "n3",
+                  "why": "Honest about your story, and back to checking."
+                },
+                {
+                  "text": "\"Just a thank-you!\"",
+                  "next": "end_mid",
+                  "why": "You cover the story and lose money."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Fatima: \"I'm fine? I've been in Lahore for my sister's wedding.\"",
+              "choices": [
+                {
+                  "text": "\"Congratulations! Sorry, I assumed. Here's a quick update on the first two weeks.\"",
+                  "next": "n3",
+                  "why": "A quick repair."
+                },
+                {
+                  "text": "\"OK, but you could have told me.\"",
+                  "next": "end_bad",
+                  "why": "You blamed her for your story."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Fatima: \"It's going well actually. One thing: it books some treatments in the wrong room.\"",
+              "choices": [
+                {
+                  "text": "\"Thanks. Can you send me two examples? I'll fix and test it this week.\"",
+                  "next": "end_good",
+                  "why": "A real fact to work on."
+                },
+                {
+                  "text": "\"That shouldn't be happening.\"",
+                  "next": "end_mid",
+                  "why": "Defending, instead of learning."
+                }
+              ]
+            },
+            {
+              "id": "n3b",
+              "line": "Fatima: \"Sorry, I've been away. Is there a problem?\"",
+              "choices": [
+                {
+                  "text": "\"No problem. Just checking it's working for you.\"",
+                  "next": "n3",
+                  "why": "Recovered to a neutral check."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "A real problem, fixed",
+              "body": "You fix the room bug. Fatima renews, and mentions you to another salon owner. The story was wrong; the fact was useful.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "OK, with a cost",
+              "body": "The relationship is fine, but you've paid for a story, in money or in trust.",
+              "good": false
+            },
+            {
+              "id": "end_bad",
+              "title": "Strained",
+              "body": "Fatima feels accused. Her replies get shorter.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. A prospect you've pitched three times says: \"We're going with a cheaper option.\" Record yourself saying: the fact, the story you might tell, two other explanations, and one question you could ask. Under 45 seconds.",
+          "modelAnswer": "\"Fact: they chose a cheaper option. My story: I'm bad at sales. Other stories: their budget was cut, or they needed less than I offered. My question: 'Thanks for telling me. Can I ask what made the difference?'\"",
+          "checklist": [
+            "I said the fact without adding to it.",
+            "I named my story out loud.",
+            "I found two other explanations and a question."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: Difficult Conversations",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read Difficult Conversations (25 min)",
+          "body": "Read Stone, Patton and Heen's part on the \"what happened\" conversation: how each person tells a different story, and the difference between intent and impact. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write one recent conflict in notes/books: what happened, my story, their likely story.",
+            "Note one idea you disagree with."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a fact-or-story checker",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a fact-or-story checker (30 min)",
+          "body": "A prompt that takes an angry draft message and splits it into facts and stories, before you send it.",
+          "steps": [
+            "Write 20 short practice messages that mix fact and story, or use your own drafts with names removed.",
+            "Label each sentence yourself: fact or story.",
+            "Write a prompt that labels each sentence and suggests a neutral version.",
+            "Run all 20. Count where it agrees with your labels.",
+            "Fix the prompt once where it confused a story for a fact."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Check one story (15 min)",
+          "body": "Pick one story you're telling yourself about someone right now. Check it with them, neutrally.",
+          "steps": [
+            "Write the fact and the story.",
+            "Write two other explanations.",
+            "Send one short, neutral question.",
+            "Write down what the real answer was."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "What was my story?",
+            "What did the facts turn out to be?",
+            "How did the story change how I felt and acted?",
+            "What story do I tell most often?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "beck-institute",
+      "title": "Dr. Aaron T. Beck",
+      "author": "Beck Institute for Cognitive Behavior Therapy",
+      "url": "https://beckinstitute.org/about/dr-aaron-t-beck/",
+      "location": "Biography page",
+      "checkedOn": "2027-01-01",
+      "note": "Friendly source: the institute carries his name."
+    },
+    {
+      "id": "korner-2025",
+      "title": "Researchers aren't the story: why we should cite theories and findings, not people",
+      "author": "Robert Körner, Frontiers in Psychology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12446261/",
+      "location": "Description of Jones and Harris (1967)",
+      "checkedOn": "2027-01-01",
+      "note": "2025. Secondary source; the 1967 paper itself wasn't opened."
+    }
+  ],
+  "cards": [
+    {
+      "front": "What did Beck call the quick negative thoughts his patients had?",
+      "back": "Automatic thoughts."
+    },
+    {
+      "front": "What's a fact, in this lesson?",
+      "back": "What a camera would record."
+    },
+    {
+      "front": "Three steps after a strong feeling?",
+      "back": "What happened? What am I telling myself? What else could explain it?"
+    },
+    {
+      "front": "What did the Castro essay study show?",
+      "back": "People judged writers by their essays even when told the side was assigned by a coin toss."
+    },
+    {
+      "front": "How do you replace a story?",
+      "back": "With a new fact: a short, neutral check."
+    }
+  ],
+  "unverified": [
+    "The original Jones and Harris paper (1967). I relied on a 2025 description.",
+    "Dates of Beck's early research. The biography page I opened doesn't give them.",
+    "Which chapters of Difficult Conversations to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}

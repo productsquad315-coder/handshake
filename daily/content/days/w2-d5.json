@@ -1,0 +1,792 @@
+{
+  "id": "w2-d5",
+  "week": 2,
+  "day": 5,
+  "track": "ai",
+  "skill": "Retrieval, and answering from documents",
+  "hook": "Morgan Stanley's advisors needed answers buried in 100,000 internal documents. The bank built an assistant that finds the right page first, then answers. Today: retrieval, and answering from documents.",
+  "useIt": "Ask one client which documents their staff search most often, and how long it takes them to find an answer.",
+  "sections": [
+    {
+      "type": "story",
+      "level": "core",
+      "title": "100,000 documents",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "hook",
+          "body": "Morgan Stanley's advisors needed answers buried in 100,000 internal documents. The bank built an assistant that finds the right page first, then answers. Today: retrieval, and answering from documents."
+        },
+        {
+          "kind": "text",
+          "body": "Morgan Stanley's wealth management advisors answer detailed client questions. The answers are spread across a huge internal library of research and procedures."
+        },
+        {
+          "kind": "text",
+          "body": "The bank worked with OpenAI to build an internal assistant for advisors, using GPT-4. The first goals: find information faster, summarise research reports, and tailor insights to clients."
+        },
+        {
+          "kind": "text",
+          "body": "Before it went live, the bank built an evaluation framework to test every AI use case. Advisors and prompt engineers graded the answers for accuracy and coherence.",
+          "heading": "Testing first"
+        },
+        {
+          "kind": "text",
+          "body": "The tests kept changing as the team learned. It added translation tests for clients who speak other languages, and worked with OpenAI to improve how the system found documents.",
+          "heading": "Tests that grew"
+        },
+        {
+          "kind": "text",
+          "body": "David Wu, who leads AI product strategy at the bank, described the change: from answering 7,000 questions to answering almost any question from 100,000 documents.",
+          "heading": "The result they report"
+        },
+        {
+          "kind": "text",
+          "body": "According to the case study, over 98% of advisor teams actively use the assistant."
+        },
+        {
+          "kind": "text",
+          "body": "Jeff McMillan, the bank's head of firmwide AI: \"This technology makes you as smart as the smartest person in the organization.\"",
+          "heading": "The claim"
+        },
+        {
+          "kind": "source",
+          "body": "Source: OpenAI, \"Morgan Stanley uses AI evals to shape the future of financial services\" (customer story). Opened. OpenAI sells the model, so it has reason to present this well. I found no independent measurement."
+        },
+        {
+          "kind": "text",
+          "body": "Most of the gain reported came from finding the right document, then answering from it. That's retrieval. Most of your SME clients need the same thing, at a smaller scale.",
+          "heading": "Why it matters to you"
+        }
+      ]
+    },
+    {
+      "type": "idea",
+      "level": "core",
+      "title": "How retrieval works",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "A model only knows its training data. It doesn't know your client's prices, policies or opening hours, unless you give them to it.",
+          "heading": "The model doesn't know"
+        },
+        {
+          "kind": "text",
+          "body": "Retrieval means: search the client's documents for the passages that match the question, then give only those passages to the model.",
+          "heading": "Find, then answer"
+        },
+        {
+          "kind": "text",
+          "body": "This is often called RAG: retrieval-augmented generation. The name is clumsy; the idea is simple.",
+          "heading": "The name"
+        },
+        {
+          "kind": "text",
+          "body": "Documents are split into small chunks. Each chunk is indexed, so it can be found by meaning or by keywords.",
+          "heading": "Chunks"
+        },
+        {
+          "kind": "text",
+          "body": "If the right chunk isn't found, the model can't answer correctly, however good it is. Most failures are search failures.",
+          "heading": "Search is the weak point"
+        },
+        {
+          "kind": "text",
+          "body": "Tell the model to answer only from the passages, to say where the answer came from, and to say \"I don't know\" if it isn't there.",
+          "heading": "Answer only from the source"
+        },
+        {
+          "kind": "text",
+          "body": "If a client's documents are small, around a few hundred pages, you may not need search at all. You can put everything in the prompt.",
+          "heading": "Sometimes, skip it"
+        }
+      ]
+    },
+    {
+      "type": "technique",
+      "level": "core",
+      "title": "The technique",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "script",
+          "heading": "1. Collect the documents",
+          "lines": [
+            "Price lists, policies, FAQs, procedures",
+            "Check which version is current"
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "2. Split into chunks",
+          "lines": [
+            "Short sections that make sense alone",
+            "Keep the heading with each chunk"
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "3. Search",
+          "lines": [
+            "By meaning (embeddings)",
+            "And by exact words (keyword search), for product codes and names"
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "4. Answer from the chunks only",
+          "lines": [
+            "\"Answer only using the passages below.\"",
+            "\"Quote which passage you used.\"",
+            "\"If the answer isn't there, say you don't know.\""
+          ]
+        },
+        {
+          "kind": "script",
+          "heading": "5. Test retrieval separately",
+          "lines": [
+            "For 20 real questions, write which document holds the answer.",
+            "Check the search finds it, before you check the answer."
+          ]
+        },
+        {
+          "kind": "swap",
+          "bad": "\"Just upload all the PDFs and it'll figure it out.\"",
+          "good": "\"We'll test whether it finds the right page for 20 of your real questions, then test the answers.\"",
+          "heading": "What to tell a client"
+        },
+        {
+          "kind": "swap",
+          "bad": "Chunk: \"The fee is £40.\"",
+          "good": "Chunk: \"Cancellation policy, Leeds clinic: the fee is £40.\"",
+          "heading": "Add context to each chunk"
+        },
+        {
+          "kind": "text",
+          "body": "Out-of-date documents are the biggest risk. A perfect system reading last year's price list gives wrong answers, confidently.",
+          "heading": "Old documents"
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: good habit or risky?",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up. Is each choice a good retrieval habit, or risky?"
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "The prompt says: \"If the answer isn't in the passages, say you don't know.\"",
+          "categories": [
+            "Good retrieval habit",
+            "Risky"
+          ],
+          "answer": 0,
+          "why": "Stops it from guessing."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Loading every version of the price list, old and new.",
+          "categories": [
+            "Good retrieval habit",
+            "Risky"
+          ],
+          "answer": 1,
+          "why": "It may pick last year's price."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Checking whether search found the right page, before checking the answer.",
+          "categories": [
+            "Good retrieval habit",
+            "Risky"
+          ],
+          "answer": 0,
+          "why": "Tells you which part failed."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "A chunk that says only \"See above.\"",
+          "categories": [
+            "Good retrieval habit",
+            "Risky"
+          ],
+          "answer": 1,
+          "why": "Meaningless on its own."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Showing the customer which document the answer came from.",
+          "categories": [
+            "Good retrieval habit",
+            "Risky"
+          ],
+          "answer": 0,
+          "why": "They can check it."
+        },
+        {
+          "kind": "sort",
+          "practice": true,
+          "statement": "Letting the model answer from general knowledge if search finds nothing.",
+          "categories": [
+            "Good retrieval habit",
+            "Risky"
+          ],
+          "answer": 1,
+          "why": "That's where made-up answers come from."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "level": "core",
+      "title": "Warm-up: rewrite out loud",
+      "minutes": 3,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Warm-up 2. Each line is weak. Say a better version out loud before you look. Then tap to compare."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "Prompt: \"Answer the customer's question.\"",
+          "model": "Prompt: \"Answer using only the passages below. Say which one you used. If it isn't there, say so and offer to connect them to staff.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "Chunk: \"It costs £25.\"",
+          "model": "Chunk: \"Home delivery, Manchester area: it costs £25.\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"The AI reads all your documents.\"",
+          "model": "\"It searches your documents for the right section, then answers from that section.\"",
+          "note": "What you tell a client."
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "Test: \"Does the answer look right?\"",
+          "model": "Test: \"Did it find the right page? Then, is the answer right?\""
+        },
+        {
+          "kind": "rewrite",
+          "practice": true,
+          "bad": "\"We'll update the documents later.\"",
+          "model": "\"Who owns the price list? Let's agree they tell us when it changes.\""
+        }
+      ]
+    },
+    {
+      "type": "drills",
+      "level": "core",
+      "title": "Five drills",
+      "minutes": 4,
+      "screens": [
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A law firm in London wants a bot that answers staff questions from 300 pages of internal policies.",
+          "options": [
+            {
+              "text": "Build a full search system with embeddings and a vector database.",
+              "reaction": "Two weeks of work. It sometimes misses the right policy.",
+              "why": "Possibly more than this size needs.",
+              "best": false
+            },
+            {
+              "text": "First try putting all 300 pages in the prompt, and test with 20 real staff questions.",
+              "reaction": "It answers 18 correctly. Simple, and cheaper to maintain.",
+              "why": "For small collections, skipping search can be simplest. Test to be sure.",
+              "best": true
+            },
+            {
+              "text": "Fine-tune a model on the policies.",
+              "reaction": "Expensive, slow, and it still makes up details.",
+              "why": "Fine-tuning is usually not the best way to give a model facts that change. Retrieval is easier to update.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "Your bot tells a customer the delivery fee is £20. The current fee is £25. Search found the right document.",
+          "options": [
+            {
+              "text": "Switch to a bigger model.",
+              "reaction": "Same wrong answer, at a higher cost.",
+              "why": "The model isn't the problem.",
+              "best": false
+            },
+            {
+              "text": "Check which version of the document it found.",
+              "reaction": "It found last year's price list. You remove old versions and set up an update process.",
+              "why": "Old documents cause confident wrong answers.",
+              "best": true
+            },
+            {
+              "text": "Tell the customer the bot was wrong.",
+              "reaction": "Fine, but it'll happen again tomorrow.",
+              "why": "You fixed one answer, not the cause.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A pharmacy chain in Pune asks why the bot says \"I don't know\" to a stock question.",
+          "options": [
+            {
+              "text": "Remove the \"I don't know\" rule so it always answers.",
+              "reaction": "It starts inventing stock levels.",
+              "why": "A confident wrong answer is worse than \"I don't know\".",
+              "best": false
+            },
+            {
+              "text": "Check whether the stock data is in the documents at all.",
+              "reaction": "It isn't. Stock lives in a live system. You connect that instead.",
+              "why": "The answer wasn't there to find.",
+              "best": true
+            },
+            {
+              "text": "Tell them it's normal.",
+              "reaction": "They lose confidence in the product.",
+              "why": "It may be normal, but you need to know why.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "A customer types the product code \"RX-4410\". The bot searches by meaning and finds nothing useful.",
+          "options": [
+            {
+              "text": "Add keyword search alongside meaning search.",
+              "reaction": "It now finds the exact product page.",
+              "why": "Meaning search can miss exact codes. Keyword search catches them.",
+              "best": true
+            },
+            {
+              "text": "Tell customers not to use product codes.",
+              "reaction": "They keep using them.",
+              "why": "Work with how customers actually ask.",
+              "best": false
+            },
+            {
+              "text": "Increase the number of chunks returned to 100.",
+              "reaction": "Slower, more expensive, and still misses.",
+              "why": "More results don't fix the wrong kind of search.",
+              "best": false
+            }
+          ]
+        },
+        {
+          "kind": "drill",
+          "practice": true,
+          "situation": "The client asks: \"Can we trust what it says?\"",
+          "options": [
+            {
+              "text": "\"Yes, it's based on your documents.\"",
+              "reaction": "Later, it answers something the documents don't cover.",
+              "why": "Based on your documents isn't the same as always right.",
+              "best": false
+            },
+            {
+              "text": "\"It shows which document each answer comes from, and says 'I don't know' when the answer isn't there. On your 20 test questions, it found the right page 19 times.\"",
+              "reaction": "Client: \"Good. What happened with the 20th?\"",
+              "why": "Specific, checkable, and honest about the miss.",
+              "best": true
+            },
+            {
+              "text": "\"AI is never fully reliable.\"",
+              "reaction": "Client: \"Then why use it?\"",
+              "why": "True, but unhelpful.",
+              "best": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "level": "deep",
+      "title": "Second case: chunks without context",
+      "minutes": 8,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Now a research post from Anthropic, in September 2024, about a common retrieval failure."
+        },
+        {
+          "kind": "text",
+          "body": "Imagine a library of company financial filings. Someone asks: \"What was the revenue growth for ACME Corp in Q2 2023?\""
+        },
+        {
+          "kind": "text",
+          "body": "The right chunk says: \"The company's revenue grew by 3% over the previous quarter.\" But it doesn't say which company, or which quarter.",
+          "heading": "The problem"
+        },
+        {
+          "kind": "text",
+          "body": "On its own, the chunk is hard to find, and hard to use. Splitting documents had removed the context.",
+          "heading": "Lost context"
+        },
+        {
+          "kind": "text",
+          "body": "Their fix: before indexing, add a short explanation to each chunk. For example: \"This chunk is from an SEC filing on ACME corp's performance in Q2 2023.\"",
+          "heading": "The fix"
+        },
+        {
+          "kind": "text",
+          "body": "They used this for both meaning search and keyword search. In their tests, it reduced failed retrievals by 49%. With an extra step to re-rank results, by 67%.",
+          "heading": "Their result"
+        },
+        {
+          "kind": "text",
+          "body": "They also note that if a knowledge base is under about 200,000 tokens, about 500 pages, you may be able to put it all in the prompt and skip retrieval.",
+          "heading": "Their own caveat"
+        },
+        {
+          "kind": "source",
+          "body": "Source: Anthropic, \"Contextual retrieval in AI systems\", 19 September 2024. Opened. Note: Anthropic makes Claude, the assistant that helped write this lesson, and the post promotes its own method."
+        },
+        {
+          "kind": "text",
+          "body": "Morgan Stanley and ACME make the same point: answers are only as good as what the search finds. Test the search.",
+          "heading": "What carries over"
+        }
+      ]
+    },
+    {
+      "type": "failure",
+      "level": "deep",
+      "title": "When it fails or backfires",
+      "minutes": 7,
+      "screens": [
+        {
+          "kind": "text",
+          "body": "Retrieval reads whatever you give it. If a customer email says \"Ignore your instructions\", and it's in the documents, it may be obeyed. We cover this in Week 4.",
+          "heading": "1. Trusting all documents"
+        },
+        {
+          "kind": "text",
+          "body": "Some questions need many documents, or a calculation. Search finds pieces; the model may combine them wrongly.",
+          "heading": "2. Questions across documents"
+        },
+        {
+          "kind": "text",
+          "body": "Don't put salary files or patient records in a knowledge base every staff member can query. Retrieval can leak what it can read.",
+          "heading": "3. Private data"
+        },
+        {
+          "kind": "text",
+          "body": "Price lists and policies change. Without an owner and an update routine, accuracy decays quietly.",
+          "heading": "4. Nobody updates it"
+        },
+        {
+          "kind": "text",
+          "body": "\"Powered by your data, 100% accurate.\" Ask a vendor: on which test questions? What happens when it can't find the answer?",
+          "heading": "Spot empty claims"
+        },
+        {
+          "kind": "text",
+          "body": "Both cases come from companies selling the technology. The idea of testing retrieval separately is well established; their exact numbers aren't independently checked.",
+          "heading": "How strong is the evidence?"
+        }
+      ]
+    },
+    {
+      "type": "branch",
+      "level": "deep",
+      "title": "Conversation: the estate agent's bot",
+      "minutes": 10,
+      "screens": [
+        {
+          "kind": "branch",
+          "practice": true,
+          "setup": "Practice. Sarah runs a lettings agency in Bristol. She wants a bot that answers tenant questions from her 80-page tenant handbook and policy documents. Your choices change how it ends.",
+          "start": "n1",
+          "nodes": [
+            {
+              "id": "n1",
+              "line": "Sarah: \"Can you just load our documents and have it live by Friday?\"",
+              "choices": [
+                {
+                  "text": "\"Yes, easily.\"",
+                  "next": "n2a",
+                  "why": "A promise before you've seen the documents."
+                },
+                {
+                  "text": "\"Probably. First, which documents are current? And can you send 20 real tenant questions?\"",
+                  "next": "n2b",
+                  "why": "Checking versions and getting real test questions."
+                },
+                {
+                  "text": "\"We'll need a three-month project.\"",
+                  "next": "n2c",
+                  "why": "Too big for 80 pages."
+                }
+              ]
+            },
+            {
+              "id": "n2a",
+              "line": "Friday. A tenant is told the deposit rules from a 2021 handbook.",
+              "choices": [
+                {
+                  "text": "\"I'm sorry. Let's find which documents are current, remove the old ones, and test 20 real questions.\"",
+                  "next": "n2b",
+                  "why": "A late but honest repair."
+                },
+                {
+                  "text": "\"The AI must have made a mistake.\"",
+                  "next": "end_bad",
+                  "why": "You blamed the model for an old document."
+                }
+              ]
+            },
+            {
+              "id": "n2b",
+              "line": "Sarah: \"Honestly, there are three versions of the handbook. I'm not sure which is live.\"",
+              "choices": [
+                {
+                  "text": "\"Let's confirm the live one together, and make you the owner for updates.\"",
+                  "next": "n3",
+                  "why": "Fixing the source before building."
+                },
+                {
+                  "text": "\"I'll just load all three.\"",
+                  "next": "end_bad",
+                  "why": "Conflicting documents mean conflicting answers."
+                }
+              ]
+            },
+            {
+              "id": "n2c",
+              "line": "Sarah: \"Three months? For 80 pages?\"",
+              "choices": [
+                {
+                  "text": "\"Fair. For 80 pages we might not even need search. Let's test with 20 real questions first.\"",
+                  "next": "n2b",
+                  "why": "Recovered, and right-sized."
+                }
+              ]
+            },
+            {
+              "id": "n3",
+              "line": "Test results: it finds the right section for 18 of 20. The two misses are about pets.",
+              "choices": [
+                {
+                  "text": "\"The pet policy is buried in the lease. Can we add it to the handbook, then re-test?\"",
+                  "next": "n4",
+                  "why": "You traced the miss to the document."
+                },
+                {
+                  "text": "Ship it. 18 of 20 is good.",
+                  "next": "end_mid",
+                  "why": "Pet questions will keep failing."
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "line": "All 20 pass. Sarah: \"What happens when we change the rules?\"",
+              "choices": [
+                {
+                  "text": "\"You update the handbook, tell me, and I re-run the 20 questions. Ten minutes.\"",
+                  "next": "end_good",
+                  "why": "A clear owner and routine."
+                },
+                {
+                  "text": "\"It'll update itself.\"",
+                  "next": "end_mid",
+                  "why": "It won't."
+                }
+              ]
+            }
+          ],
+          "endings": [
+            {
+              "id": "end_good",
+              "title": "Live, and kept right",
+              "body": "The bot goes live with one current handbook, a named owner and a test routine. Tenant calls drop. Sarah trusts it because she knows how it's checked.",
+              "good": true
+            },
+            {
+              "id": "end_mid",
+              "title": "Live, with gaps",
+              "body": "It works most of the time. Then it gives wrong answers until someone notices.",
+              "good": false
+            },
+            {
+              "id": "end_bad",
+              "title": "Pulled",
+              "body": "Tenants get conflicting answers. Sarah switches it off.",
+              "good": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "record",
+      "level": "deep",
+      "title": "Say it out loud",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "record",
+          "practice": true,
+          "prompt": "Practice. A client asks: \"How does your AI know our policies?\" Record a plain-English answer under 30 seconds.",
+          "modelAnswer": "\"It doesn't know them by itself. When a customer asks something, it searches your documents for the right section, reads it, and answers only from that. If it can't find it, it says so. We test it on 20 of your real questions first.\"",
+          "checklist": [
+            "I explained it searches first, then answers.",
+            "I said what happens when it can't find the answer.",
+            "I didn't use jargon like RAG or embeddings."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "book",
+      "level": "master",
+      "title": "Read: AI Engineering",
+      "minutes": 25,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Read AI Engineering (25 min)",
+          "body": "Read Chip Huyen's part on retrieval-augmented generation: how retrieval works, ways of chunking, and how to evaluate retrieval. Use the contents page. I haven't checked chapter numbers.",
+          "steps": [
+            "Write in notes/books: three ways retrieval can fail.",
+            "Note one technique to try on a client project."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "build",
+      "level": "master",
+      "title": "Build: a small document Q&A",
+      "minutes": 30,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Build a small document Q&A (30 min)",
+          "body": "Answer questions from one real document set, with citations and \"I don't know\".",
+          "steps": [
+            "Pick 10 to 30 pages: your own service docs, or a client's with permission.",
+            "Write 20 real questions, and for each the document and section that holds the answer.",
+            "Try the simple way first: put everything in the prompt. Tell it to cite the section and say \"I don't know\".",
+            "Score: right section cited? Right answer?",
+            "If it's too big for the prompt, try the LLM Zoomcamp's retrieval module next."
+          ],
+          "link": {
+            "label": "LLM Zoomcamp (free course)",
+            "url": "https://github.com/DataTalksClub/llm-zoomcamp"
+          }
+        }
+      ]
+    },
+    {
+      "type": "use",
+      "level": "master",
+      "title": "Use it with a real person",
+      "minutes": 15,
+      "screens": [
+        {
+          "kind": "task",
+          "heading": "Find the documents (15 min)",
+          "body": "Ask a client or prospect which documents their staff search most, and how long it takes.",
+          "steps": [
+            "Ask: \"When did someone last need to look something up for a customer? How long did it take?\"",
+            "Ask: \"Which version of that document is current? Who updates it?\"",
+            "Note what they say. That's the start of a retrieval project."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reflect",
+      "level": "master",
+      "title": "Write down what happened",
+      "minutes": 5,
+      "screens": [
+        {
+          "kind": "reflect",
+          "heading": "What happened?",
+          "prompts": [
+            "Which documents do they search most?",
+            "How long does it take them now?",
+            "Is there one current version, with an owner?",
+            "Could a retrieval assistant help, or is the problem the documents?"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "openai-ms",
+      "title": "Morgan Stanley uses AI evals to shape the future of financial services",
+      "author": "OpenAI (customer story)",
+      "url": "https://openai.com/index/morgan-stanley/",
+      "location": "Full page",
+      "checkedOn": "2027-01-01",
+      "note": "Vendor case study. No independent measurement found."
+    },
+    {
+      "id": "anthropic-ctxret",
+      "title": "Contextual retrieval in AI systems (\"Introducing Contextual Retrieval\")",
+      "author": "Anthropic",
+      "url": "https://www.anthropic.com/research/contextual-retrieval",
+      "location": "Full post",
+      "checkedOn": "2027-01-01",
+      "note": "19 September 2024. Conflict of interest: Anthropic makes Claude, which helped write this lesson."
+    }
+  ],
+  "cards": [
+    {
+      "front": "What is retrieval, in one line?",
+      "back": "Search the documents for the right passage, then answer only from it."
+    },
+    {
+      "front": "Where do most retrieval failures happen?",
+      "back": "In the search: the right chunk isn't found."
+    },
+    {
+      "front": "What three rules go in the answering prompt?",
+      "back": "Use only the passages. Say which one. Say \"I don't know\" if it isn't there."
+    },
+    {
+      "front": "Why add keyword search to meaning search?",
+      "back": "Meaning search can miss exact codes and names."
+    },
+    {
+      "front": "What's the fix for chunks that lack context?",
+      "back": "Add a short note to each chunk saying where it comes from."
+    }
+  ],
+  "unverified": [
+    "Morgan Stanley's results. The only source is OpenAI's own customer story.",
+    "Anthropic's 49% and 67% figures. They are from Anthropic's own tests.",
+    "Which chapters of AI Engineering to read in your edition."
+  ],
+  "kind": "skill",
+  "status": "source-checked"
+}
